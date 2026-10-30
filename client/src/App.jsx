@@ -6,7 +6,7 @@ import Brands from "./Pages/Brands/_Brands";
 import Careers from "./Pages/Careers/_Careers";
 import ContactIndex from "./Pages/Contact/ContactIndex";
 import Home from "./Pages/Home/_Home";
-import ProjectsIndex from "./Pages/Projects/ProjectsIndex";
+// import ProjectsIndex from "./Pages/Projects/ProjectsIndex";
 import ServicesIndex from "./Pages/Services/ServicesIndex";
 import Team from "./Pages/Team/_Team";
 import TOBIndex from "./Pages/TOB/TOBIndex";
@@ -36,7 +36,7 @@ function App() {
           <Route path="/services/*" element={<ServicesIndex />} />
           <Route path="/team/*" element={<Team />} />
           <Route path="/tob/*" element={<TOBIndex />} />
-          <Route path="/projects/*" element={<ProjectsIndex />} />
+          {/* <Route path="/projects/*" element={<ProjectsIndex />} /> */}
 
           {/* 
             home 

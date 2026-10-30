@@ -20,6 +20,7 @@ export default function Home() {
             <ServicesList />
             <Testimonials />
             <Theater />
+            {/* TODO: talk to kris about getting rid of POWR for socials */}
             <Affiliates />
         </div>
     )
