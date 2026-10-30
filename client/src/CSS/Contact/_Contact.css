@@ -1,0 +1,25 @@
+// depends 
+import {Routes, Route} from 'react-router';
+
+// comps 
+import ContactIndex from './ContactIndex';
+import ContactSales from './ContactSales';
+import ContactSupport from './CustomerSupport';
+
+
+// css 
+
+
+export default function Forms() {
+
+    return (
+        <div id='Forms'>
+            <Routes>
+                <Route path='/' element={<ContactIndex />} />
+                <Route path='/sales' element={<ContactSales />} />
+                <Route path='/support' element={<ContactSupport />} />
+            </Routes>
+           
+        </div>
+    )
+}

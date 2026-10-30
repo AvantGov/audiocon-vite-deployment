@@ -1,0 +1,14 @@
+// depends 
+import { Outlet } from 'react-router';
+
+
+// css 
+
+export default function Partners() {
+
+    return (
+        <div id='Partners'>
+            <Outlet/>
+        </div>
+    )
+}

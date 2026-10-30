@@ -1,0 +1,45 @@
+// depends 
+import LinkData from "../../Models/LinkData";
+import { Link } from "react-router";
+
+// assets 
+import logo from '../../assets/img/audio-contractors-new-logo-with-llc-no-tag-line.svg'
+
+// css 
+
+export default function Nav() {
+
+    const nav_links = [
+        new LinkData('navlink_service','Services', '/services'),
+        new LinkData('navlink_gallery','Galleries','/gallery'),
+        new LinkData('navlink_contact','Contact', '/contact'),
+        new LinkData('navlink_payment','Pay Online', '/'),
+        new LinkData('navlink_careers','Careers', '/careers')
+    ];
+
+    return(
+        <div id="Nav" className="w-full h-full flex items-center justify-between lg:justify-around p-4 shadow-yellow-300 shadow-3xl/100">
+            <div className="w-125 h-full">
+                <Link to='/'>
+                    <img src={logo} className=" h-12 w-75 lg:w-125 object-contain object-center" />
+                </Link>
+            </div>
+            <div className="w-4/5 justify-around items-center hidden lg:flex">
+                { nav_links.map((item) => {
+                    return(
+                        <Link 
+                            key={item.key} 
+                            to={item.url}
+                            className="font-bold text-xl transition-discrete transition duration-75 hover:text-contrast-pink-500"
+                        >{item.display}</Link>
+                    )
+                })}
+            </div>
+            <div className="w-1/6 md:w-1/12 flex-col items-center justify-between lg:hidden">
+                <div className="border w-full sm:w-4/5 h-2 bg-white rounded-2xl my-4"></div>
+                <div className="border w-full sm:w-4/5 h-2 bg-white rounded-2xl my-4"></div>
+                <div className="border w-full sm:w-4/5 h-2 bg-white rounded-2xl my-4"></div>
+            </div>
+        </div>
+    )
+};

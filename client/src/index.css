@@ -1,0 +1,41 @@
+/* imports tailwind */
+@import "tailwindcss";
+
+/* colors */
+@theme {
+	/* Primary blue: #0B72B6 */
+     --color-primary-blue-100: #cee3f0;
+     --color-primary-blue-200: #9dc7e2;
+     --color-primary-blue-300: #6daad3;
+     --color-primary-blue-400: #3c8ec5;
+     --color-primary-blue-500: #0b72b6;
+     --color-primary-blue-600: #095b92;
+     --color-primary-blue-700: #07446d;
+     --color-primary-blue-800: #042e49;
+     --color-primary-blue-900: #021724;
+
+	/* contrast pink: #EEAECA */
+     --color-contrast-pink-100: #fceff4;
+     --color-contrast-pink-200: #f8dfea;
+     --color-contrast-pink-300: #f5cedf;
+     --color-contrast-pink-400: #f1bed5;
+     --color-contrast-pink-500: #eeaeca;
+     --color-contrast-pink-600: #be8ba2;
+     --color-contrast-pink-700: #8f6879;
+     --color-contrast-pink-800: #5f4651;
+     --color-contrast-pink-900: #302328;
+
+	/* system feedback */
+	--color-alert: ##f53333;
+	--color-success: #66b366;
+
+}
+
+/* fonts */
+@theme {
+
+	/* font theme for tailwind */
+	--font-sans: InterVariable, sans-serif;
+	--font-sans--font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+
+}
