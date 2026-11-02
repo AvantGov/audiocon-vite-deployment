@@ -1,463 +1,1071 @@
+// classes 
+import Brand from "../../Models/data/Brand.js";
+
 export const brands = [
-  {
-    url: "https://ambisonicsystems.com/",
-    lable: "Ambisonic",
-    finalid: "BND1",
-    imageURL: "../assets/icons/",
-  },
-  {
-    url: "https://www.accessnetworks.com/",
-    lable: "Access Networks",
-    finalid: "BND2",
-  },
-  {
-    url: "https://www.arcam.co.uk/our-products.htm",
-    lable: "Arcam",
-    finalid: "BND3",
-  },
-  {
-    url: "https://www.artnovion.com/",
-    lable: "Artnovion Acoustics",
-    finalid: "BND4",
-  },
-  {
-    url: "https://www.symetrix.co/partners/ashly/",
-    lable: "Ashly",
-    finalid: "BND5",
-  },
-  {
-    url: "https://www.asisecuritynow.com/",
-    lable: "ASI Security Systems",
-    finalid: "BND6",
-  },
-  { url: "https://www.acinfinity.com/", lable: "AC Infinity", finalid: "BND7" },
-  { url: "https://www.anthemav.com/", lable: "Anthem", finalid: "BND8" },
-  {
-    url: "http://araknisnetworks.com/",
-    lable: "Araknis Networks",
-    finalid: "BND9",
-  },
-  { url: "http://www.atlona.com/", lable: "Atlona", finalid: "BND10" },
-  { url: "https://www.atlasied.com/", lable: "Atlas IED", finalid: "BND11" },
-  { url: "https://avproedge.com/", lable: "AV Proedge", finalid: "BND12" },
-  {
-    url: "http://www.audiocontrol.com/index.aspx",
-    lable: "Audio Control",
-    finalid: "BND13",
-  },
-  {
-    url: "http://www.audio-technica.com/cms/site/c35da94027e94819/index.html",
-    lable: "AudioTechnica",
-    finalid: "BND14",
-  },
-  { url: "http://www.auralex.com/", lable: "Auralex", finalid: "BND15" },
-  {
-    url: "https://www.baldwinhardware.com/",
-    lable: "Baldwin Locks",
-    finalid: "BND16",
-  },
-  { url: "https://www.bluesound.com/", lable: "Bluesound", finalid: "BND17" },
-  { url: "https://www.brightsign.biz/", lable: "BrightSign", finalid: "BND18" },
-  {
-    url: "http://cambridgesound.com/qtpro-sound-masking/?gclid=CjwKCAjw47bLBRBkEiwABh-PkTRrtYiEMUrUrB9gtPJuceY2MUMenOSxJmR3gO-d_aBto1kCwIVkBxoCeTkQAvD_BwE",
-    lable: "Cambridge Sound Masking",
-    finalid: "BND19",
-  },
-  { url: "http://www.chiefmfg.com/", lable: "Chief", finalid: "BND20" },
-  { url: "https://www.clarecontrols.com/", lable: "Clare", finalid: "BND21" },
-  {
-    url: "http://www.contacta.co.uk/products#largearea",
-    lable: "Contacta Hearing Loops",
-    finalid: "BND22",
-  },
-  {
-    url: "https://www.classeaudio.com/",
-    lable: "Classe Audio",
-    finalid: "BND23",
-  },
-  { url: "http://www.control4.com/", lable: "Control 4", finalid: "BND24" },
-  { url: "https://www.crownaudio.com/en-US", lable: "Crown", finalid: "BND25" },
-  { url: "http://www.da-lite.com/", lable: "Da-Lite", finalid: "BND26" },
-  {
-    url: "https://www.danleysoundlabs.com/",
-    lable: "Danley Sound Labs",
-    finalid: "BND27",
-  },
-  { url: "http://www.dbxpro.com/", lable: "DBX Pro", finalid: "BND28" },
-  {
-    url: "https://www.definitivetechnology.com/",
-    lable: "Definitive Technology",
-    finalid: "BND29",
-  },
-  {
-    url: "https://usa.denon.com/us/home",
-    lable: "Denon + HEOS",
-    finalid: "BND30",
-  },
-  {
-    url: "http://www.digitalprojection.com/",
-    lable: "Digital Projection",
-    finalid: "BND31",
-  },
-  {
-    url: "https://www.dragonflyscreens.com/",
-    lable: "Dragonfly Projection Screens",
-    finalid: "big",
-  },
-  {
-    url: "http://www.earthquakesound.com/",
-    lable: "Earthquake",
-    finalid: "BND33",
-  },
-  {
-    url: "https://epson.com/projectors-and-displays",
-    lable: "Epson Projectors",
-    finalid: "BND34",
-  },
-  {
-    url: "https://www.furutech.com/products/",
-    lable: "Furutech",
-    finalid: "BND35",
-  },
-  {
-    url: "https://www.hegel.com/en/",
-    lable: "Hegel Music Systems",
-    finalid: "BND36",
-  },
-  {
-    url: "https://integrahometheater.com/",
-    lable: "Integra",
-    finalid: "BND37",
-  },
-  { url: "https://iportproducts.com/", lable: "iPort", finalid: "BND38" },
-  { url: "https://isoacoustics.com/", lable: "IsoAcoustics", finalid: "BND39" },
-  {
-    url: "https://www.jbl.com/home-audio/",
-    lable: "JBL Home Audio",
-    finalid: "BND40",
-  },
-  { url: "http://www.jblpro.com/www/home", lable: "JBL Pro", finalid: "BND41" },
-  {
-    url: "https://www.jblsynthesis.com/",
-    lable: "JBL Synthesis",
-    finalid: "BND42",
-  },
-  {
-    url: "https://jgeigershading.com/",
-    lable: "J. Geiger Shades",
-    finalid: "BND43",
-  },
-  {
-    url: "https://www.jlaudio.com/pages/home-audio",
-    lable: "JL Home Audio",
-    finalid: "BND44",
-  },
-  {
-    url: "http://justaddpower.com/implementation.html?gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUwLXvYMRTVcgGlpfblcRWaf6ZoI5joYxzVlEBePWeYavsdldCIFn5caAv0mEALw_wcB",
-    lable: "Just Add Power",
-    finalid: "BND45",
-  },
-  {
-    url: "http://procision.jvc.com/index.jsp",
-    lable: "JVC Projectors",
-    finalid: "BND46",
-  },
-  {
-    url: "https://www.kaleidescape.com/systems/movie-players-servers/",
-    lable: "Kaleidscape",
-    finalid: "BND47",
-  },
-  { url: "https://us.kef.com/", lable: "Kef", finalid: "BND48" },
-  { url: "https://kimber.com/", lable: "Kimber Kable", finalid: "BND49" },
-  { url: "http://www.klipsch.com/", lable: "Klipsch", finalid: "BND50" },
-  {
-    url: "https://www.klipsch.com/custom-install",
-    lable: "Klipsch Custom Install",
-    finalid: "BND51",
-  },
-  {
-    url: "https://www.klipsch.com/heritage-series-speakers",
-    lable: "Klipsch Heritage ",
-    finalid: "BND52",
-  },
-  { url: "http://www.klipsch.com/pro", lable: "Klipsch Pro", finalid: "BND53" },
-  { url: "https://klhaudio.com/", lable: "KLH Audio", finalid: "BND54" },
-  { url: "[https://www.kramerav.com/", lable: "Kramer AV", finalid: "BND55" },
-  {
-    url: "http://www.kramerus.com/",
-    lable: "Kramer Electronics",
-    finalid: "BND56",
-  },
-  { url: "https://www.kwikset.com/", lable: "Kwikset Locks", finalid: "BND57" },
-  { url: "http://labgruppen.com/", lable: "Lab Gruppen", finalid: "BND58" },
-  { url: "https://www.leakaudio.com/", lable: "Leak Audio", finalid: "BND59" },
-  {
-    url: "https://leaprofessional.com/",
-    lable: "Lea Professional",
-    finalid: "BND60",
-  },
-  {
-    url: "https://www.legrand.us/audiovisual",
-    lable: "Legrand AV",
-    finalid: "BND61",
-  },
-  {
-    url: "https://www.lexicon.com/products/",
-    lable: "Lexicon",
-    finalid: "BND62",
-  },
-  {
-    url: "https://www.listentech.com/listentalk/?utm_source=google&utm_medium=cpc&utm_campaign=1444385987&utm_content=61868842928&utm_term=listen%20technologies&source=paid_digital&gad_source=1&gclid=EAIaIQobChMI__vVu47ChAMV8llHAR3YGwFWEAAYASAAEgI5ZfD_BwE",
-    lable: "Listen Technologies",
-    finalid: "BND63",
-  },
-  { url: "http://www.lge.com/us/index.jsp", lable: "LG", finalid: "BND64" },
-  {
-    url: "https://www.logitech.com/en-us?&utm_source=google&utm_medium=cpc&utm_campaign=Logitech%20-%20DTX%20-%20Brand%20Term%20-%20General%20-%20Logitech%20Term%20-%20ROAS%20-%20US&gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUw_MvezIbJHcJGKxX7DuDNII65ZvCpyZH8g9-cE2Iar8J0bKWBs9ksaAvhbEALw_wcB",
-    lable: "Logitech",
-    finalid: "BND65",
-  },
-  { url: "https://www.lowellmfg.com/", lable: "Lowell", finalid: "BND66" },
-  {
-    url: "https://www.lumasurveillance.com/",
-    lable: "Luma Surveillance",
-    finalid: "BND67",
-  },
-  { url: "http://www.lutron.com/", lable: "Lutron", finalid: "BND68" },
-  {
-    url: "https://www.lutron.com/en-US/Products/Pages/WholeHomeSystems/Homeworks/Overview.aspx",
-    lable: "Lutron HomeWorks",
-    finalid: "BND69",
-  },
-  {
-    url: "https://www.lutron.com/en-US/Residential-Commercial-Solutions/Pages/Residential-Solutions/ShadingSolutions.aspx",
-    lable: "Lutron Shades",
-    finalid: "BND70",
-  },
-  { url: "https://madvrenvy.com/", lable: "MadVR Labs", finalid: "BND71" },
-  {
-    url: "http://www.us.marantz.com/us/pages/home.aspx",
-    lable: "Marantz",
-    finalid: "BND72",
-  },
-  {
-    url: "http://www.marklevinson.com/",
-    lable: "Mark Levinson",
-    finalid: "BND73",
-  },
-  {
-    url: "https://www.mantelmount.com/?gclid=CjwKCAjw_dTMBRBHEiwApIzn_ESKeM39q6CdUXUEUnce3b--eEU-D0gisymxaYXFILV0PeEON0UaNxoCFS4QAvD_BwE",
-    lable: "MantleMount",
-    finalid: "BND74",
-  },
-  {
-    url: "https://www.legrandav.com/products/middle_atlantic_products",
-    lable: "Middle Atlantic",
-    finalid: "BND75",
-  },
-  {
-    url: "https://www.mofidistribution.com/our-brands",
-    lable: "MoFI",
-    finalid: "BND76",
-  },
-  { url: "http://www.tvlift.com/", lable: "Nexus", finalid: "BND77" },
-  { url: "http://www.nuvotechnologies.com/", lable: "NuVo", finalid: "BND78" },
-  {
-    url: "https://www.pakedge.com/",
-    lable: "Pakedge Networks",
-    finalid: "BND79",
-  },
-  { url: "http://www.panasonic.com/", lable: "Panasonic", finalid: "BND80" },
-  { url: "https://www.pangeaaudio.com/", lable: "Pangea", finalid: "BND81" },
-  {
-    url: "https://www.peachtreeaudio.com/",
-    lable: "Peachtree Audio",
-    finalid: "BND82",
-  },
-  {
-    url: "https://www.polkaudio.com/en-us/",
-    lable: "Polk Audio",
-    finalid: "BND83",
-  },
-  {
-    url: "https://www.powersoft.com/en/",
-    lable: "Powersoft",
-    finalid: "BND84",
-  },
-  { url: "https://www.presonus.com/", lable: "Presonus", finalid: "BND85" },
-  {
-    url: "https://www.primaluna-usa.com/",
-    lable: "PrimaLuna",
-    finalid: "BND86",
-  },
-  { url: "https://ptzoptics.com/", lable: "PTZ Optics", finalid: "BND87" },
-  {
-    url: "http://www.omnimount.com/consumer/Default.aspx",
-    lable: "Omnimount",
-    finalid: "BND88",
-  },
-  {
-    url: "https://onkyousa.com/?gad_source=1&gclid=EAIaIQobChMIjeXDw4fChAMV6zfUAR2XTwYTEAAYASAAEgKvcfD_BwE",
-    lable: "Onkyo",
-    finalid: "BND89",
-  },
-  {
-    url: "https://originacoustics.com/",
-    lable: "Origin Acoustics",
-    finalid: "BND90",
-  },
-  { url: "https://www.qsc.com/", lable: "QSC", finalid: "BND91" },
-  {
-    url: "https://www.qsc.com/products-solutions/q-sys/",
-    lable: "Q-SYS Control",
-    finalid: "BND92",
-  },
-  {
-    url: "https://www.pangeaaudio.com/brands/record-doctor",
-    lable: "Record Doctor",
-    finalid: "BND93",
-  },
-  { url: "https://www.paradigm.com/en/#", lable: "Paradigm", finalid: "BND94" },
-  {
-    url: "https://pioneerhomeusa.com/",
-    lable: "Pioneer Home Audio",
-    finalid: "BND95",
-  },
-  {
-    url: "http://www.puritanaudiolabs.com/",
-    lable: "Puritan Audio Labs",
-    finalid: "BND96",
-  },
-  {
-    url: "https://www.rdlnet.com/index.php?language=2",
-    lable: "Radio Design Labs",
-    finalid: "BND97",
-  },
-  { url: "https://rel.net/", lable: "REL", finalid: "BND98" },
-  { url: "http://www.revelspeakers.com/", lable: "Revel", finalid: "BND99" },
-  { url: "https://ring.com/", lable: "Ring", finalid: "BND100" },
-  { url: "https://rowoneht.com/", lable: "Rowone Seating", finalid: "BND101" },
-  { url: "https://www.russound.com/", lable: "Russound", finalid: "BND102" },
-  {
-    url: "http://www.salamanderdesigns.com/",
-    lable: "Salamander Designs",
-    finalid: "BND103",
-  },
-  {
-    url: "http://www.samsung.com/us/consumer/index.html",
-    lable: "Samsung",
-    finalid: "BND104",
-  },
-  { url: "http://www.sanus.com/us/en/", lable: "Sanus", finalid: "BND105" },
-  {
-    url: "http://www.screeninnovations.com/",
-    lable: "Screen Innovations (SI)",
-    finalid: "BND106",
-  },
-  { url: "https://www.seura.com/", lable: "Seura", finalid: "BND107" },
-  { url: "http://www.schlage.com/", lable: "Schlage", finalid: "BND108" },
-  { url: "http://www.shure.com/americas", lable: "Shure", finalid: "BND109" },
-  {
-    url: "https://solidsteel.it/?gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUzvSLXb7c1LsMDr4_P_pE3CMd203Q9SUIUKE5bOK-49yOJ1XOIpyTMaAjHkEALw_wcB",
-    lable: "Solid Steel",
-    finalid: "BND110",
-  },
-  { url: "http://www.sonos.com/en-us/home", lable: "Sonos", finalid: "BND111" },
-  { url: "http://www.sony.com/index.php", lable: "Sony", finalid: "BND112" },
-  {
-    url: "http://www.sonypremiumhome.com/receivers/",
-    lable: "Sony ES",
-    finalid: "BND113",
-  },
-  {
-    url: "https://pro.sony/ue_US/products/professional-displays/product-line-up",
-    lable: "Sony Professional Displays",
-    finalid: "BND114",
-  },
-  {
-    url: "http://www.sonypremiumhome.com/projectors/",
-    lable: "Sony Projectors",
-    finalid: "BND115",
-  },
-  {
-    url: "https://www.stealthacoustics.com/",
-    lable: "Stealth Acoustics",
-    finalid: "BND116",
-  },
-  {
-    url: "http://www.stewartfilmscreen.com/",
-    lable: "Stewart Filmscreens",
-    finalid: "BND117",
-  },
-  {
-    url: "http://www.sunbritetv.com/",
-    lable: "SunBrite TV",
-    finalid: "BND118",
-  },
-  { url: "http://espsurgex.com/surgex/", lable: "Surge X", finalid: "BND119" },
-  { url: "https://www.symetrix.co/", lable: "Symmetrix", finalid: "BND120" },
-  { url: "http://www.tdgaudio.com/", lable: "TDG Audio", finalid: "BND121" },
-  { url: "http://www.tannoy.com/", lable: "Tannoy", finalid: "BND122" },
-  {
-    url: "https://www.tlnetworx.com/",
-    lable: "Techlogix Networx",
-    finalid: "BND123",
-  },
-  {
-    url: "http://www.triadspeakers.com/",
-    lable: "Triad Speakers",
-    finalid: "BND124",
-  },
-  {
-    url: "http://www.universalremote.com/",
-    lable: "Universal Control (URC Remote)",
-    finalid: "big",
-  },
-  {
-    url: "https://www.velodyneacoustics.com/en/",
-    lable: "Velodyn Acoustics",
-    finalid: "BND126",
-  },
-  {
-    url: "https://www.vincent-tac.de/en/home.html",
-    lable: "Vincent Audio",
-    finalid: "BND127",
-  },
-  {
-    url: "https://www.snapav.com/shop/en/snapav/surge-conditioning",
-    lable: "Wattbox Power and IP Control",
-    finalid: "big",
-  },
-  {
-    url: "http://www.wbtusa.com/pages/contact.html",
-    lable: "WBT",
-    finalid: "BND129",
-  },
-  { url: "https://www.wiimhome.com/", lable: "Wiim", finalid: "BND130" },
-  { url: "http://www.xantech.com/", lable: "Xantech", finalid: "BND131" },
-  {
-    url: "http://www.yaleresidential.com/en/yale/yaleresidential-com/Real-Living/",
-    lable: "Yale Real Living",
-    finalid: "BND132",
-  },
-  {
-    url: "https://usa.yamaha.com/products/audio_visual/index.html",
-    lable: "Yamaha",
-    finalid: "BND133",
-  },
-  { url: "https://www.zeevee.com/", lable: "ZeeVee", finalid: "BND134" },
-];
+  new Brand ({
+    key: 'BND1',
+    icon: '/restart.svg',
+    name: 'Ambisonic',
+    path: 'https://ambisonicsystems.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND2',
+    icon: '/restart.svg',
+    name: 'Access Networks',
+    path: 'https://www.accessnetworks.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND3',
+    icon: '/restart.svg',
+    name: 'Arcam',
+    path: 'https://www.arcam.co.uk/our-products.htm',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND4',
+    icon: '/restart.svg',
+    name: 'Artnovion Acoustics',
+    path: 'https://www.artnovion.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND5',
+    icon: '/restart.svg',
+    name: 'Ashly',
+    path: 'https://www.symetrix.co/partners/ashly/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND6',
+    icon: '/restart.svg',
+    name: 'ASI Security Systems',
+    path: 'https://www.asisecuritynow.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND7',
+    icon: '/restart.svg',
+    name: 'AC Infinity',
+    path: 'https://www.acinfinity.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND8',
+    icon: '/restart.svg',
+    name: 'Anthem',
+    path: 'https://www.anthemav.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND9',
+    icon: '',
+    name: 'Araknis Networks',
+    path: 'http://araknisnetworks.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND10',
+    icon: '',
+    name: 'Atlona',
+    path: 'http://www.atlona.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND11',
+    icon: '',
+    name: 'Atlas IED',
+    path: 'https://www.atlasied.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND12',
+    icon: '',
+    name: 'AV Proedge',
+    path: 'https://avproedge.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND13',
+    icon: '',
+    name: 'Audio Control',
+    path: 'http://www.audiocontrol.com/index.aspx',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND14',
+    icon: '',
+    name: 'AudioTechnica',
+    path: 'http://www.audio-technica.com/cms/site/c35da94027e94819/index.html',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND15',
+    icon: '',
+    name: 'Auralex',
+    path: 'http://www.auralex.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND16',
+    icon: '',
+    name: 'Baldwin Locks',
+    path: 'https://www.baldwinhardware.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND17',
+    icon: '',
+    name: 'Bluesound',
+    path: 'https://www.bluesound.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND18',
+    icon: '',
+    name: 'BrightSign',
+    path: 'https://www.brightsign.biz/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND19',
+    icon: '',
+    name: 'Cambridge Sound Masking',
+    path: 'http://cambridgesound.com/qtpro-sound-masking/?gclid=CjwKCAjw47bLBRBkEiwABh-PkTRrtYiEMUrUrB9gtPJuceY2MUMenOSxJmR3gO-d_aBto1kCwIVkBxoCeTkQAvD_BwE',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND20',
+    icon: '',
+    name: 'Chief',
+    path: 'http://www.chiefmfg.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND21',
+    icon: '',
+    name: 'Clare',
+    path: 'https://www.clarecontrols.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND22',
+    icon: '',
+    name: 'Contacta Hearing Loops',
+    path: 'http://www.contacta.co.uk/products#largearea',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND23',
+    icon: '',
+    name: 'Classe Audio',
+    path: 'https://www.classeaudio.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND24',
+    icon: '',
+    name: 'Control 4',
+    path: 'http://www.control4.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND25',
+    icon: '',
+    name: 'Crown',
+    path: 'https://www.crownaudio.com/en-US',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND26',
+    icon: '',
+    name: 'Da-Lite',
+    path: 'http://www.da-lite.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND27',
+    icon: '',
+    name: 'Danley Sound Labs',
+    path: 'https://www.danleysoundlabs.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND28',
+    icon: '',
+    name: 'DBX Pro',
+    path: 'http://www.dbxpro.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND29',
+    icon: '',
+    name: 'Definitive Technology',
+    path: 'https://www.definitivetechnology.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND30',
+    icon: '',
+    name: 'Denon + HEOS',
+    path: 'https://usa.denon.com/us/home',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND31',
+    icon: '',
+    name: 'Digital Projection',
+    path: 'http://www.digitalprojection.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'big',
+    icon: '',
+    name: 'Dragonfly Projection Screens',
+    path: 'https://www.dragonflyscreens.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND33',
+    icon: '',
+    name: 'Earthquake',
+    path: 'http://www.earthquakesound.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND34',
+    icon: '',
+    name: 'Epson Projectors',
+    path: 'https://epson.com/projectors-and-displays',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND35',
+    icon: '',
+    name: 'Furutech',
+    path: 'https://www.furutech.com/products/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND36',
+    icon: '',
+    name: 'Hegel Music Systems',
+    path: 'https://www.hegel.com/en/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND37',
+    icon: '',
+    name: 'Integra',
+    path: 'https://integrahometheater.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND38',
+    icon: '',
+    name: 'iPort',
+    path: 'https://iportproducts.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND39',
+    icon: '',
+    name: 'IsoAcoustics',
+    path: 'https://isoacoustics.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND40',
+    icon: '',
+    name: 'JBL Home Audio',
+    path: 'https://www.jbl.com/home-audio/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND41',
+    icon: '',
+    name: 'JBL Pro',
+    path: 'http://www.jblpro.com/www/home',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND42',
+    icon: '',
+    name: 'JBL Synthesis',
+    path: 'https://www.jblsynthesis.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND43',
+    icon: '',
+    name: 'J. Geiger Shades',
+    path: 'https://jgeigershading.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND44',
+    icon: '',
+    name: 'JL Home Audio',
+    path: 'https://www.jlaudio.com/pages/home-audio',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND45',
+    icon: '',
+    name: 'Just Add Power',
+    path: 'http://justaddpower.com/implementation.html?gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUwLXvYMRTVcgGlpfblcRWaf6ZoI5joYxzVlEBePWeYavsdldCIFn5caAv0mEALw_wcB',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND46',
+    icon: '',
+    name: 'JVC Projectors',
+    path: 'http://procision.jvc.com/index.jsp',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND47',
+    icon: '',
+    name: 'Kaleidscape',
+    path: 'https://www.kaleidescape.com/systems/movie-players-servers/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND48',
+    icon: '',
+    name: 'Kef',
+    path: 'https://us.kef.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND49',
+    icon: '',
+    name: 'Kimber Kable',
+    path: 'https://kimber.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND50',
+    icon: '',
+    name: 'Klipsch',
+    path: 'http://www.klipsch.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND51',
+    icon: '',
+    name: 'Klipsch Custom Install',
+    path: 'https://www.klipsch.com/custom-install',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND52',
+    icon: '',
+    name: 'Klipsch Heritage ',
+    path: 'https://www.klipsch.com/heritage-series-speakers',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND53',
+    icon: '',
+    name: 'Klipsch Pro',
+    path: 'http://www.klipsch.com/pro',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND54',
+    icon: '',
+    name: 'KLH Audio',
+    path: 'https://klhaudio.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND55',
+    icon: '',
+    name: 'Kramer AV',
+    path: '[https://www.kramerav.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND56',
+    icon: '',
+    name: 'Kramer Electronics',
+    path: 'http://www.kramerus.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND57',
+    icon: '',
+    name: 'Kwikset Locks',
+    path: 'https://www.kwikset.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND58',
+    icon: '',
+    name: 'Lab Gruppen',
+    path: 'http://labgruppen.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND59',
+    icon: '',
+    name: 'Leak Audio',
+    path: 'https://www.leakaudio.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND60',
+    icon: '',
+    name: 'Lea Professional',
+    path: 'https://leaprofessional.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND61',
+    icon: '',
+    name: 'Legrand AV',
+    path: 'https://www.legrand.us/audiovisual',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND62',
+    icon: '',
+    name: 'Lexicon',
+    path: 'https://www.lexicon.com/products/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND63',
+    icon: '',
+    name: 'Listen Technologies',
+    path: 'https://www.listentech.com/listentalk/?utm_source=google&utm_medium=cpc&utm_campaign=1444385987&utm_content=61868842928&utm_term=listen%20technologies&source=paid_digital&gad_source=1&gclid=EAIaIQobChMI__vVu47ChAMV8llHAR3YGwFWEAAYASAAEgI5ZfD_BwE',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND64',
+    icon: '',
+    name: 'LG',
+    path: 'http://www.lge.com/us/index.jsp',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND65',
+    icon: '',
+    name: 'Logitech',
+    path: 'https://www.logitech.com/en-us?&utm_source=google&utm_medium=cpc&utm_campaign=Logitech%20-%20DTX%20-%20Brand%20Term%20-%20General%20-%20Logitech%20Term%20-%20ROAS%20-%20US&gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUw_MvezIbJHcJGKxX7DuDNII65ZvCpyZH8g9-cE2Iar8J0bKWBs9ksaAvhbEALw_wcB',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND66',
+    icon: '',
+    name: 'Lowell',
+    path: 'https://www.lowellmfg.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND67',
+    icon: '',
+    name: 'Luma Surveillance',
+    path: 'https://www.lumasurveillance.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND68',
+    icon: '',
+    name: 'Lutron',
+    path: 'http://www.lutron.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND69',
+    icon: '',
+    name: 'Lutron HomeWorks',
+    path: 'https://www.lutron.com/en-US/Products/Pages/WholeHomeSystems/Homeworks/Overview.aspx',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND70',
+    icon: '',
+    name: 'Lutron Shades',
+    path: 'https://www.lutron.com/en-US/Residential-Commercial-Solutions/Pages/Residential-Solutions/ShadingSolutions.aspx',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND71',
+    icon: '',
+    name: 'MadVR Labs',
+    path: 'https://madvrenvy.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND72',
+    icon: '',
+    name: 'Marantz',
+    path: 'http://www.us.marantz.com/us/pages/home.aspx',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND73',
+    icon: '',
+    name: 'Mark Levinson',
+    path: 'http://www.marklevinson.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND74',
+    icon: '',
+    name: 'MantleMount',
+    path: 'https://www.mantelmount.com/?gclid=CjwKCAjw_dTMBRBHEiwApIzn_ESKeM39q6CdUXUEUnce3b--eEU-D0gisymxaYXFILV0PeEON0UaNxoCFS4QAvD_BwE',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND75',
+    icon: '',
+    name: 'Middle Atlantic',
+    path: 'https://www.legrandav.com/products/middle_atlantic_products',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND76',
+    icon: '',
+    name: 'MoFI',
+    path: 'https://www.mofidistribution.com/our-brands',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND77',
+    icon: '',
+    name: 'Nexus',
+    path: 'http://www.tvlift.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND78',
+    icon: '',
+    name: 'NuVo',
+    path: 'http://www.nuvotechnologies.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND79',
+    icon: '',
+    name: 'Pakedge Networks',
+    path: 'https://www.pakedge.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND80',
+    icon: '',
+    name: 'Panasonic',
+    path: 'http://www.panasonic.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND81',
+    icon: '',
+    name: 'Pangea',
+    path: 'https://www.pangeaaudio.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND82',
+    icon: '',
+    name: 'Peachtree Audio',
+    path: 'https://www.peachtreeaudio.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND83',
+    icon: '',
+    name: 'Polk Audio',
+    path: 'https://www.polkaudio.com/en-us/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND84',
+    icon: '',
+    name: 'Powersoft',
+    path: 'https://www.powersoft.com/en/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND85',
+    icon: '',
+    name: 'Presonus',
+    path: 'https://www.presonus.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND86',
+    icon: '',
+    name: 'PrimaLuna',
+    path: 'https://www.primaluna-usa.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND87',
+    icon: '',
+    name: 'PTZ Optics',
+    path: 'https://ptzoptics.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND88',
+    icon: '',
+    name: 'Omnimount',
+    path: 'http://www.omnimount.com/consumer/Default.aspx',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND89',
+    icon: '',
+    name: 'Onkyo',
+    path: 'https://onkyousa.com/?gad_source=1&gclid=EAIaIQobChMIjeXDw4fChAMV6zfUAR2XTwYTEAAYASAAEgKvcfD_BwE',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND90',
+    icon: '',
+    name: 'Origin Acoustics',
+    path: 'https://originacoustics.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND91',
+    icon: '',
+    name: 'QSC',
+    path: 'https://www.qsc.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND92',
+    icon: '',
+    name: 'Q-SYS Control',
+    path: 'https://www.qsc.com/products-solutions/q-sys/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND93',
+    icon: '',
+    name: 'Record Doctor',
+    path: 'https://www.pangeaaudio.com/brands/record-doctor',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND94',
+    icon: '',
+    name: 'Paradigm',
+    path: 'https://www.paradigm.com/en/#',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND95',
+    icon: '',
+    name: 'Pioneer Home Audio',
+    path: 'https://pioneerhomeusa.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND96',
+    icon: '',
+    name: 'Puritan Audio Labs',
+    path: 'http://www.puritanaudiolabs.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND97',
+    icon: '',
+    name: 'Radio Design Labs',
+    path: 'https://www.rdlnet.com/index.php?language=2',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND98',
+    icon: '',
+    name: 'REL',
+    path: 'https://rel.net/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND99',
+    icon: '',
+    name: 'Revel',
+    path: 'http://www.revelspeakers.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND100',
+    icon: '',
+    name: 'Ring',
+    path: 'https://ring.com/',
+    description: '',
+    params: []
+  }),
+    new Brand ({
+    key: 'BND102',
+    icon: '',
+    name: 'Russound',
+    path: 'https://www.russound.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND103',
+    icon: '',
+    name: 'Salamander Designs',
+    path: 'http://www.salamanderdesigns.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND104',
+    icon: '',
+    name: 'Samsung',
+    path: 'http://www.samsung.com/us/consumer/index.html',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND105',
+    icon: '',
+    name: 'Sanus',
+    path: 'http://www.sanus.com/us/en/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND106',
+    icon: '',
+    name: 'Screen Innovations (SI)',
+    path: 'http://www.screeninnovations.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND107',
+    icon: '',
+    name: 'Seura',
+    path: 'https://www.seura.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND108',
+    icon: '',
+    name: 'Schlage',
+    path: 'http://www.schlage.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND109',
+    icon: '',
+    name: 'Shure',
+    path: 'http://www.shure.com/americas',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND110',
+    icon: '',
+    name: 'Solid Steel',
+    path: 'https://solidsteel.it/?gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUzvSLXb7c1LsMDr4_P_pE3CMd203Q9SUIUKE5bOK-49yOJ1XOIpyTMaAjHkEALw_wcB',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND111',
+    icon: '',
+    name: 'Sonos',
+    path: 'http://www.sonos.com/en-us/home',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND112',
+    icon: '',
+    name: 'Sony',
+    path: 'http://www.sony.com/index.php',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND113',
+    icon: '',
+    name: 'Sony ES',
+    path: 'http://www.sonypremiumhome.com/receivers/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND114',
+    icon: '',
+    name: 'Sony Professional Displays',
+    path: 'https://pro.sony/ue_US/products/professional-displays/product-line-up',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND115',
+    icon: '',
+    name: 'Sony Projectors',
+    path: 'http://www.sonypremiumhome.com/projectors/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND116',
+    icon: '',
+    name: 'Stealth Acoustics',
+    path: 'https://www.stealthacoustics.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND117',
+    icon: '',
+    name: 'Stewart Filmscreens',
+    path: 'http://www.stewartfilmscreen.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND118',
+    icon: '',
+    name: 'SunBrite TV',
+    path: 'http://www.sunbritetv.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND119',
+    icon: '',
+    name: 'Surge X',
+    path: 'http://espsurgex.com/surgex/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND120',
+    icon: '',
+    name: 'Symmetrix',
+    path: 'https://www.symetrix.co/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND121',
+    icon: '',
+    name: 'TDG Audio',
+    path: 'http://www.tdgaudio.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND122',
+    icon: '',
+    name: 'Tannoy',
+    path: 'http://www.tannoy.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND123',
+    icon: '',
+    name: 'Techlogix Networx',
+    path: 'https://www.tlnetworx.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND124',
+    icon: '',
+    name: 'Triad Speakers',
+    path: 'http://www.triadspeakers.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'big',
+    icon: '',
+    name: 'Universal Control (URC Remote)',
+    path: 'http://www.universalremote.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND126',
+    icon: '',
+    name: 'Velodyn Acoustics',
+    path: 'https://www.velodyneacoustics.com/en/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND127',
+    icon: '',
+    name: 'Vincent Audio',
+    path: 'https://www.vincent-tac.de/en/home.html',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'big',
+    icon: '',
+    name: 'Wattbox Power and IP Control',
+    path: 'https://www.snapav.com/shop/en/snapav/surge-conditioning',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND129',
+    icon: '',
+    name: 'WBT',
+    path: 'http://www.wbtusa.com/pages/contact.html',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND130',
+    icon: '',
+    name: 'Wiim',
+    path: 'https://www.wiimhome.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND131',
+    icon: '',
+    name: 'Xantech',
+    path: 'http://www.xantech.com/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND132',
+    icon: '',
+    name: 'Yale Real Living',
+    path: 'http://www.yaleresidential.com/en/yale/yaleresidential-com/Real-Living/',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND133',
+    icon: '',
+    name: 'Yamaha',
+    path: 'https://usa.yamaha.com/products/audio_visual/index.html',
+    description: '',
+    params: []
+  }),
+  new Brand ({
+    key: 'BND134',
+    icon: '',
+    name: 'ZeeVee',
+    path: 'https://www.zeevee.com/',
+    description: '',
+    params: []
+  }),
+]
 
-// ! timestamp (do not add to code, for record keeping only)
-// 08 - 17 - 2024;
-// 03 - 15 - 2024 when i made this change, we added a letter with Z so i have to unhide that in the code manually. should be a CSS change
-// 08 - 17 -2024 had to add "wattbox power and IP control" to the consdieration set for having an ID of "big", i know i am breaking convention here but it does work
-
-// ! IMPORTANT:
-// due to some bugs with the parsing library, there are some weird characters that will apear due to some sort of character mis-matching AFAIK.
-// I have tried to fix it a couple times and can't.
-
-// Make sure to use ctrl+F to search for the below items and make the replacement to make this easier on yourself.
-
-// "\xa0" === " " (a single space)
-// "None" === enter the name of the brand here. (seems to be due to the HTML data set?) (Sony and Presonus tend to be this way)
+    

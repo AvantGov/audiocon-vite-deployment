@@ -7,5 +7,4 @@ export default class LinkData {
         this.params = params;
         this.icon = icon;
     }
-
-}
+};

@@ -1,68 +1,68 @@
-// depends 
+// classes
+import Testimonial from "../../Models/data/Testimonial";
 
-// css 
+const testimonials = [
+    new Testimonial({
+        key: 'testimonial_1',
+        image: '/hero.jpg',
+        title: 'Something Title',
+        content: '\"I would not look any further than Audio Contractors; they bring the complete package from the design stage, to the installation, to the customer service.\"',
+        attribution: 'James T. Smith',
+        params: [],
+    }),
+    new Testimonial({
+        key: 'testimonial_2',
+        image: '/hero.jpg',
+        title: 'A Longer Title to Fill the Space',
+        content: '\"[They] had me practice accessing all 4 devices to make sure I understood how to get to each ones, and what settings needed to change to get there.\"',
+        attribution: 'James T. Smith',
+        params: [],
+    }),
+    new Testimonial({
+        key: 'testimonial_3',
+        image: '/hero.jpg',
+        title: 'The Long Title That Will Break the Line Break in the Line',
+        content: '\"I\'ve been a regular customer of Audio Contractors for nearly twenty years. I can honestly say that I\'ve never had a negative experience.\"',
+        attribution: 'James T. Smith',
+        params: [],
+    }),
+];
 
 export default function Testimonials() {
 
     return(
-        <section id="Testimonials" className="w-full relative isolate overflow-hidden bg-linear-to-b from-black from-1% to-primary-blue-400 px-12 lg:px-24 py-24 sm:py-32">
-        <div className="mx-auto mt-5 grid grid-col-1 lg:grid-cols-2 gap-1 lg:gap-8 items-center">
-            <figure className="w-full mt-5 lg:mt-10 bg-black/70 p-8 rounded-2xl">
-            <blockquote className="text-center text-xl/8 font-semibold text-white sm:text-2xl/9">
-                <p>
-                "I would not look any further than Audio Contractors; they bring the complete package from the design stage, to the installation, to the customer service."
-                </p>
-            </blockquote>
-            <figcaption className="mt-10 hidden md:block">
-                <div className="mt-4 flex items-center justify-center space-x-3 text-base">
-                <div className="font-semibold text-white">Judith Black</div>
-                <svg width={3} height={3} viewBox="0 0 2 2" aria-hidden="true" className="fill-white">
-                    <circle r={1} cx={1} cy={1} />
-                </svg>
-                <div className="text-white/80">CEO of Workcation</div>
-                </div>
-            </figcaption>
-            </figure>
+        <div 
+            id="Testimonials"
+            className="flex flex-col gap-y-32 py-8 bg-linear-to-b from-black from-1% to-primary-blue-400"
+        >
+            {testimonials.map((item, index) => {
+                
+                let orient = index%2 === 0
+                
+                {/* ! don't change the classes her for the fade, they have to be written this way */}
+                function makeGradient () {
+                    return orient 
+                        ? '[mask-image:linear-gradient(to_left,black_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,black_15%,black_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
+                        : '[mask-image:linear-gradient(to_right,black_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,black_15%,black_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
+                }
 
-            <figure className="w-full mt-5 lg:mt-10 bg-black/70 p-8 rounded-2xl">
-            <blockquote className="text-center text-xl/8 font-semibold text-white sm:text-2xl/9">
-                <p>
-                "[They] had me practice accessing all 4 devices to make sure I understood how to get to each ones, and what settings needed to change to get there."
-                </p>
-            </blockquote>
-            <figcaption className="mt-10 hidden md:block">
-                <div className="mt-4 flex items-center justify-center space-x-3 text-base">
-                <div className="font-semibold text-white">Judith Black</div>
-                <svg width={3} height={3} viewBox="0 0 2 2" aria-hidden="true" className="fill-white">
-                    <circle r={1} cx={1} cy={1} />
-                </svg>
-                <div className="text-white/80">CEO of Workcation</div>
-                </div>
-            </figcaption>
-            </figure>
-
-            <figure className="w-full mt-5 lg:mt-10 bg-black/70 p-8 rounded-2xl">
-            <blockquote className="text-center text-xl/8 font-semibold text-white sm:text-2xl/9">
-                <p>
-                "I've been a regular customer of Audio Contractors for nearly twenty years. I can honestly say that I've never had a negative experience."
-                </p>
-            </blockquote>
-            <figcaption className="mt-10 hidden md:block">
-                <div className="mt-4 flex items-center justify-center space-x-3 text-base">
-                <div className="font-semibold text-white">Judith Black</div>
-                <svg width={3} height={3} viewBox="0 0 2 2" aria-hidden="true" className="fill-white">
-                    <circle r={1} cx={1} cy={1} />
-                </svg>
-                <div className="text-white/80">CEO of Workcation</div>
-                </div>
-            </figcaption>
-            </figure>
-            <div className="w-full h-full lg:h-1/4 flex items-center justify-center mt-10 bg-black/70 text-white p-4 rounded-2xl font-bold italic text-3xl text-center border-2 border-transparent transition duration-250 hover:text-black/70 hover:border-black/70 hover:bg-transparent">
-            <a href="http://www.google.com/" target="_blank" rel="noopenner referrer">
-            Read Our Reviews &#x2192;
-            </a>
-            </div>
+                return (
+                    <div 
+                        key={item.key} 
+                        id={item.key}
+                        className={`group flex ${orient ? 'flex-row-reverse' : ''} overflow-hidden`}
+                    >
+                        <div className="w-3/5 h-dvh overflow-hidden">
+                            <div className={`w-full h-full bg-cover ${`bg-[url(${item.image})]`} ${makeGradient()} group-hover:scale-110 duration-1000 ease-in-out`}></div>
+                        </div>
+                        <div className="w-2/5 my-auto p-8 flex flex-col gap-y-12 items-center">
+                            <h1 className="w-full text-left text-4xl font-light">{item.title !== '' ? item.title : ''}</h1>
+                            <div className="w-full text-left text-2xl font-bold">{item.content}</div>
+                            <div className="w-full text-right">{item.attribution}</div>
+                        </div>
+                    </div>
+                )
+            })}
         </div>
-        </section>
     )
 }

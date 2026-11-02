@@ -1,20 +1,82 @@
 // depends 
 import {Link} from 'react-router';
 
-// css 
+// classes
+import Service from '../../Models/data/Service';
+
+const services = [
+    new Service({
+        key: 'service_1',
+        title: 'Residential',
+        icon: '/restart.svg',
+        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
+        path: 'services/residential',
+        params: [],
+    }),
+    new Service({
+        key: 'service_2',
+        title: 'Commercial',
+        icon: '/restart.svg',
+        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
+        path: 'services/commercial',
+        params: [],
+    }),
+    new Service({
+        key: 'service_3',
+        title: 'Home Security',
+        icon: '/restart.svg',
+        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
+        path: 'services/home-security',
+        params: [],
+    }),
+    new Service({
+        key: 'service_4',
+        title: 'Something Else',
+        icon: '/restart.svg',
+        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
+        path: 'services/something-else',
+        params: [],
+    }),
+];
 
 export default function ServicesList() {
 
     return(
-        <div id="ServicesList" className='w-full h-full grid grid-cols-1 lg:grid-cols-2 py-12 shadow-2xl shadow-black'>
-            <div className='h-75 px-12 flex flex-col justify-center'>
-                <h3 className='text-4xl font-bold text-blue-300 text-center lg:text-start'>Services</h3>
-                <p className="italic mt-6 text-sm/6 text-white/80 w-full lg:w-3/4 text-center lg:text-start">We work with a constantly-growing list of vendors to offer products for end-to-end solutions that meet goals & budget alike. Distributed home or office audio, lighting control, surveillance systems, infrastructure prewire, networking, home theaters ... the list is just getting started.</p>
+        <div id="ServicesList" className='w-full h-full flex flex-col shadow-2xl shadow-black '>
+            
+            <div className='w-full py-8 flex flex-col items-center justify-center'>
+            
+                <h3 className='text-6xl font-bold text-blue-300 text-center'>Our Services</h3>
+                        
             </div>
-            <div className='h-full flex flex-col items-center justify-between'>
-                <Link className="h-25 lg:h-1/3 w-full flex items-center justify-center transition duration-250 text-3xl font-bold rounded-l-full hover:text-black hover:underline hover:bg-blue-400 hover:shadow-2xl/50 hover:shadow-contrast-pink-400/10" to='/services/residential'>Residential</Link>
-                <Link className="h-25 lg:h-1/3 w-full flex items-center justify-center transition duration-250 text-3xl font-bold rounded-l-full hover:text-black hover:underline hover:bg-blue-400 hover:shadow-2xl/50 hover:shadow-contrast-pink-400/10" to='/services/commercial'>Commercial</Link>
-                <Link className="h-25 lg:h-1/3 w-full flex items-center justify-center transition duration-250 text-3xl font-bold rounded-l-full hover:text-black hover:underline hover:bg-blue-400 hover:shadow-2xl/50 hover:shadow-contrast-pink-400/10" to='/services/brands'>Our Brands</Link>
+            
+            <div className='w-full h-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12'>
+
+                {services.map((item, index) => {
+
+                    // todo: make a "make background" util function that i can just pull around to all the places that i am doing it
+
+
+                    return (
+                        <Link 
+                            to={item.path}
+                            key={item.key}
+                            className='group'
+                        >
+                            <div className='min-h-max bg-[url("/hero.jpg")] bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'>
+                                <div className='w-full h-full bg-black/50 group-hover:bg-black/90 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000'>
+                                    <img 
+                                        src={item.icon}
+                                        className='w-8 h-8 group-hover:rotate-y-180 duration-1000'
+                                    />
+                                    <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.title}</div>
+                                    <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.content}</div>
+                                </div>
+                            </div>
+                        </Link>
+                    );
+                })}
+
             </div>
         </div>
     )

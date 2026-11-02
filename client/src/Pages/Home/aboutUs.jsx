@@ -8,12 +8,12 @@ export default function AboutUs() {
 
     return(
         <div id='AboutUs' className="px-4 lg:px-8 py-24 bg-linear-to-b from-primary-blue-900 from-10% to-black">
-            <div className="mx-auto max-w-7xl p-12 rounded-2xl lg:px-8 bg-white/10 shadow-2xl shadow-white/10">
+            <div className="mx-auto max-w-full p-12 rounded-2xl lg:px-8 bg-white/10 shadow-2xl shadow-white/10">
                 <div className="mx-auto max-w-3xl lg:mx-0">
                 <h2 className="text-4xl font-extrabold tracking-tight text-pretty text-primary-blue-300 sm:text-5xl">About Us</h2>
                 <p className="mt-2 text-lg/8 text-white/70 italic">I'm baby locavore etsy tattooed edison bulb godard green juice fam disrupt offal banh mi. Twee chillwave gluten-free jean shorts affogato pok pok.</p>
             </div>
-                <div className="mx-auto mt-5 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 border-t border-gray-700 pt-10 sm:mt-16 sm:pt-5 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+            <div className="mx-auto mt-5 grid max-w-2xl grid-cols-1 gap-x-24 gap-y-16 border-t border-gray-700 pt-10 sm:mt-16 sm:pt-5 lg:mx-0 lg:max-w-none lg:grid-cols-3">
 
                 <article className="flex max-w-xl flex-col items-start justify-between">
                     <div className="flex items-center gap-x-4 text-xs">

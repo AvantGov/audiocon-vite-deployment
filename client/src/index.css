@@ -39,3 +39,21 @@
 	--font-sans--font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
 
 }
+
+@layer components {
+     .form-text {
+          @apply p-2 border-2 border-black rounded-lg h-10 text-black
+     }
+     .form-select {
+          @apply p-2 border-2 border-black rounded-lg h-10 text-black
+     }
+     .form-textarea {
+          @apply p-2 h-32 border-2 border-black rounded-lg text-black overflow-y-scroll text-left align-top
+     }
+
+
+
+     .btn {
+          @apply rounded-4xl text-lg font-bold
+     }
+}

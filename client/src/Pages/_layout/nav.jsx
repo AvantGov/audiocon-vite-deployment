@@ -10,11 +10,11 @@ import logo from '../../assets/img/audio-contractors-new-logo-with-llc-no-tag-li
 export default function Nav() {
 
     const nav_links = [
+        new LinkData('navlink_projects','Projects', '/projects'),
         new LinkData('navlink_service','Services', '/services'),
-        new LinkData('navlink_gallery','Galleries','/gallery'),
+        new LinkData('navlink_brands','Brands', '/brands'),
         new LinkData('navlink_contact','Contact', '/contact'),
-        new LinkData('navlink_payment','Pay Online', '/'),
-        new LinkData('navlink_careers','Careers', '/careers')
+        // new LinkData('navlink_careers','Careers', '/careers')
     ];
 
     return(
