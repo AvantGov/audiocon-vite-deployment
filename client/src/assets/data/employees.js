@@ -10,6 +10,7 @@ export const employees = [
         img: '/employees/Jdeem.jpeg',
         year: '1998',
         dept: 'Management',
+        description: 'pabst lomo jean shorts dreamcatcher angela davis. Sound bath indigo dye pour-over sus dreamcatcher. Pickled polycule fam, af rams visible mending artisan fixie akerman fitzcarraldo vaporware solarpunk manifesting master cleanse mid-century. Brainrot tahini green juice dirtbag bicycle rights, indie sleaze affogato farm-to-table celiac poutine health goth.',
         params: []
     }),
     new Employee ({
@@ -20,6 +21,7 @@ export const employees = [
         img: '/employees/Bengwall.jpeg',
         year: '2015',
         dept: 'Management',
+        description: 'pabst lomo jean shorts dreamcatcher angela davis. Sound bath indigo dye pour-over sus dreamcatcher. Pickled polycule fam, af rams visible mending artisan fixie akerman fitzcarraldo vaporware solarpunk manifesting master cleanse mid-century. Brainrot tahini green juice dirtbag bicycle rights, indie sleaze affogato farm-to-table celiac poutine health goth.',
         params: []
     }),
     new Employee ({
@@ -30,6 +32,7 @@ export const employees = [
         img: '/employees/Khodgkins.jpg',
         year: '2014',
         dept: 'Management',
+        description: 'pabst lomo jean shorts dreamcatcher angela davis. Sound bath indigo dye pour-over sus dreamcatcher. Pickled polycule fam, af rams visible mending artisan fixie akerman fitzcarraldo vaporware solarpunk manifesting master cleanse mid-century. Brainrot tahini green juice dirtbag bicycle rights, indie sleaze affogato farm-to-table celiac poutine health goth.',
         params: []
     }),
     new Employee ({
@@ -40,6 +43,7 @@ export const employees = [
         img: '/employees/Egonzalez.jpg',
         year: '2014',
         dept: 'Admin',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -50,6 +54,7 @@ export const employees = [
         img: '/employees/Jtiffany.jpg',
         year: '1999',
         dept: 'Technician',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -60,6 +65,7 @@ export const employees = [
         img: '/employees/Bwright.jpeg',
         year: '2016',
         dept: 'Technician',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -70,6 +76,7 @@ export const employees = [
         img: '/employees/Dlucker.jpg',
         year: '2009',
         dept: 'Technician',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -80,6 +87,7 @@ export const employees = [
         img: '/employees/TKeate.jpg',
         year: '2022',
         dept: 'Technician',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -90,6 +98,7 @@ export const employees = [
         img: '/employees/Sdeitze.jpg',
         year: '2022',
         dept: 'Sales',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -100,6 +109,7 @@ export const employees = [
         img: '/employees/KeiPar.jpeg',
         year: '2022',
         dept: 'Sales',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -110,6 +120,7 @@ export const employees = [
         img: '/employees/Celethorp.jpg',
         year: '2019',
         dept: 'Admin',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -120,6 +131,7 @@ export const employees = [
         img: '/employees/Cbishop.jpg',
         year: '2019',
         dept: 'Technician',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -130,6 +142,7 @@ export const employees = [
         img: '/employees/Csharkey.jpeg',
         year: '2019',
         dept: 'Technician',
+        description: '',
         params: []
     }),
     new Employee ({
@@ -140,6 +153,7 @@ export const employees = [
         img: '/employees/Jkraabel.jpg',
         year: '2023',
         dept: 'Technician',
+        description: '',
         params: []
     }),
 ];

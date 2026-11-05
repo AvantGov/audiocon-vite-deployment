@@ -18,6 +18,7 @@ export default class Employee {
         this.img = data.img;
         this.year = data.year;
         this.dept = data.dept;
+        this.description = data.description;
         this.params = data.params;
     }
 };

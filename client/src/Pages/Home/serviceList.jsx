@@ -4,6 +4,7 @@ import {Link} from 'react-router';
 // classes
 import Service from '../../Models/data/Service';
 
+// TODO: this is just temporary data to get the interface up and running, will eventually import the dataset once it's in place 
 const services = [
     new Service({
         key: 'service_1',
