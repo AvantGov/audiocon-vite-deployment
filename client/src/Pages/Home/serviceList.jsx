@@ -1,44 +1,13 @@
 // depends 
+// data 
+import { categories } from '../../assets/data/categories';
+
+// comps
 import {Link} from 'react-router';
 
-// classes
-import Service from '../../Models/data/Service';
+// utils
+import toKebabCase from '../../utils/text/toKebabCase';
 
-// TODO: this is just temporary data to get the interface up and running, will eventually import the dataset once it's in place 
-const services = [
-    new Service({
-        key: 'service_1',
-        title: 'Residential',
-        icon: '/restart.svg',
-        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
-        path: 'services/residential',
-        params: [],
-    }),
-    new Service({
-        key: 'service_2',
-        title: 'Commercial',
-        icon: '/restart.svg',
-        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
-        path: 'services/commercial',
-        params: [],
-    }),
-    new Service({
-        key: 'service_3',
-        title: 'Home Security',
-        icon: '/restart.svg',
-        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
-        path: 'services/home-security',
-        params: [],
-    }),
-    new Service({
-        key: 'service_4',
-        title: 'Something Else',
-        icon: '/restart.svg',
-        content: 'This is some content that will go in here to fill the requirement of there being some content in the service where it is contentful.',
-        path: 'services/something-else',
-        params: [],
-    }),
-];
 
 export default function ServicesList() {
 
@@ -53,14 +22,13 @@ export default function ServicesList() {
             
             <div className='w-full h-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12'>
 
-                {services.map((item, index) => {
+                {categories.map((item, index) => {
 
                     // todo: make a "make background" util function that i can just pull around to all the places that i am doing it
 
-
                     return (
                         <Link 
-                            to={item.path}
+                            to={`/services/${toKebabCase(item.name)}`}
                             key={item.key}
                             className='group'
                         >
@@ -70,8 +38,8 @@ export default function ServicesList() {
                                         src={item.icon}
                                         className='w-8 h-8 group-hover:rotate-y-180 duration-1000'
                                     />
-                                    <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.title}</div>
-                                    <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.content}</div>
+                                    <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.name}</div>
+                                    <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.description}</div>
                                 </div>
                             </div>
                         </Link>

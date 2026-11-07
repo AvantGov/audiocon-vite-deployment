@@ -4,6 +4,7 @@ export default class Service {
         key: '',
         title: '',
         icon: '',
+        image: '',
         content: {
             lead: '',
             bullets: [],
@@ -17,6 +18,7 @@ export default class Service {
         this.key = data.key;
         this.title = data.title;
         this.icon = data.icon;
+        this.image = data.image;
         this.content = data.content;
         this.featured = data.featured;
         this.category = data.category;

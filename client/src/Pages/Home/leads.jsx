@@ -1,7 +1,11 @@
-export default function Leads () {
+export default function Leads (props) {
+
+    // const background = props.props.background ?? 'bg-primary-blue-400'
+    // TODO: make this handle the color better / find a better way to pass it in 
+    
 
     return(
-        <div id="Leads" className="w-full px-8 py-32 gap-8 flex flex-col items-center bg-primary-blue-400 text-black">
+        <div id="Leads" className={`w-full px-8 py-32 gap-8 flex flex-col items-center ${background} text-black`}>
             <div className="w-3/4">
                 <div className="font-bold text-3xl">Get In Touch</div>
                 <div className="w-3/4 italic">This is something to say in the space where you say something that makes the customer want to reach out to the bsuiness to the message.</div>

@@ -22,7 +22,7 @@ export default function Team() {
     ];
 
     return (
-        <div id="Team" className="bg-linear-to-b from-black from-1% to-contrast-pink-600">
+        <div id="Team">
             <div className="p-8 flex flex-col gap-4">
                 <h1 className="text-5xl font-bold">Our Team</h1>
                 <div className="font-light text-xl">Something that can be said about the team is the thing that the team says when they are a team and saying things for the teams sake to say things.</div>

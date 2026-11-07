@@ -8,6 +8,8 @@ import CarouselCard from './carouselCard';
 
 
 // TODO: adds featured option to the projects class, then make this a filter for the first three that are featured 
+// TODO: make this just accept a set of projects to iterate through do i can use this in many places 
+// TODO: make the accept a color option for the background .. or just make a background all tgoether? 
 const slides = projects.slice(0,4);
 
 export default function Carousel() {
