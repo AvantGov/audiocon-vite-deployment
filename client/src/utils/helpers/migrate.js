@@ -1,4 +1,3 @@
-import { brands } from "../../assets/data/brands.js";
 import { old_brands } from "../../assets/data/migrated/old_brands.js";
 import { employee_about } from "../../assets/data/migrated/employee_about.js";
 
@@ -21,16 +20,19 @@ function migrate_brands() {
             icon: '',
             name: item.lable,
             path: item.url,
+            featured: false,
+            icon: '',
             description: '',
+            tags: [],
             params: [],
         }))
         }
     })
 
-    // console.log(output);
+    console.log(output);
 }
 
-// migrate_brands();
+migrate_brands();
 
 function migrate_employees() {
     employee_about.map((item, index) => {
