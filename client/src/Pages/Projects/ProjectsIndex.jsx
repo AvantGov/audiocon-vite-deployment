@@ -1,18 +1,95 @@
+// data 
+import { projects } from "../../assets/data/projects";
+import { categories } from "../../assets/data/categories";
+import { services } from "../../assets/data/services";
+
+// depends 
+import { Link } from "react-router";
+
+// utils 
+import toKebabCase from "../../utils/text/toKebabCase";
+import { makeDateString } from "../../utils/text/makeDateString";
+
+// TODO: this is fine as is for now but i want to make it look more like IQ auto website project page instead but coming back to that after i finish the show page 
+
 export default function ProjectsIndex () {
+
+    const categoryList = categories.map((item) => {
+        return item.name;
+    }).sort((a, b) => a.localeCompare(b)); // TODO: probably remove the sort when i have things finalized
+
+    function makeBackgroundStyle () {
+        return `bg-[url(${service.image})] bg-cover`
+    }
+
     return (
         <div id="ProjectsIndex">
                 <div className="h-100 bg-[url(/hero.jpg)] bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36">
                     <h1 className="text-5xl w-full text-center text-white backdrop-blur-md bg-white/5 p-8 rounded-xl ">Projects</h1>
                 </div>
 
-                <div> 
-                    {/* some copy or content about the page or the projects  */}
+                <div className="p-12 flex flex-col gap-4"> 
+                    <h3 className="font-bold text-3xl">Check Out Our Projects</h3>
+                    <div className="italic">this is where some of the content about the projects will go where we want the project stuff to be talked about in the product page wow how about that?</div>
                 </div>
 
                 <div>
-                    {/* the actual projects list  */}
+                    {categoryList.map((category) => {
+                        let list = projects.filter((project) => {
+                            return new Set(project.tags).has(toKebabCase(category))
+                        });
+
+                        return (
+                            <div 
+                                key={category}
+                                className="bg-white/10 shadow-2xl shadow-white/10"
+                            >
+                                <h3 className="p-12 text-3xl font-bold">{category}</h3>
+
+                                <div className="p-12 flex flex-nowrap gap-x-12 overflow-x-scroll scrollbar-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+                                    {list.map((item) => {
+                                        return(
+                                            <Link
+                                                to={toKebabCase(item.title)}
+                                                key={item.key}
+                                            >
+                                                <div className={`bg-[url('/hero.jpg')] bg-cover group w-125 h-125 flex flex-col justify-between rounded-2xl hover:scale-105 duration-500 overflow-hidden`}>
+                                                    {/* empty div forces content down don't delete */}
+                                                    <div></div>
+                                                    <div className="backdrop-blur-xl w-full p-8 rounded-b-2xl group-hover:scale-105 duration-500">
+                                                        <h4 className="text-2xl font-bold">{item.title}</h4>
+                                                        <div className="">{makeDateString.month(item.date)} | {item.location}</div>
+                                                        <div className="font-light text-right group-hover:text-primary-blue-400 duration-500">View This Project &#x2192;</div>
+                                                    </div>
+                                                </div>
+                                            </Link>
+                                        )
+                                    })}
+                                </div>
+                            </div>
+                        )
+
+                    })}
                 </div>
 
         </div>
     )
 };
+
+{/* <div className="py-4 p-12 flex flex-col gap-16 w-2/3">
+    <div>
+        <h4 className="text-2xl font-bold">{item.title}</h4>
+        <div className="">{makeDateString.month(item.date)} | {item.location}</div>
+    </div>
+    <div className="">{item.summary}</div>
+    <Link 
+        to={toKebabCase(item.title)}
+        className="hover:underline text-right"
+    >View This Project &#x2192;</Link>
+</div>
+<div className="overflow-hidden w-1/3">
+<img 
+    src={item.hero}
+    className="object-cover group-hover:scale-110 duration-500"
+/>
+</div> */}
