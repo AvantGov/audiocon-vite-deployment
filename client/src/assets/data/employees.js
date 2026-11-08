@@ -11,7 +11,7 @@ export const employees = [
         year: '1998',
         dept: 'Management',
         description: 'pabst lomo jean shorts dreamcatcher angela davis. Sound bath indigo dye pour-over sus dreamcatcher. Pickled polycule fam, af rams visible mending artisan fixie akerman fitzcarraldo vaporware solarpunk manifesting master cleanse mid-century. Brainrot tahini green juice dirtbag bicycle rights, indie sleaze affogato farm-to-table celiac poutine health goth.',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'BenEng',
@@ -22,7 +22,7 @@ export const employees = [
         year: '2015',
         dept: 'Management',
         description: 'pabst lomo jean shorts dreamcatcher angela davis. Sound bath indigo dye pour-over sus dreamcatcher. Pickled polycule fam, af rams visible mending artisan fixie akerman fitzcarraldo vaporware solarpunk manifesting master cleanse mid-century. Brainrot tahini green juice dirtbag bicycle rights, indie sleaze affogato farm-to-table celiac poutine health goth.',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'KriHod',
@@ -33,7 +33,7 @@ export const employees = [
         year: '2014',
         dept: 'Management',
         description: 'pabst lomo jean shorts dreamcatcher angela davis. Sound bath indigo dye pour-over sus dreamcatcher. Pickled polycule fam, af rams visible mending artisan fixie akerman fitzcarraldo vaporware solarpunk manifesting master cleanse mid-century. Brainrot tahini green juice dirtbag bicycle rights, indie sleaze affogato farm-to-table celiac poutine health goth.',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'EriGon',
@@ -44,7 +44,7 @@ export const employees = [
         year: '2014',
         dept: 'Admin',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'JerTif',
@@ -55,7 +55,7 @@ export const employees = [
         year: '1999',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'BreWri',
@@ -66,7 +66,7 @@ export const employees = [
         year: '2016',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'DonLuc',
@@ -77,7 +77,7 @@ export const employees = [
         year: '2009',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'TimKea',
@@ -88,7 +88,7 @@ export const employees = [
         year: '2022',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'ScoDei',
@@ -99,7 +99,7 @@ export const employees = [
         year: '2022',
         dept: 'Sales',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'KeiPar',
@@ -110,7 +110,7 @@ export const employees = [
         year: '2022',
         dept: 'Sales',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'CurEle',
@@ -121,7 +121,7 @@ export const employees = [
         year: '2019',
         dept: 'Admin',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'CamBis',
@@ -132,7 +132,7 @@ export const employees = [
         year: '2019',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'CodSha',
@@ -143,7 +143,7 @@ export const employees = [
         year: '2019',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
     new Employee ({
         key: 'JasKra',
@@ -154,6 +154,6 @@ export const employees = [
         year: '2023',
         dept: 'Technician',
         description: '',
-        params: []
+        params: {},
     }),
 ];

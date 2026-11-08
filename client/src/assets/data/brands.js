@@ -1,6 +1,9 @@
 // classes 
 import Brand from "../../Models/data/Brand.js";
 
+// TODO: BEFORE YOU DO ANYTHING HERE, RUN THE MIGRATION AGAIN TO 
+// ! MAKE PARAMS AN OBJECT!!!!!!!!
+
 export const brands = [
   new Brand ({
     key: 'BND1',

@@ -13,7 +13,7 @@ export default function Leads (props) {
                 className="w-full lg:w-3/4 grid grid-cols-2 gap-4"
             >
                 <div className="flex flex-col">
-                    <label for="Name" className="font-bold">Name</label>
+                    <label htmlFor="Name" className="font-bold">Name</label>
                     <input 
                         name="name" 
                         type="text"
@@ -21,7 +21,7 @@ export default function Leads (props) {
                     />
                 </div>
                 <div className="flex flex-col">
-                    <label for="business_name" className="font-bold">Business Name</label>
+                    <label htmlFor="business_name" className="font-bold">Business Name</label>
                     <input 
                         name="business_name" 
                         type="text"
@@ -29,7 +29,7 @@ export default function Leads (props) {
                     />
                 </div>
                 <div className="flex flex-col">
-                    <label for="phone" className="font-bold">Phone</label>
+                    <label htmlFor="phone" className="font-bold">Phone</label>
                     <input 
                         name="phone" 
                         type="phone"
@@ -37,7 +37,7 @@ export default function Leads (props) {
                     />
                 </div>
                 <div className="flex flex-col">
-                    <label for="email" className="font-bold">Email</label>
+                    <label htmlFor="email" className="font-bold">Email</label>
                     <input 
                         name="email" 
                         type="email"
@@ -46,7 +46,7 @@ export default function Leads (props) {
                 </div>
                 {/* TODO: will need to update these offerings once i have the upated spreadsheet fom kris */}
                 <div className="flex flex-col">
-                    <label for="service" className="font-bold">Service Area</label>
+                    <label htmlFor="service" className="font-bold">Service Area</label>
                     <select name="service" className="form-select">
                         <option value="">--Please choose an option--</option>
                         <option value="dog">Dog</option>
@@ -58,7 +58,7 @@ export default function Leads (props) {
                     </select>
                 </div>
                 <div className="flex flex-col col-span-2">
-                    <label for="description" className="font-bold">Description</label>
+                    <label htmlFor="description" className="font-bold">Description</label>
                     <textarea
                         name="description" 
                         className="form-textarea" 

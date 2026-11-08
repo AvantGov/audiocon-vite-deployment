@@ -20,7 +20,7 @@ export const services = [
         category: 'Commercial',
         path: '/houses-of-worship',
         projects: [],
-        params: [],
+        params: {},
     }),
     new Service({
         key: 'Srv_002',
@@ -39,7 +39,7 @@ export const services = [
         category: 'Home Theater',
         path: '/screen-installation',
         projects: [],
-        params: [],
+        params: {},
     }),
     new Service({
         key: 'Srv_003',
@@ -77,7 +77,7 @@ export const services = [
         category: 'Home Technology',
         path: '/home-automation',
         projects: [],
-        params: [],
+        params: {},
     }),
 ];
 

@@ -10,7 +10,9 @@ import ContactSales from "./Pages/Contact/ContactSales";
 import ContactSupport from "./Pages/Contact/ContactSupport";
 import CustomizeNetwork from "./Pages/Contact/CustomizeNetwork";
 import Home from "./Pages/Home/_Home";
-// import ProjectsIndex from "./Pages/Projects/ProjectsIndex";
+import ProjectsIndex from "./Pages/Projects/ProjectsIndex";
+import ProjectShow from "./Pages/Projects/ProjectShow";
+
 import CategoryServicesIndex from "./Pages/Services/CategoryServicesIndex";
 import ServicesShow from './Pages/Services/ServicesShow';
 import Team from "./Pages/Team/_Team";
@@ -46,27 +48,8 @@ function App() {
           <Route path="/services/:category/:service" element={<ServicesShow />} />
           <Route path="/team/*" element={<Team />} />
           <Route path="/tob/*" element={<TOBIndex />} />
-          {/* <Route path="/projects/*" element={<ProjectsIndex />} /> */}
-
-          {/* 
-            home 
-            careers
-            contact
-              getting started form 
-              contact sales 
-              contact support 
-            team  
-            services 
-              residential 
-              commercial 
-              home technology 
-            brands 
-            TOB 
-              TOB guides 
-            Projects 
-              project view 
-          */}
-
+          <Route path="/projects" element={<ProjectsIndex />} />
+          <Route path="/projects" element={<ProjectShow />} />
         </Routes>
         <Footer />
       </div>

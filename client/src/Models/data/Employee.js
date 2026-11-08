@@ -9,7 +9,7 @@ export default class Employee {
         year: new Date(),
         dept: '',
         description: '',
-        params: [],
+        params: {},
     }) {
         this.key = data.key;
         this.firstName = data.firstName;

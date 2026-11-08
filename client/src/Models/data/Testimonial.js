@@ -6,7 +6,7 @@ export default class Testimonial {
         title: '',
         content: '',
         attribution: '',
-        params: [],
+        params: {},
     }) {
         this.key = data.key;
         this.image = data.image;

@@ -9,7 +9,7 @@ export default class Brand {
         icon: '',
         description: '',
         tags: [],
-        params: [],
+        params: {},
     }) {
         this.key = data.key;
         this.icon = data.icon;

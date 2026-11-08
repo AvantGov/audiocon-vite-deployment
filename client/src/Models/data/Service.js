@@ -13,7 +13,7 @@ export default class Service {
         category: '',
         path: '',
         projects: [],
-        params: [],
+        params: {},
     }) {
         this.key = data.key;
         this.title = data.title;
