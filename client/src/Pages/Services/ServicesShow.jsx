@@ -1,12 +1,13 @@
 // comps 
 import Leads from "../_layout/leads";
+import Carousel from "../Home/carousel";
 
 // depends 
 import { useParams } from "react-router";
 
 // data 
 import { services } from "../../assets/data/services";
-import Carousel from "../Home/carousel";
+
 
 export default function ServicesShow() {
 

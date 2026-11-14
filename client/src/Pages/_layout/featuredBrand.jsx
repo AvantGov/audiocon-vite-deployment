@@ -12,7 +12,7 @@ export default function featuredBrand (props) {
                     href={data.path}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:underline hover:text-primary-blue-300 duration-200 font-bold text-lg"
+                    className="hover:underline hover:text-primary-blue-300 duration-200 font-bold text-lg max-w-min text-nowrap"
                 >Learn More &#x2192;</a>
             </div>
             <img

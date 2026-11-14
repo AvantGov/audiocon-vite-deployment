@@ -3,9 +3,11 @@ import { brands } from "../../assets/data/brands"
 
 // comps 
 import FeaturedBrandContainer from "../_layout/featuredBrandContainer";
+import Leads from "../_layout/leads";
 
 // utils 
 import { shuffleArray } from "../../utils/shuffleArray";
+import { uppercaseAlphabet } from "../../utils/alphabet";
 
 export default function Brands() {
 
@@ -14,33 +16,48 @@ export default function Brands() {
     const list = brands.sort((a,b) => a < b); 
 
 
-
     return (
         <div 
             id='Brands'
-            className="flex flex-col gap-y-8 p-12 bg-linear-to-b from-black from-1% to-primary-blue-400"    
+            className="flex flex-col gap-y-8"    
         >
-            <div className="flex flex-col gap-y-4">
+            <div className="flex flex-col gap-y-4 p-12">
                 <h1 className="text-5xl font-bold text-center">Our Brands</h1>
                 {/* <div className="text-xl italic">Something to say about the brands when the brands page is being viewed so cusotmers can learn about the brands that we brand</div> */}
             </div>
             
-            <div className="p-4">
+            <div className="p-4 p-12">
                 <FeaturedBrandContainer props={shuffleArray(featured)} />
             </div>
 
-            <div>
-                {list.map((item, index) => {
-                    return (
-                        <div
-                            key={item.key}
-                        >
-                            {item.name}
+            <div className="flex flex-col gap-12 p-12">
+                {uppercaseAlphabet.map((letter) => {
+                    const letterBrands = list.filter((item) => item.name[0] === letter)
 
-                        </div>
-                    )
+                    if (letterBrands.length > 0) {
+                        return (
+                            <div key={`${letter}_container`}>
+                                <div className="font-bold text-5xl border-b-2 pb-4">{letter}</div>
+                                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 py-8 text-xl font-light">
+                                    {letterBrands.map((item) => {
+                                        return (
+                                            <a
+                                                href={item.path}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="max-w-min text-nowrap opacity-80 hover:scale-105 hover:opacity-100 hover:text-primary-blue-300 duration-200"
+                                            >{item.name}</a>
+                                        )
+                                    })}
+                                </div>
+                            </div>
+                        )
+                    }
+
                 })}
             </div>
+
+            <Leads />
 
         </div>
     )
