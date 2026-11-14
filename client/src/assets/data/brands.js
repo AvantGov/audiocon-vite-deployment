@@ -1,29 +1,20 @@
 // classes 
 import Brand from "../../Models/data/Brand.js";
 
-// TODO: BEFORE YOU DO ANYTHING HERE, RUN THE MIGRATION AGAIN TO 
-// ! MAKE PARAMS AN OBJECT!!!!!!!!
+// language
+import { brands_language } from "../language/brands.js";
 
 export const brands = [
-  new Brand ({
-    key: 'BND1',
-    icon: '',
-    name: 'Ambisonic',
-    path: 'https://ambisonicsystems.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
   new Brand ({
     key: 'BND2',
     icon: '',
     name: 'Access Networks',
     path: 'https://www.accessnetworks.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['structure-wire-and-home-networking'],
+    params: {}
   }),
   new Brand ({
     key: 'BND3',
@@ -31,9 +22,10 @@ export const brands = [
     name: 'Arcam',
     path: 'https://www.arcam.co.uk/our-products.htm',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['local-audio-video-systems',],
+    params: {}
   }),
   new Brand ({
     key: 'BND4',
@@ -41,9 +33,10 @@ export const brands = [
     name: 'Artnovion Acoustics',
     path: 'https://www.artnovion.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['room-acoustic-design', 'commercial-acoustical-design' ],
+    params: {}
   }),
   new Brand ({
     key: 'BND5',
@@ -51,9 +44,10 @@ export const brands = [
     name: 'Ashly',
     path: 'https://www.symetrix.co/partners/ashly/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'houses-of-worship', 'night-clubs-and-event-centers', 'restaraunts-and-sports-bars'],
+    params: {}
   }),
   new Brand ({
     key: 'BND6',
@@ -61,9 +55,10 @@ export const brands = [
     name: 'ASI Security Systems',
     path: 'https://www.asisecuritynow.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND7',
@@ -71,29 +66,34 @@ export const brands = [
     name: 'AC Infinity',
     path: 'https://www.acinfinity.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND8',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Anthem',
     path: 'https://www.anthemav.com/',
     featured: false,
+    homepage: false,
+    homepage: true,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND9',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Araknis Networks',
     path: 'http://araknisnetworks.com/',
     featured: false,
+    homepage: false,
+    homepage: true,
     description: '',
-    tags: [],
-    params: []
+    tags: ['structure-wire-and-home-networking', 'home-theater', 'conference-rooms', ],
+    params: {}
   }),
   new Brand ({
     key: 'BND10',
@@ -101,9 +101,10 @@ export const brands = [
     name: 'Atlona',
     path: 'http://www.atlona.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND11',
@@ -111,19 +112,22 @@ export const brands = [
     name: 'Atlas IED',
     path: 'https://www.atlasied.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['conference-rooms', 'restaraunts-and-sports-bars'],
+    params: {}
   }),
   new Brand ({
     key: 'BND12',
-    icon: '',
+    icon: '/restart.svg',
     name: 'AV Proedge',
     path: 'https://avproedge.com/',
     featured: false,
+    homepage: false,
+    homepage: true,
     description: '',
-    tags: [],
-    params: []
+    tags: ['conference-rooms', 'houses-of-worship', 'apartments-and-multiple-dwelling-units', 'whole-house-music', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND13',
@@ -131,9 +135,10 @@ export const brands = [
     name: 'Audio Control',
     path: 'http://www.audiocontrol.com/index.aspx',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND14',
@@ -141,9 +146,10 @@ export const brands = [
     name: 'AudioTechnica',
     path: 'http://www.audio-technica.com/cms/site/c35da94027e94819/index.html',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND15',
@@ -151,19 +157,10 @@ export const brands = [
     name: 'Auralex',
     path: 'http://www.auralex.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND16',
-    icon: '',
-    name: 'Baldwin Locks',
-    path: 'https://www.baldwinhardware.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND17',
@@ -171,9 +168,10 @@ export const brands = [
     name: 'Bluesound',
     path: 'https://www.bluesound.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND18',
@@ -181,9 +179,10 @@ export const brands = [
     name: 'BrightSign',
     path: 'https://www.brightsign.biz/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND19',
@@ -191,9 +190,10 @@ export const brands = [
     name: 'Cambridge Sound Masking',
     path: 'http://cambridgesound.com/qtpro-sound-masking/?gclid=CjwKCAjw47bLBRBkEiwABh-PkTRrtYiEMUrUrB9gtPJuceY2MUMenOSxJmR3gO-d_aBto1kCwIVkBxoCeTkQAvD_BwE',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['sound-masking-and-speech-privacy'],
+    params: {}
   }),
   new Brand ({
     key: 'BND20',
@@ -201,9 +201,10 @@ export const brands = [
     name: 'Chief',
     path: 'http://www.chiefmfg.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND21',
@@ -211,9 +212,11 @@ export const brands = [
     name: 'Clare',
     path: 'https://www.clarecontrols.com/',
     featured: false,
+    homepage: false,
+    homepage: true,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND22',
@@ -221,9 +224,10 @@ export const brands = [
     name: 'Contacta Hearing Loops',
     path: 'http://www.contacta.co.uk/products#largearea',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['senior-living-centers' ],
+    params: {}
   }),
   new Brand ({
     key: 'BND23',
@@ -231,19 +235,21 @@ export const brands = [
     name: 'Classe Audio',
     path: 'https://www.classeaudio.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems',],
+    params: {}
   }),
   new Brand ({
     key: 'BND24',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Control 4',
     path: 'http://www.control4.com/',
     featured: true,
-    description: 'This is the description for control4 to be desribed and shown on the page.',
-    tags: [],
-    params: []
+    homepage: true,
+    description: brands_language.control4,
+    tags: ['home-theater', 'whole-house-music', 'automation-control', 'whole-house-communication' ],
+    params: {}
   }),
   new Brand ({
     key: 'BND25',
@@ -251,9 +257,10 @@ export const brands = [
     name: 'Crown',
     path: 'https://www.crownaudio.com/en-US',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'houses-of-worship', 'restaraunts-and-sports-bars', 'commercial-grade-audio-and-acoustic-reinforcement', ],
+    params: {}
   }),
   new Brand ({
     key: 'BND26',
@@ -261,19 +268,21 @@ export const brands = [
     name: 'Da-Lite',
     path: 'http://www.da-lite.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND27',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Danley Sound Labs',
     path: 'https://www.danleysoundlabs.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.danleySoundLabs,
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'restaraunts-and-sports-bars', 'houses-of-worship'],
+    params: {}
   }),
   new Brand ({
     key: 'BND28',
@@ -281,9 +290,10 @@ export const brands = [
     name: 'DBX Pro',
     path: 'http://www.dbxpro.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND29',
@@ -291,9 +301,10 @@ export const brands = [
     name: 'Definitive Technology',
     path: 'https://www.definitivetechnology.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND30',
@@ -301,9 +312,10 @@ export const brands = [
     name: 'Denon + HEOS',
     path: 'https://usa.denon.com/us/home',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND31',
@@ -311,19 +323,10 @@ export const brands = [
     name: 'Digital Projection',
     path: 'http://www.digitalprojection.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'big',
-    icon: '',
-    name: 'Dragonfly Projection Screens',
-    path: 'https://www.dragonflyscreens.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND33',
@@ -331,29 +334,21 @@ export const brands = [
     name: 'Earthquake',
     path: 'http://www.earthquakesound.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND34',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Epson Projectors',
     path: 'https://epson.com/projectors-and-displays',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND35',
-    icon: '',
-    name: 'Furutech',
-    path: 'https://www.furutech.com/products/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.epsonProjectors,
+    tags: ['home-theater', 'conference-rooms', 'houses-of-worship', 'media-rooms',],
+    params: {}
   }),
   new Brand ({
     key: 'BND36',
@@ -361,29 +356,21 @@ export const brands = [
     name: 'Hegel Music Systems',
     path: 'https://www.hegel.com/en/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND37',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Integra',
     path: 'https://integrahometheater.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND38',
-    icon: '',
-    name: 'iPort',
-    path: 'https://iportproducts.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.integra,
+    tags: ['home-theater', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND39',
@@ -391,29 +378,32 @@ export const brands = [
     name: 'IsoAcoustics',
     path: 'https://isoacoustics.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND40',
-    icon: '',
+    icon: '/restart.svg',
     name: 'JBL Home Audio',
     path: 'https://www.jbl.com/home-audio/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.jblHomeAudio,
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND41',
-    icon: '',
+    icon: '/restart.svg',
     name: 'JBL Pro',
     path: 'http://www.jblpro.com/www/home',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.jblPro,
+    tags: ['restaraunts-and-sports-bars', 'conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers', 'retail-stores', 'apartments-and-multiple-dwelling-units', 'commercial-grade-audio-and-acoustic-reinforcement'],
+    params: {}
   }),
   new Brand ({
     key: 'BND42',
@@ -421,19 +411,21 @@ export const brands = [
     name: 'JBL Synthesis',
     path: 'https://www.jblsynthesis.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND43',
     icon: '',
-    name: 'J. Geiger Shades',
-    path: 'https://jgeigershading.com/',
+    name: 'Savant Shades',
+    path: 'https://www.savant.com/shades/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['whole-home-integrated-system', 'whole-home-communication'], 
+    params: {}
   }),
   new Brand ({
     key: 'BND44',
@@ -441,9 +433,10 @@ export const brands = [
     name: 'JL Home Audio',
     path: 'https://www.jlaudio.com/pages/home-audio',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND45',
@@ -451,9 +444,10 @@ export const brands = [
     name: 'Just Add Power',
     path: 'http://justaddpower.com/implementation.html?gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUwLXvYMRTVcgGlpfblcRWaf6ZoI5joYxzVlEBePWeYavsdldCIFn5caAv0mEALw_wcB',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND46',
@@ -461,29 +455,32 @@ export const brands = [
     name: 'JVC Projectors',
     path: 'http://procision.jvc.com/index.jsp',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND47',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Kaleidscape',
     path: 'https://www.kaleidescape.com/systems/movie-players-servers/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.kaleidscape,
+    tags: ['home-theater', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND48',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Kef',
     path: 'https://us.kef.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.kef,
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND49',
@@ -491,19 +488,21 @@ export const brands = [
     name: 'Kimber Kable',
     path: 'https://kimber.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND50',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Klipsch',
     path: 'http://www.klipsch.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.klipsch,
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND51',
@@ -511,19 +510,21 @@ export const brands = [
     name: 'Klipsch Custom Install',
     path: 'https://www.klipsch.com/custom-install',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND52',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Klipsch Heritage ',
     path: 'https://www.klipsch.com/heritage-series-speakers',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.klipschHeritage,
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND53',
@@ -531,9 +532,10 @@ export const brands = [
     name: 'Klipsch Pro',
     path: 'http://www.klipsch.com/pro',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['houses-of-worship', 'restaraunts-and-sports-bars', 'night-clubs-and-event-centers', 'retail-stores'],
+    params: {}
   }),
   new Brand ({
     key: 'BND54',
@@ -541,9 +543,10 @@ export const brands = [
     name: 'KLH Audio',
     path: 'https://klhaudio.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND55',
@@ -551,9 +554,10 @@ export const brands = [
     name: 'Kramer AV',
     path: '[https://www.kramerav.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND56',
@@ -561,9 +565,10 @@ export const brands = [
     name: 'Kramer Electronics',
     path: 'http://www.kramerus.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND57',
@@ -571,9 +576,10 @@ export const brands = [
     name: 'Kwikset Locks',
     path: 'https://www.kwikset.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND58',
@@ -581,9 +587,10 @@ export const brands = [
     name: 'Lab Gruppen',
     path: 'http://labgruppen.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND59',
@@ -591,9 +598,10 @@ export const brands = [
     name: 'Leak Audio',
     path: 'https://www.leakaudio.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND60',
@@ -601,9 +609,10 @@ export const brands = [
     name: 'Lea Professional',
     path: 'https://leaprofessional.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['night-clubs-and-event-centers', 'restaraunts-and-sports-bars', 'conference-rooms', 'houses-of-worship'],
+    params: {}
   }),
   new Brand ({
     key: 'BND61',
@@ -611,9 +620,10 @@ export const brands = [
     name: 'Legrand AV',
     path: 'https://www.legrand.us/audiovisual',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND62',
@@ -621,19 +631,21 @@ export const brands = [
     name: 'Lexicon',
     path: 'https://www.lexicon.com/products/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND63',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Listen Technologies',
     path: 'https://www.listentech.com/listentalk/?utm_source=google&utm_medium=cpc&utm_campaign=1444385987&utm_content=61868842928&utm_term=listen%20technologies&source=paid_digital&gad_source=1&gclid=EAIaIQobChMI__vVu47ChAMV8llHAR3YGwFWEAAYASAAEgI5ZfD_BwE',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.listenTechnologies,
+    tags: ['senior-living-centers', 'conference-rooms', 'apartments-and-multiple-dwelling-units'],
+    params: {}
   }),
   new Brand ({
     key: 'BND64',
@@ -641,9 +653,10 @@ export const brands = [
     name: 'LG',
     path: 'http://www.lge.com/us/index.jsp',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND65',
@@ -651,9 +664,10 @@ export const brands = [
     name: 'Logitech',
     path: 'https://www.logitech.com/en-us?&utm_source=google&utm_medium=cpc&utm_campaign=Logitech%20-%20DTX%20-%20Brand%20Term%20-%20General%20-%20Logitech%20Term%20-%20ROAS%20-%20US&gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUw_MvezIbJHcJGKxX7DuDNII65ZvCpyZH8g9-cE2Iar8J0bKWBs9ksaAvhbEALw_wcB',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['conference'],
+    params: {}
   }),
   new Brand ({
     key: 'BND66',
@@ -661,69 +675,55 @@ export const brands = [
     name: 'Lowell',
     path: 'https://www.lowellmfg.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND67',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Luma Surveillance',
     path: 'https://www.lumasurveillance.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.lumaSurveillance,
+    tags: ['whole-home-communication', 'automation-control', ],
+    params: {}
   }),
   new Brand ({
     key: 'BND68',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Lutron',
-    path: 'http://www.lutron.com/',
-    featured: true,
-    description: 'This is the descriptiopn of lutrion that desribes it for the page that lutron is on.',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND69',
-    icon: '',
-    name: 'Lutron HomeWorks',
     path: 'https://www.lutron.com/en-US/Products/Pages/WholeHomeSystems/Homeworks/Overview.aspx',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND70',
-    icon: '',
-    name: 'Lutron Shades',
-    path: 'https://www.lutron.com/en-US/Residential-Commercial-Solutions/Pages/Residential-Solutions/ShadingSolutions.aspx',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.lutron,
+    tags: ['smart-lighting', 'whole-home-communication', 'apartments-and-multiple-dwelling-units', 'conference-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND71',
-    icon: '',
+    icon: '/restart.svg',
     name: 'MadVR Labs',
     path: 'https://madvrenvy.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.madvrLabs,
+    tags: ['home-theater', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND72',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Marantz',
     path: 'http://www.us.marantz.com/us/pages/home.aspx',
     featured: false,
+    homepage: false,
+    homepage: true,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND73',
@@ -731,9 +731,10 @@ export const brands = [
     name: 'Mark Levinson',
     path: 'http://www.marklevinson.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND74',
@@ -741,9 +742,10 @@ export const brands = [
     name: 'MantleMount',
     path: 'https://www.mantelmount.com/?gclid=CjwKCAjw_dTMBRBHEiwApIzn_ESKeM39q6CdUXUEUnce3b--eEU-D0gisymxaYXFILV0PeEON0UaNxoCFS4QAvD_BwE',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND75',
@@ -751,9 +753,10 @@ export const brands = [
     name: 'Middle Atlantic',
     path: 'https://www.legrandav.com/products/middle_atlantic_products',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND76',
@@ -761,9 +764,10 @@ export const brands = [
     name: 'MoFI',
     path: 'https://www.mofidistribution.com/our-brands',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND77',
@@ -771,9 +775,10 @@ export const brands = [
     name: 'Nexus',
     path: 'http://www.tvlift.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND78',
@@ -781,29 +786,10 @@ export const brands = [
     name: 'NuVo',
     path: 'http://www.nuvotechnologies.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND79',
-    icon: '',
-    name: 'Pakedge Networks',
-    path: 'https://www.pakedge.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND80',
-    icon: '',
-    name: 'Panasonic',
-    path: 'http://www.panasonic.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND81',
@@ -811,9 +797,10 @@ export const brands = [
     name: 'Pangea',
     path: 'https://www.pangeaaudio.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND82',
@@ -821,9 +808,10 @@ export const brands = [
     name: 'Peachtree Audio',
     path: 'https://www.peachtreeaudio.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND83',
@@ -831,9 +819,10 @@ export const brands = [
     name: 'Polk Audio',
     path: 'https://www.polkaudio.com/en-us/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND84',
@@ -841,9 +830,10 @@ export const brands = [
     name: 'Powersoft',
     path: 'https://www.powersoft.com/en/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers'],
+    params: {}
   }),
   new Brand ({
     key: 'BND85',
@@ -851,9 +841,10 @@ export const brands = [
     name: 'Presonus',
     path: 'https://www.presonus.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND86',
@@ -861,9 +852,10 @@ export const brands = [
     name: 'PrimaLuna',
     path: 'https://www.primaluna-usa.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND87',
@@ -871,29 +863,21 @@ export const brands = [
     name: 'PTZ Optics',
     path: 'https://ptzoptics.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND88',
-    icon: '',
-    name: 'Omnimount',
-    path: 'http://www.omnimount.com/consumer/Default.aspx',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND89',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Onkyo',
     path: 'https://onkyousa.com/?gad_source=1&gclid=EAIaIQobChMIjeXDw4fChAMV6zfUAR2XTwYTEAAYASAAEgKvcfD_BwE',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.onkyo,
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND90',
@@ -901,29 +885,32 @@ export const brands = [
     name: 'Origin Acoustics',
     path: 'https://originacoustics.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND91',
-    icon: '',
+    icon: '/restart.svg',
     name: 'QSC',
     path: 'https://www.qsc.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.qsc,
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'houses-of-worship', 'restaraunts-and-sports-bars'],
+    params: {}
   }),
   new Brand ({
     key: 'BND92',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Q-SYS Control',
     path: 'https://www.qsc.com/products-solutions/q-sys/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.qSysControl,
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'houses-of-worship', 'restaraunts-and-sports-bars'],
+    params: {}
   }),
   new Brand ({
     key: 'BND93',
@@ -931,39 +918,21 @@ export const brands = [
     name: 'Record Doctor',
     path: 'https://www.pangeaaudio.com/brands/record-doctor',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND94',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Paradigm',
     path: 'https://www.paradigm.com/en/#',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND95',
-    icon: '',
-    name: 'Pioneer Home Audio',
-    path: 'https://pioneerhomeusa.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND96',
-    icon: '',
-    name: 'Puritan Audio Labs',
-    path: 'http://www.puritanaudiolabs.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.paradigm,
+    tags: ['local-audio-video-systems', 'home-theater', 'media-rooms', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND97',
@@ -971,29 +940,32 @@ export const brands = [
     name: 'Radio Design Labs',
     path: 'https://www.rdlnet.com/index.php?language=2',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND98',
-    icon: '',
+    icon: '/restart.svg',
     name: 'REL',
     path: 'https://rel.net/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.rel,
+    tags: ['home-theater', 'media-rooms', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND99',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Revel',
     path: 'http://www.revelspeakers.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.revel,
+    tags: ['local-audio-video-systems', 'home-theater', 'media-rooms', 'whole-house-music'],
+    params: {}
   }),
   new Brand ({
     key: 'BND100',
@@ -1001,9 +973,10 @@ export const brands = [
     name: 'Ring',
     path: 'https://ring.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
     new Brand ({
     key: 'BND102',
@@ -1011,9 +984,10 @@ export const brands = [
     name: 'Russound',
     path: 'https://www.russound.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND103',
@@ -1021,9 +995,10 @@ export const brands = [
     name: 'Salamander Designs',
     path: 'http://www.salamanderdesigns.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['home-theater', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND104',
@@ -1031,19 +1006,21 @@ export const brands = [
     name: 'Samsung',
     path: 'http://www.samsung.com/us/consumer/index.html',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND105',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Sanus',
     path: 'http://www.sanus.com/us/en/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.sanus,
+    tags: ['local-audio-video-systems', 'home-theater', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND106',
@@ -1051,19 +1028,10 @@ export const brands = [
     name: 'Screen Innovations (SI)',
     path: 'http://www.screeninnovations.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND107',
-    icon: '',
-    name: 'Seura',
-    path: 'https://www.seura.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND108',
@@ -1071,69 +1039,65 @@ export const brands = [
     name: 'Schlage',
     path: 'http://www.schlage.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND109',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Shure',
     path: 'http://www.shure.com/americas',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND110',
-    icon: '',
-    name: 'Solid Steel',
-    path: 'https://solidsteel.it/?gclid=Cj0KCQiAw8OeBhCeARIsAGxWtUzvSLXb7c1LsMDr4_P_pE3CMd203Q9SUIUKE5bOK-49yOJ1XOIpyTMaAjHkEALw_wcB',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.shure,
+    tags: ['conference-rooms', 'houses-of-worship', 'senior-living-centers'],
+    params: {}
   }),
   new Brand ({
     key: 'BND111',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Sonos',
     path: 'http://www.sonos.com/en-us/home',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.sonos,
+    tags: ['whole-house-music', 'media-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND112',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Sony',
     path: 'http://www.sony.com/index.php',
     featured: true,
-    description: 'this is the description of sony that shows when son yis on the page to be desribed.',
-    tags: [],
-    params: []
+    homepage: true,
+    description: brands_language.sony,
+    tags: ['restaraunts-and-sports-bars', 'conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers', 'apartments-and-multiple-dwelling-units', 'reatil-stores', 'local-audio-video-systems', 'media-rooms', 'home-theater'],
+    params: {}
   }),
   new Brand ({
     key: 'BND113',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Sony ES',
     path: 'http://www.sonypremiumhome.com/receivers/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.sonyEs,
+    tags: ['media-rooms', 'home-theater'],
+    params: {}
   }),
   new Brand ({
     key: 'BND114',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Sony Professional Displays',
     path: 'https://pro.sony/ue_US/products/professional-displays/product-line-up',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.sonyProfessionalDisplays,
+    tags: ['conference-rooms', 'houses-of-worship', 'apartments-and-multiple-dwelling-units', 'restaraunts-and-sports-bars', 'retail-stores'],
+    params: {}
   }),
   new Brand ({
     key: 'BND115',
@@ -1141,9 +1105,10 @@ export const brands = [
     name: 'Sony Projectors',
     path: 'http://www.sonypremiumhome.com/projectors/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['media-rooms', 'home-theater', 'conference-rooms', 'houses-of-worship'],
+    params: {}
   }),
   new Brand ({
     key: 'BND116',
@@ -1151,19 +1116,21 @@ export const brands = [
     name: 'Stealth Acoustics',
     path: 'https://www.stealthacoustics.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND117',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Stewart Filmscreens',
     path: 'http://www.stewartfilmscreen.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.stewartFilmscreens,
+    tags: ['home-theater', 'media-rooms', 'houses-of-worship', 'conference-rooms'],
+    params: {}
   }),
   new Brand ({
     key: 'BND118',
@@ -1171,19 +1138,21 @@ export const brands = [
     name: 'SunBrite TV',
     path: 'http://www.sunbritetv.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND119',
-    icon: '',
+    icon: '/restart.svg',
     name: 'Surge X',
     path: 'http://espsurgex.com/surgex/',
-    featured: false,
-    description: '',
+    featured: true,
+    homepage: true,
+    description: brands_language.surgeX,
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND120',
@@ -1191,19 +1160,10 @@ export const brands = [
     name: 'Symmetrix',
     path: 'https://www.symetrix.co/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND121',
-    icon: '',
-    name: 'TDG Audio',
-    path: 'http://www.tdgaudio.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND122',
@@ -1211,19 +1171,10 @@ export const brands = [
     name: 'Tannoy',
     path: 'http://www.tannoy.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND123',
-    icon: '',
-    name: 'Techlogix Networx',
-    path: 'https://www.tlnetworx.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND124',
@@ -1231,29 +1182,21 @@ export const brands = [
     name: 'Triad Speakers',
     path: 'http://www.triadspeakers.com/',
     featured: false,
+    homepage: false,
     description: '',
-    tags: [],
-    params: []
+    tags: ['whole-house-music', 'media-rooms', 'home-theater'],
+    params: {}
   }),
   new Brand ({
-    key: 'big',
-    icon: '',
+    key: 'BND125',
+    icon: '/restart.svg',
     name: 'Universal Control (URC Remote)',
     path: 'http://www.universalremote.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND126',
-    icon: '',
-    name: 'Velodyn Acoustics',
-    path: 'https://www.velodyneacoustics.com/en/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: true,
+    description: brands_language.universalControlUrcRemote,
+    tags: ['automation-control', 'media-rooms', 'home-theater', 'local-audio-video-systems'],
+    params: {}
   }),
   new Brand ({
     key: 'BND127',
@@ -1261,49 +1204,37 @@ export const brands = [
     name: 'Vincent Audio',
     path: 'https://www.vincent-tac.de/en/home.html',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
-    key: 'big',
-    icon: '',
-    name: 'Wattbox Power and IP Control',
+    key: 'BND128',
+    icon: '/restart.svg',
+    name: 'Wattbox',
     path: 'https://www.snapav.com/shop/en/snapav/surge-conditioning',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND129',
-    icon: '',
-    name: 'WBT',
-    path: 'http://www.wbtusa.com/pages/contact.html',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND130',
-    icon: '',
-    name: 'Wiim',
-    path: 'https://www.wiimhome.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
-  }),
-  new Brand ({
-    key: 'BND131',
-    icon: '',
-    name: 'Xantech',
-    path: 'http://www.xantech.com/',
-    featured: false,
-    description: '',
-    tags: [],
-    params: []
+    featured: true,
+    homepage: false,
+    description: brands_language.wattbox,
+    tags: [
+      'restaraunts-and-sports-bars',
+      'conference-rooms',
+      'houses-of-worship',
+      'night-clubs-and-event-centers',
+      'apartments-and-multiple-dwelling-units',
+      'retail-stores', 
+      'sound-masking-and-speech-privacy',
+      'senior-living-centers',
+      'whole-home-integrated-system',
+      'automation-control',
+      'smart-lighting',
+      'whole-house-music',
+      'media-rooms',
+      'local-audio-video-systems',
+      'home-theater',
+    ],
+    params: {}
   }),
   new Brand ({
     key: 'BND132',
@@ -1311,9 +1242,10 @@ export const brands = [
     name: 'Yale Real Living',
     path: 'http://www.yaleresidential.com/en/yale/yaleresidential-com/Real-Living/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND133',
@@ -1321,9 +1253,10 @@ export const brands = [
     name: 'Yamaha',
     path: 'https://usa.yamaha.com/products/audio_visual/index.html',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
   new Brand ({
     key: 'BND134',
@@ -1331,9 +1264,10 @@ export const brands = [
     name: 'ZeeVee',
     path: 'https://www.zeevee.com/',
     featured: false,
+    homepage: false,
     description: '',
     tags: [],
-    params: []
+    params: {}
   }),
 ]
 

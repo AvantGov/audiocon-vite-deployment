@@ -32,8 +32,7 @@ export default function CategoryServicesIndex() {
             >
                 
                 <div className="flex items-center justify-between px-12 py-24 text-5xl">
-                    <h1 className="font-bold">{layout.key} Services</h1>
-                    <div className="rotate-90">&#10095;</div>
+                    <h1 className="font-bold">{kebabToTitleCase(useParams().category)} Services</h1>
                 </div>
                 
                 <div className="">
@@ -42,7 +41,7 @@ export default function CategoryServicesIndex() {
                             return (
                                 <Link
                                     key={item.key}
-                                    to={`/services/${toKebabCase(item.category)}/${item.path}`} 
+                                    to={`${item.path}`} 
                                     className="group/link flex item-center justify-between text-3xl p-12 hover:bg-white/10 duration-500"
                                 >
                                     <span className="group-hover/link:underline">{item.title}</span>

@@ -1,0 +1,24 @@
+export default function featuredBrand (props) {
+    let data = props.props;
+
+    return (
+        <div className="p-12 flex items-center justify-between bg-primary-blue-700 text-white rounded-xl">
+            <div className="flex flex-col gap-y-4 max-w-3/4">
+                <div className="flex flex-col gap-y-2">
+                    <h2 className="text-5xl font-bold">{data.name}</h2>
+                    <p className="text-xl font-light italic truncate">{data.description.lead}</p>
+                </div>
+                <a 
+                    href={data.path}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline hover:text-primary-blue-300 duration-200 font-bold text-lg"
+                >Learn More &#x2192;</a>
+            </div>
+            <img
+                src={data.icon}
+                className="w-25"
+            />
+        </div>
+    )
+}

@@ -18,7 +18,7 @@ export default function Nav() {
     ];
 
     return(
-        <div id="Nav" className="sticky top-0 z-20 w-full h-full flex items-center justify-between lg:justify-around p-4 bg-black/50 shadow-2xl shadow-white/10 backdrop-blur-3xl">
+        <div id="Nav" className="sticky top-0 z-50 w-full h-full flex items-center justify-between lg:justify-around p-4 bg-black/50 shadow-2xl shadow-white/10 backdrop-blur-3xl">
             <div className="w-125 h-full">
                 <Link to='/'>
                     <img src={logo} className=" h-12 w-75 lg:w-125 object-contain object-center hover:object-fill transition-all duration-300 ease-in-out hover:scale-105" />

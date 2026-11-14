@@ -12,13 +12,17 @@ export default function SiteMap() {
         new SiteMapData('sitemap_team', 'Our Team','/team'),
         new SiteMapData('sitemap_careers', 'Careers','/careers'),
         new SiteMapData('sitemap_brands', 'Brands','/brands'),
+        new SiteMapData('sitemap_projects', 'Projects', '/projects'),
         new SiteMapData('sitemap_contact', 'Contact Us','/contact', [
             new SiteMapData('sitemap_contact_sales', 'Contact Sales', '/contact/sales'),
             new SiteMapData('sitemap_contact_support', 'Contact Support', '/contact/support'),
+            new SiteMapData('sitemap_custom_network', 'Network Customization', '/contact/custom-network'),
         ]),
         new SiteMapData('sitemap_services', 'Services','/services', [
             new SiteMapData('sitemap_resi_services', 'Residential Services', '/services/residential'), 
             new SiteMapData('sitemap_comm_services', 'Commercial Services', '/services/commercial'),
+            new SiteMapData('sitemap_home_technology', 'Home Technology', '/services/home-technology'),
+            new SiteMapData('sitemap_home_theater', 'Home Theaters', '/services/home-theater'),
         ]),
         // new SiteMapData('sitemap_payment', 'Pay Online','/payment'),
         // new SiteMapData('sitemap_tob', 'Tim O\'Brien Homes', '/TOB', [
@@ -29,7 +33,7 @@ export default function SiteMap() {
     ];
 
     return(
-        <div id="SiteMap" className="h-full py-6 flex flex-wrap justify-start border-t border-dashed border-white/35">
+        <div id="SiteMap" className="py-6 flex flex-wrap justify-start border-t border-dashed border-white/35">
             {sitemap.map((item) => {
 
                 if (item.children.length !== 0) {
@@ -44,7 +48,7 @@ export default function SiteMap() {
                         </div>
                     ) 
                 } else {
-                    return <div key={item.key} className="px-2 p-6 w-100 h-full flex xl:my-8">
+                    return <div key={item.key} className="px-2 w-100 h-full xl:my-8">
                         <Link to={item.url} className="text-2xl font-bold hover:text-contrast-pink-500 transition duration-150">{item.display}</Link>
                     </div>
                 }

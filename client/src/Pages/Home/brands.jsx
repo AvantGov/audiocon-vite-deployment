@@ -19,7 +19,7 @@ export default function Brands () {
             </div>   
             <div className="grid grid-cols-1 lg:grid-cols-4 gap-x-24 gap-y-32 p-12">
                 {brands
-                    .filter((item) => item.icon !== '')
+                    .filter((item) => item.homepage)
                     .map((item, index) => {
                      
                         return (

@@ -24,7 +24,7 @@ function migrate_brands() {
             icon: '',
             description: '',
             tags: [],
-            params: [],
+            params: {},
         }))
         }
     })

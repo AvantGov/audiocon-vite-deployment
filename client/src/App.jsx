@@ -49,7 +49,7 @@ function App() {
           <Route path="/team/*" element={<Team />} />
           <Route path="/tob/*" element={<TOBIndex />} />
           <Route path="/projects" element={<ProjectsIndex />} />
-          <Route path="/projects" element={<ProjectShow />} />
+          <Route path="/projects/:project_id" element={<ProjectShow />} />
         </Routes>
         <Footer />
       </div>

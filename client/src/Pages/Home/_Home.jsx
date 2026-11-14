@@ -10,7 +10,6 @@ import Leads from "../_layout/leads";
 import Carousel from "./carousel";
 import Brands from "./brands";
 
-// css 
 
 export default function Home() {
 

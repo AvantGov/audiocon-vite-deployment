@@ -10,7 +10,7 @@ import Carousel from "../Home/carousel";
 
 export default function ServicesShow() {
 
-    const service = services.find(item => item.path === '/' + useParams().service); // TODO: improve this so i don't have to do '/' + .. 
+    const service = services.find(item => item.path === useParams().service);  
     
     function makeBackgroundStyle () {
         return `bg-[url(${service.image})] bg-cover`
