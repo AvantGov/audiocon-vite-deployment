@@ -10,8 +10,6 @@ import { Link } from "react-router";
 import toKebabCase from "../../utils/text/toKebabCase";
 import { makeDateString } from "../../utils/text/makeDateString";
 
-// TODO: this is fine as is for now but i want to make it look more like IQ auto website project page instead but coming back to that after i finish the show page 
-
 export default function ProjectsIndex () {
 
     const categoryList = categories.map((item) => {

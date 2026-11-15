@@ -22,8 +22,8 @@ import TOBIndex from "./Pages/TOB/TOBIndex";
 
 
 // layout 
-import Nav from "./Pages/_layout/nav";
-import Footer from "./Pages/_layout/footer";
+import Nav from "./Pages/_layout/navigation/nav.jsx";
+import Footer from "./Pages/_layout/footer/footer.jsx";
 
 // css
 import './App.css'

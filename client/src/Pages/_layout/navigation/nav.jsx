@@ -1,9 +1,9 @@
 // depends 
-import LinkData from "../../Models/LinkData";
+import LinkData from "../../../Models/LinkData";
 import { Link } from "react-router";
 
 // assets 
-import logo from '../../assets/img/audio-contractors-new-logo-with-llc-no-tag-line.svg'
+import logo from '../../../assets/img/audio-contractors-new-logo-with-llc-no-tag-line.svg'
 
 // css 
 

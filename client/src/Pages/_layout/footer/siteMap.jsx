@@ -2,7 +2,7 @@
 import { Link } from "react-router";
 
 // classes 
-import SiteMapData from "../../Models/SiteMapData";
+import SiteMapData from "../../../Models/SiteMapData";
 
 // css 
 

@@ -13,6 +13,7 @@ export default class Project {
         content: [], 
         slides: [], 
         tags: [], 
+        brands: [],
         params: {},
     }) {
         
@@ -28,6 +29,7 @@ export default class Project {
         this.content = data.content;
         this.slides = data.slides;
         this.tags = data.tags;
+        this.brands = data.brands;
         this.params = data.params;
     }
 }

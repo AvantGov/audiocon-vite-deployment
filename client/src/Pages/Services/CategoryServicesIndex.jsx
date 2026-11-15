@@ -6,7 +6,7 @@ import { services } from "../../assets/data/services" ;
 
 // utils 
 import toKebabCase from "../../utils/text/toKebabCase";
-import { kebabToTitleCase } from "../../utils/text/kebabToTitleCase";
+import kebabToTitleCase from "../../utils/text/kebabToTitleCase";
 
 export default function CategoryServicesIndex() {
 

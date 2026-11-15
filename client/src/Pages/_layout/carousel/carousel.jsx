@@ -3,8 +3,8 @@ import React, { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router';
 
 // data
-import { projects } from '../../assets/data/projects';
-import CarouselCard from '../Home/carouselCard';
+import { projects } from '../../../assets/data/projects';
+import CarouselCard from '../../Home/carouselCard';
 
 
 // TODO: adds featured option to the projects class, then make this a filter for the first three that are featured 

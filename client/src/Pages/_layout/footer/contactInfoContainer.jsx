@@ -2,12 +2,12 @@
 import { Link } from "react-router";
 
 // classes
-import LinkData from "../../Models/LinkData"
+import LinkData from "../../../Models/LinkData"
 
 // assets 
-import phone from '../../assets/icons/phone.svg';
-import email from '../../assets/icons/mail.svg';
-import map from '../../assets/icons/map.svg';
+import phone from '../../../assets/icons/phone.svg';
+import email from '../../../assets/icons/mail.svg';
+import map from '../../../assets/icons/map.svg';
 
 // css 
 

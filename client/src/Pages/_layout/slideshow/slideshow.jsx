@@ -3,7 +3,7 @@ import React, { useRef, useState, useEffect } from 'react';
 import { Link } from 'react-router';
 
 // data
-import { projects } from '../../assets/data/projects';
+import { projects } from '../../../assets/data/projects';
 
 // comps 
 import Slide from './slide';

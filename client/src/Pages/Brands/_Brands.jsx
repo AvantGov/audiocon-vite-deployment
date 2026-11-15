@@ -2,7 +2,7 @@
 import { brands } from "../../assets/data/brands"
 
 // comps 
-import FeaturedBrandContainer from "../_layout/featuredBrandContainer";
+import FeaturedBrandContainer from "../_layout/brands/featuredBrandContainer";
 import Leads from "../_layout/leads";
 
 // utils 
@@ -45,7 +45,7 @@ export default function Brands() {
                                                 href={item.path}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="max-w-min text-nowrap opacity-80 hover:scale-105 hover:opacity-100 hover:text-primary-blue-300 duration-200"
+                                                className="page-link"
                                             >{item.name}</a>
                                         )
                                     })}

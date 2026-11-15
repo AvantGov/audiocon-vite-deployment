@@ -1,4 +1,4 @@
-export const kebabToTitleCase = (str) => {
+export default function kebabToTitleCase (str) {
   const acronyms = []; // Add words that should stay UPPERCASE
   
   return str
