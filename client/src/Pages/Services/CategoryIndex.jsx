@@ -1,14 +1,52 @@
+// depends 
+// data 
+import { categories } from '../../assets/data/categories';
+
 // comps
-import ServicesList from "../Home/serviceList"
+import {Link} from 'react-router';
 
-export default function CategoryIndex () {
+// utils
+import toKebabCase from '../../utils/text/toKebabCase';
 
-    return (
-        <div 
-            id="CategoryIndex"
-            className="p-24"    
-        >
-            <ServicesList />
+
+export default function CategoryIndex() {
+
+    return(
+        <div id="ServicesList" className='w-full h-full flex flex-col shadow-2xl shadow-black '>
+            
+            <div className='w-full py-8 flex flex-col items-center justify-center'>
+            
+                <h3 className='text-6xl font-bold text-blue-300 text-center'>Our Services</h3>
+                        
+            </div>
+            
+            <div className='w-full h-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12'>
+
+                {categories.map((item, index) => {
+
+                    // todo: make a "make background" util function that i can just pull around to all the places that i am doing it
+
+                    return (
+                        <Link 
+                            to={`${toKebabCase(item.name)}`}
+                            key={item.key}
+                            className='group'
+                        >
+                            <div className='min-h-max bg-[url("/hero.jpg")] bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'>
+                                <div className='w-full h-full bg-black/50 group-hover:bg-black/90 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000'>
+                                    <img 
+                                        src={item.icon}
+                                        className='w-8 h-8 group-hover:rotate-y-180 duration-1000'
+                                    />
+                                    <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.name}</div>
+                                    <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.description}</div>
+                                </div>
+                            </div>
+                        </Link>
+                    );
+                })}
+
+            </div>
         </div>
     )
-};
+}

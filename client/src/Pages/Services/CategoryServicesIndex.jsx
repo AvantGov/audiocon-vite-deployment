@@ -1,5 +1,6 @@
 // depends 
-import { Link, useParams } from "react-router";
+import { useEffect } from "react";
+import { Link, useNavigate, useParams } from "react-router";
 
 // data
 import { services } from "../../assets/data/services" ;
@@ -8,12 +9,23 @@ import { services } from "../../assets/data/services" ;
 import toKebabCase from "../../utils/text/toKebabCase";
 import kebabToTitleCase from "../../utils/text/kebabToTitleCase";
 
+
 export default function CategoryServicesIndex() {
+    const navigate = useNavigate();
 
     const layout = {
         key: 'Residential',
         list: services.filter((item) => item.category === kebabToTitleCase(useParams().category))
     };
+
+    
+    // TODO: this isn't a great solution bc it flashes but it works for now at least 
+    useEffect(() => {
+        if (layout.list.length === 0) {
+            console.log('the fuck')
+            navigate('/not-found')
+        }
+    }, [])
 
     return (
         <div

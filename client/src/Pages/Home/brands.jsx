@@ -1,6 +1,9 @@
 // data 
 import {brands} from "../../assets/data/brands"
 
+// utils 
+import { shuffleArray } from "../../utils/shuffleArray"
+
 export default function Brands () {
 
     function makeBackgroundStyle(icon) {
@@ -17,9 +20,9 @@ export default function Brands () {
                 <h1 className="text-4xl font-bold">Our Brands</h1>
                 <div className="italic">We work with a constantly-growing list of vendors to offer products for end-to-end solutions that meet goals & budget alike. Distributed home or office audio, lighting control, surveillance systems, infrastructure prewire, networking, home theaters ... the list is just getting started.</div>    
             </div>   
-            <div className="grid grid-cols-1 lg:grid-cols-4 gap-x-24 gap-y-32 p-12">
-                {brands
-                    .filter((item) => item.homepage)
+            <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-x-24 gap-y-32 p-12">
+                {shuffleArray(brands.filter((item) => item.homepage))
+                    .slice(0,10)
                     .map((item, index) => {
                      
                         return (
@@ -28,13 +31,12 @@ export default function Brands () {
                                     href={item.path}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="flex flex-col items-center gap-y-8 grayscale-100 opacity-50 hover:grayscale-0 hover:opacity-100 duration-200"
+                                    className="grayscale-100 opacity-50 hover:grayscale-0 hover:opacity-100 duration-200"
                                 >
                                     <img
                                         src={item.icon} 
-                                        className="w-12 h-12" 
+                                        className="w-full max-w-40 h-40 mx-auto my-auto" 
                                     />
-                                    <div className="font-bold text-xl">{item.name}</div>
                                 </a>
                             </div>
                         )

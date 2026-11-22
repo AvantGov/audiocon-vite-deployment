@@ -14,11 +14,11 @@ import ProjectsIndex from "./Pages/Projects/ProjectsIndex";
 import ProjectShow from "./Pages/Projects/ProjectShow";
 
 import CategoryServicesIndex from "./Pages/Services/CategoryServicesIndex";
-import ServicesShow from './Pages/Services/ServicesShow';
+import ServiceShow from "./Pages/Services/ServiceShow.jsx";
 import Team from "./Pages/Team/_Team";
 import TOBIndex from "./Pages/TOB/TOBIndex";
 // TODO: payments
-// TODO: 404 page 
+import NotFound from "./Pages/_layout/NotFound.jsx";
 
 
 // layout 
@@ -34,6 +34,7 @@ function App() {
 
   return (
       <div id="App" className="w-full h-full">
+        {/* <Nav /> */}
         <Nav />
         <Routes>
           <Route index element={<Home />} />
@@ -45,11 +46,13 @@ function App() {
           <Route path="/contact/custom-network" element={<CustomizeNetwork />} />
           <Route path="/services" element={<CategoryIndex />} />
           <Route path="/services/:category" element={<CategoryServicesIndex />} />
-          <Route path="/services/:category/:service" element={<ServicesShow />} />
+          <Route path="/services/:category/:service" element={<ServiceShow />} />
           <Route path="/team/*" element={<Team />} />
           <Route path="/tob/*" element={<TOBIndex />} />
           <Route path="/projects" element={<ProjectsIndex />} />
           <Route path="/projects/:project_id" element={<ProjectShow />} />
+
+          <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />
       </div>

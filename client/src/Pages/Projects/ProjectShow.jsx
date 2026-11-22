@@ -1,5 +1,5 @@
 // depends 
-import { useParams } from "react-router"
+import { useParams, Navigate } from "react-router"
 
 // data 
 import { projects } from "../../assets/data/projects";
@@ -20,6 +20,11 @@ export default function ProjectShow () {
 
     // find project from url params
     let project = projects.find((item) => toKebabCase(item.title) === useParams().project_id);
+
+    // Immediately redirect before rendering any service content
+    if (!project) {
+        return <Navigate to="/404" replace />;
+    }
     
     // load brands for project
     let projectBrands = [];

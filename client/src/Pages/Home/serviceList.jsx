@@ -28,7 +28,7 @@ export default function ServicesList() {
 
                     return (
                         <Link 
-                            to={`${toKebabCase(item.name)}`}
+                            to={`services/${toKebabCase(item.name)}`}
                             key={item.key}
                             className='group'
                         >

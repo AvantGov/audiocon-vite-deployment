@@ -42,6 +42,7 @@ export default function Brands() {
                                     {letterBrands.map((item) => {
                                         return (
                                             <a
+                                                key={item.key}
                                                 href={item.path}
                                                 target="_blank"
                                                 rel="noopener noreferrer"

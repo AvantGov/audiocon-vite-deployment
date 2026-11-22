@@ -68,27 +68,26 @@ export const services_language = {
         ],
     },
     seniorLivingCenters: {
-        lead: "Something to say",
+        lead: "Integrated for Inclusivity",
         bullets: [
-            "something to say",
-            "something to say",
-            "something to say",
+            "Outdated sound systems and clunky TV setups shouldn\'t hold back your community\'s activities or resident satisfaction. We specialize in designing, installing, and maintaining accessible audiovisual systems tailored for senior living facilities—combining hearing-friendly audio, vibrant communal entertainment spaces, and one-touch simplicity for your staff. Upgrade your community\'s everyday experience without adding complexity to your team\'s plate.",
+            "Your team should spend their time caring for residents, not troubleshooting tangled cables or complicated remotes. We provide turnkey audiovisual solutions for senior living communities that are reliable, intuitive, and easy for any staff member to operate with the touch of a single button. No matter the event, we can provide a solution uniquely suited to your community.",
+            "We are proud to offer accessibility solutions that elevate the event experience for every member of your community. From integrated hearing loops and real-time captioning to high-contrast, easy-to-read layouts, we equip your space with proven tools that ensure everyone feels welcomed, included, and connected.",
         ],
     },
     commericalAcousticalDesign: {
-        lead: "Something to say",
+        lead: "Great Sound is Always Engineered.",
         bullets: [
-            "something to say",
-            "something to say",
-            "something to say",
+            "We combine precision commercial acoustical design with seamless audiovisual integration to create spaces where every word is clear and every message lands. From eliminating distracting echoes in open offices and auditoriums to deploying measured profiles for each microphone, our team designs tailored environments that look sharp, sound effortless, and perform every day.",
+            "Our acoustical design and AV specialists work together from the ground up to control reverberation, block unwanted noise, and deliver crystal-clear speech intelligibility across conference rooms, houses of worship, classrooms, and event venues. By balancing sound treatment with intuitive technology, we ensure your space sounds as good as it looks.",
         ],
     },
     wholeHomeIntegratedSystems: {
-        lead: "Something to say",
+        lead: "'Welcome Home' with One Button",
         bullets: [
-            "something to say",
-            "something to say",
-            "something to say",
+            "Experience seamless control and connectivity throughout your home with a fully integrated smart home system. Instead of juggling separate apps, wall switches, and remotes, we bring together entertainment, lighting, shading, security, and networking into one intuitive platform.",
+            "Transform the mood of any room instantly with automated lighting and motorized window shades working in harmony. Set customized scenes that brighten the kitchen for morning coffee, lower shades to block afternoon glare, and dim the lights automatically for evening relaxation. Smart scheduling not only elevates your daily comfort and privacy, it also helps reduce energy waste without you lifting a finger.",
+            "Every family lives differently, which is why we design each integration system around your routines, architecture, and future goals. Our specialists handle everything from system design and hidden wiring to programming and personalized walkthroughs. You get a clean, clutter-free installation backed by ongoing local support so your technology stays simple, dependable, and ready for whatever comes next.",
         ],
     },
     automationControl: {
@@ -137,35 +136,38 @@ export const services_language = {
         ],
     },
     mediaRooms: {
-        lead: "something to say",
+        lead: "Home Media Simplified for Everyone",
         bullets: [
-            "something to say",
-            "something to say",
-            "something to say",
+            "Great technology should never feel complicated to use. With intuitive, one-touch automation, anyone in the family can switch between streaming apps, live TV, and gaming consoles in seconds. Everything works together smoothly behind the scenes, letting you focus on the entertainment instead of juggling a pile of remotes.",
+            "Create the perfect space for movies, sports, gaming, and family gatherings all under one roof. Whether you are hosting a championship watch party, diving into a fast-paced multiplayer session, or settling in for a Friday night film, a custom media room adapts effortlessly to whatever is on your schedule. It brings everyone together in an environment built to make every moment more memorable.",
+            "Unlike traditional closed-off home theaters, a multi-purpose media room is designed to stay welcoming and functional all day long. We carefully integrate high-performance displays, concealed speakers, and clean wiring into your existing interior design. You get impressive entertainment power without sacrificing natural light, open seating, or the relaxed feel of your favorite living space.",
+            "Every home has its own layout, style, and entertainment habits, which is why we design each media room from the ground up around your needs. From optimizing screen placement for daytime glare to selecting seating layouts that maximize both comfort and sightlines, our team handles every step of the design and installation process for a seamless finish.",
         ],
     },
     localAudioVideoSystems: {
-        lead: "something to say",
+        lead: "Solutions Suited to Any Space",
         bullets: [
-            "something to say",
-            "something to say",
-            "something to say",
+            "Enhance any room with a custom audio and video system designed for exceptional performance and ease of use. Whether you want crystal-clear visuals in a sunny family room, immersive sound in a cozy den, or background music in a bedroom or home office, we tailor every setup to fit the exact space.",
+            "Our local audio and video specialists carefully select and calibrate speakers, displays, and components specifically for your room's dimensions and decor. From discreet in-wall speakers to sleek, glare-resistant 4K screens, you enjoy remarkable clarity without bulky equipment cluttering your living space.",
+            "As your local audio and video experts, we handle every detail of the design, wiring, and installation with precision and care. Our technicians hide cables inside walls, mount displays cleanly, and test every connection to ensure rock-solid reliability from day one.",
+            "Choosing a local team means having dedicated experts nearby long after the installation is complete. Whether you need a quick system walkthrough, future upgrades, or responsive troubleshooting, we are right around the corner to keep your home entertainment running smoothly.",
         ],
     },
     homeTheater: {
         lead: "A World-class Theater, in Your Home!",
         bullets: [
+            "Transform your entertainment experience with a custom home theater designed for stunning audio, crystal-clear visuals, and seamless control. We create immersive spaces tailored to your home and lifestyle.",
             "Our clients outshine the local cinema with our award-winning home theater installations. We are making luxury a simple reality through integrated AV systems that dazzle and immerse.",
             "Our team's goal is to deliver high performance sound & precise acoustic treatment, coupled with modern display options that captivate a comfy audience. Don't forget, our team supplies top-notch theater furniture as well!",
             "Whether bringing the family together on movie night, or becoming the envy of the neighborhood; Audio Contractors LLC. is a one-stop-shop for high-class home theater.",
         ],
     },
     roomAcousticDesign: {
-        lead: "something to say",
+        lead: "Engineering Your Family Entertainment",
         bullets: [
-            "something to say",
-            "something to say",
-            "something to say",
+            "True cinema-grade audio is achieved when proper room design meet high-grade compoenents. Our custom home theater acoustic design services eliminate echoes, muddiness, and harsh reflections, turning an ordinary room into an immersive, studio-quality soundstage.",
+            "From precision speaker placement to tailored soundproofing and acoustic treatments, we engineer your theater so every whisper, soundtrack, and explosion sounds exactly as the filmmaker intended.",
+            "Bare drywall, hardwood floors, and large windows bounce sound waves unpredictably, blurring dialogue and creating uneven bass across your seating area. We analyze your room’s exact dimensions, materials, and layout to stop sound distortion before it starts. By strategically placing absorption panels, diffusers, and bass traps, we tame problem frequencies and deliver balanced, crystal-clear audio to every seat in the house—not just the center row.",
         ],
     },
 };

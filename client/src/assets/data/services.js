@@ -1,16 +1,20 @@
 // classes
 import Service from "../../Models/data/Service";
 
+// images 
+import { serviceImageUrls } from "./image-urls/service-image-urls";
+
 // language
 import { services_language } from "../language/services";
 const language = services_language;
+
 
 export const services = [
     new Service({
         key: 'Srv_001',
         title: 'Houses of Worship',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.housesOfWorship.image,
         content: {
             lead: language.housesOfWorship.lead,
             bullets: language.housesOfWorship.bullets,
@@ -25,7 +29,7 @@ export const services = [
         key: 'Srv_002',
         title: 'Restaraunts & Sports Bars',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.restarauntsAndSportsBars.image,
         content: {
             lead: language.restarauntsSportsBars.lead,
             bullets: language.restarauntsSportsBars.bullets,
@@ -40,7 +44,7 @@ export const services = [
         key: 'Srv_003',
         title: 'Conference Rooms',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.conferenceRooms.image,
         content: {
             lead: language.conferenceRooms.lead,
             bullets: language.conferenceRooms.bullets,
@@ -55,7 +59,7 @@ export const services = [
         key: 'Srv_004',
         title: 'Night Clubs and Event Centers',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.nightClubsAndEventCenters.image,
         content: {
             lead: language.nightClubsAndEventCenters.lead,
             bullets: language.nightClubsAndEventCenters.bullets,
@@ -70,7 +74,7 @@ export const services = [
         key: 'Srv_005',
         title: 'Apartments and Multiple Dwelling Units',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.apartmentsAndMultipleDwellingUnits.image,
         content: {
             lead: language.apartmentsAndMultipleDwellingUnits.lead,
             bullets: language.apartmentsAndMultipleDwellingUnits.bullets,
@@ -85,7 +89,7 @@ export const services = [
         key: 'Srv_006',
         title: 'Retail Stores',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.retailStores.image,
         content: {
             lead: language.retailStores.lead,
             bullets: language.retailStores.bullets,
@@ -100,7 +104,7 @@ export const services = [
         key: 'Srv_007',
         title: 'Commercial-Grade Audio and Acoustic Reinforcement',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.commercialGradeAudioAndAcousticReinforcement.image,
         content: {
             lead: language.commercialGradeAudioAndAcousticReinforcement.lead,
             bullets: language.commercialGradeAudioAndAcousticReinforcement.bullets,
@@ -115,7 +119,7 @@ export const services = [
         key: 'Srv_008',
         title: 'Sound Masking and Speech Privacy',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.soundMaskingAndSpeechPrivacy.image,
         content: {
             lead: language.soundMaskingAndSpeechPrivacy.lead,
             bullets: language.soundMaskingAndSpeechPrivacy.bullets,
@@ -130,7 +134,7 @@ export const services = [
         key: 'Srv_009',
         title: 'Senior Living Centers',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.seniorLivingCenters.image,
         content: {
             lead: language.seniorLivingCenters.lead,
             bullets: language.seniorLivingCenters.bullets,
@@ -145,7 +149,7 @@ export const services = [
         key: 'Srv_010',
         title: 'Commerical Acoustical Design',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.commercialAcousticalDesign.image,
         content: {
             lead: language.commericalAcousticalDesign.lead,
             bullets: language.commericalAcousticalDesign.bullets,
@@ -160,7 +164,7 @@ export const services = [
         key: 'Srv_011',
         title: 'Whole Home Integrated Systems',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.wholeHomeIntegratedSystems.image,
         content: {
             lead: language.wholeHomeIntegratedSystems.lead,
             bullets: language.wholeHomeIntegratedSystems.bullets,
@@ -175,7 +179,7 @@ export const services = [
         key: 'Srv_012',
         title: 'Automation Control',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.automationControl.image,
         content: {
             lead: language.automationControl.lead,
             bullets: language.automationControl.bullets,
@@ -190,7 +194,7 @@ export const services = [
         key: 'Srv_013',
         title: 'Smart Lighting',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.smartLighting.image,
         content: {
             lead: language.smartLighting.lead,
             bullets: language.smartLighting.bullets,
@@ -205,7 +209,7 @@ export const services = [
         key: 'Srv_014',
         title: 'Structure Wire and Home Networking',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.structureWireAndHomeNetworking.image,
         content: {
             lead: language.structureWireAndHomeNetworking.lead,
             bullets: language.structureWireAndHomeNetworking.bullets,
@@ -220,7 +224,7 @@ export const services = [
         key: 'Srv_015',
         title: 'Whole Home Communication',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.wholeHomeCommunication.image,
         content: {
             lead: language.wholeHomeCommunication.lead,
             bullets: language.wholeHomeCommunication.bullets,
@@ -235,7 +239,7 @@ export const services = [
         key: 'Srv_016',
         title: 'Whole House Music',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.wholeHouseMusic.image,
         content: {
             lead: language.wholeHouseMusic.lead,
             bullets: language.wholeHouseMusic.bullets,
@@ -250,7 +254,7 @@ export const services = [
         key: 'Srv_017',
         title: 'Media Rooms',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.mediaRooms.image,
         content: {
             lead: language.mediaRooms.lead,
             bullets: language.mediaRooms.bullets,
@@ -265,7 +269,7 @@ export const services = [
         key: 'Srv_018',
         title: 'Local Audio & Video Systems',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.localAudioVideoSystems.image,
         content: {
             lead: language.localAudioVideoSystems.lead,
             bullets: language.localAudioVideoSystems.bullets,
@@ -280,7 +284,7 @@ export const services = [
         key: 'Srv_019',
         title: 'Home Theaters',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.homeTheater.image,
         content: {
             lead: language.homeTheater.lead,
             bullets: language.homeTheater.bullets,
@@ -295,7 +299,7 @@ export const services = [
         key: 'Srv_020',
         title: 'Room Acoustic Design',
         icon: '/restart.svg',
-        image: '/hero.jpg',
+        image: serviceImageUrls.roomAcousticDesign.image,
         content: {
             lead: language.roomAcousticDesign.lead,
             bullets: language.roomAcousticDesign.bullets,
