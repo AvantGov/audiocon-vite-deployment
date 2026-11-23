@@ -33,7 +33,7 @@ export default function Testimonials() {
     return(
         <div 
             id="Testimonials"
-            className="flex flex-col gap-y-32 py-8 bg-linear-to-b from-black from-1% to-primary-blue-400"
+            className="flex flex-col gap-y-32 py-8 bg-linear-to-b from-white from-1% to-primary-blue-200"
         >
             {testimonials.map((item, index) => {
                 
@@ -42,22 +42,25 @@ export default function Testimonials() {
                 {/* ! don't change the classes her for the fade, they have to be written this way */}
                 function makeGradient () {
                     return orient 
-                        ? '[mask-image:linear-gradient(to_left,black_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,black_15%,black_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
-                        : '[mask-image:linear-gradient(to_right,black_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,black_15%,black_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
+                        ? '[mask-image:linear-gradient(to_left,white_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,white_15%,white_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
+                        : '[mask-image:linear-gradient(to_right,white_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,white_15%,white_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
                 }
 
                 return (
                     <div 
                         key={item.key} 
                         id={item.key}
-                        className={`group flex ${orient ? 'flex-row-reverse' : ''} overflow-hidden`}
+                        className={`group flex ${orient ? 'flex-row-reverse' : ''} overflow-hidden text-primary-blue-700`}
                     >
                         <div className="w-3/5 h-dvh overflow-hidden">
-                            <div className={`w-full h-full bg-cover ${`bg-[url(${item.image})]`} ${makeGradient()} group-hover:scale-110 duration-1000 ease-in-out`}></div>
+                            <div
+                                style={{backgroundImage: `url(${item.image})`}}
+                                className={`w-full h-full bg-cover ${makeGradient()} group-hover:scale-110 duration-1000 ease-in-out`}
+                            ></div>
                         </div>
                         <div className="w-2/5 my-auto p-8 flex flex-col gap-y-12 items-center">
                             <h1 className="w-full text-left text-4xl font-light">{item.title !== '' ? item.title : ''}</h1>
-                            <div className="w-full text-left text-2xl font-bold">{item.content}</div>
+                            <div className="w-full text-left text-2xl font-bold text-gray-700">{item.content}</div>
                             <div className="w-full text-right">{item.attribution}</div>
                         </div>
                     </div>

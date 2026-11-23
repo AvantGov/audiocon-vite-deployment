@@ -1,5 +1,5 @@
 export const serviceImageUrls = {
-    restarauntsAndSportsBars: {
+    restaurantsAndSportsBars: {
         image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/8aaba3de-9481-4241-21ae-788747f29900/public',
         params: {},
     },

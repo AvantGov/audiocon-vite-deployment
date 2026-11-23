@@ -21,7 +21,7 @@ export default function ProjectShow () {
     // find project from url params
     let project = projects.find((item) => toKebabCase(item.title) === useParams().project_id);
 
-    // Immediately redirect before rendering any service content
+    // Immediately redirect before rendering any content if not found
     if (!project) {
         return <Navigate to="/404" replace />;
     }

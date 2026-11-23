@@ -46,7 +46,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: '',
-    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'houses-of-worship', 'night-clubs-and-event-centers', 'restaraunts-and-sports-bars'],
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'houses-of-worship', 'night-clubs-and-event-centers', 'restaurants-and-sports-bars'],
     params: {}
   }),
   new Brand ({
@@ -114,7 +114,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: '',
-    tags: ['conference-rooms', 'restaraunts-and-sports-bars'],
+    tags: ['conference-rooms', 'restaurants-and-sports-bars'],
     params: {}
   }),
   new Brand ({
@@ -257,7 +257,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: '',
-    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'houses-of-worship', 'restaraunts-and-sports-bars', 'commercial-grade-audio-and-acoustic-reinforcement', ],
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'houses-of-worship', 'restaurants-and-sports-bars', 'commercial-grade-audio-and-acoustic-reinforcement', ],
     params: {}
   }),
   new Brand ({
@@ -279,7 +279,7 @@ export const brands = [
     featured: false,
     homepage: true,
     description: brands_language.danleySoundLabs,
-    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'restaraunts-and-sports-bars', 'houses-of-worship'],
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'restaurants-and-sports-bars', 'houses-of-worship'],
     params: {}
   }),
   new Brand ({
@@ -400,7 +400,7 @@ export const brands = [
     featured: false,
     homepage: true,
     description: brands_language.jblPro,
-    tags: ['restaraunts-and-sports-bars', 'conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers', 'retail-stores', 'apartments-and-multiple-dwelling-units', 'commercial-grade-audio-and-acoustic-reinforcement'],
+    tags: ['restaurants-and-sports-bars', 'conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers', 'retail-stores', 'apartments-and-multiple-dwelling-units', 'commercial-grade-audio-and-acoustic-reinforcement'],
     params: {}
   }),
   new Brand ({
@@ -532,7 +532,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: '',
-    tags: ['houses-of-worship', 'restaraunts-and-sports-bars', 'night-clubs-and-event-centers', 'retail-stores'],
+    tags: ['houses-of-worship', 'restaurants-and-sports-bars', 'night-clubs-and-event-centers', 'retail-stores'],
     params: {}
   }),
   new Brand ({
@@ -609,7 +609,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: '',
-    tags: ['night-clubs-and-event-centers', 'restaraunts-and-sports-bars', 'conference-rooms', 'houses-of-worship'],
+    tags: ['night-clubs-and-event-centers', 'restaurants-and-sports-bars', 'conference-rooms', 'houses-of-worship'],
     params: {}
   }),
   new Brand ({
@@ -896,7 +896,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: brands_language.qsc,
-    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'houses-of-worship', 'restaraunts-and-sports-bars'],
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'houses-of-worship', 'restaurants-and-sports-bars'],
     params: {}
   }),
   new Brand ({
@@ -907,7 +907,7 @@ export const brands = [
     featured: true,
     homepage: true,
     description: brands_language.qSysControl,
-    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'houses-of-worship', 'restaraunts-and-sports-bars'],
+    tags: ['commercial-grade-audio-and-acoustic-reinforcement', 'night-clubs-and-event-centers', 'houses-of-worship', 'restaurants-and-sports-bars'],
     params: {}
   }),
   new Brand ({
@@ -1072,7 +1072,7 @@ export const brands = [
     featured: true,
     homepage: true,
     description: brands_language.sony,
-    tags: ['restaraunts-and-sports-bars', 'conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers', 'apartments-and-multiple-dwelling-units', 'reatil-stores', 'local-audio-video-systems', 'media-rooms', 'home-theater'],
+    tags: ['restaurants-and-sports-bars', 'conference-rooms', 'houses-of-worship', 'night-clubs-and-event-centers', 'apartments-and-multiple-dwelling-units', 'reatil-stores', 'local-audio-video-systems', 'media-rooms', 'home-theater'],
     params: {}
   }),
   new Brand ({
@@ -1094,7 +1094,7 @@ export const brands = [
     featured: false,
     homepage: false,
     description: brands_language.sonyProfessionalDisplays,
-    tags: ['conference-rooms', 'houses-of-worship', 'apartments-and-multiple-dwelling-units', 'restaraunts-and-sports-bars', 'retail-stores'],
+    tags: ['conference-rooms', 'houses-of-worship', 'apartments-and-multiple-dwelling-units', 'restaurants-and-sports-bars', 'retail-stores'],
     params: {}
   }),
   new Brand ({
@@ -1216,7 +1216,7 @@ export const brands = [
     homepage: false,
     description: brands_language.wattbox,
     tags: [
-      'restaraunts-and-sports-bars',
+      'restaurants-and-sports-bars',
       'conference-rooms',
       'houses-of-worship',
       'night-clubs-and-event-centers',

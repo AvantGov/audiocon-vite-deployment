@@ -5,7 +5,7 @@
 export default function Affiliates() {
 
     return(
-        <div id="Affiliates" className="w-full h-full my-8 p-6 lg:p-12 flex flex-col lg:flex-row items-center justify-around">
+        <div id="Affiliates" className="w-full h-full py-8 p-6 lg:p-12 flex flex-col lg:flex-row items-center justify-around bg-primary-blue-300">
             <div className="w-full h-full lg:w-3/5 mb-12 lg:mb-0 flex items-center justify-around lg:items-start">
                 <a href="https://www.linkedin.com/company/audio-contractors-llc/" target="_blank" rel="noopener noreferrer" className="w-1/3 h-full flex items-center justify-center lg:justify-start">
                     <img src="/linkedin.svg" className="w-20 h-20 border-2 rounded-2xl transition duration-250 hover:bg-contrast-pink-500" />

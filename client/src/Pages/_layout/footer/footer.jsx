@@ -9,7 +9,7 @@ import ContactInfoContainer from "./contactInfoContainer";
 export default function Footer() {
 
     return(
-        <div id="Footer" className=" px-8 bg-linear-to-b from-black from-50 to-primary-blue-600">
+        <div id="Footer" className=" px-8 bg-linear-to-b from-primary-blue-300 from-50 to-primary-blue-600">
             <ContactInfoContainer />
             <SiteMap />
             <Copyright />

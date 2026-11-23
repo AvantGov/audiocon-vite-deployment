@@ -7,7 +7,10 @@ export default function ContactIndex() {
         <div id="ContatIndex">    
             <div className="bg-white/10 shadow-2xl shadow-white/10">
                 
-                <div className="h-100 bg-[url(/hero.jpg)] bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36">
+                <div 
+                    style={{backgroundImage: `url(/hero.jpg)`}}
+                    className="h-100 bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36"
+                >
                     <p className="italic mt-6 text-sm/6 lg:text-lg/8 text-white/80 backdrop-blur-md bg-white/5 p-8 rounded-xl ">Something about how the company will strive to deliver good serivce and how if we need more contact info it's listed below? hoenstly just trying to fill the space a little bit here.</p>
                 </div>
 

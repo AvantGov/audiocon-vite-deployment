@@ -6,17 +6,12 @@ import { shuffleArray } from "../../utils/shuffleArray"
 
 export default function Brands () {
 
-    function makeBackgroundStyle(icon) {
-        return `bg-[url("${icon}")]`
-    }
-
-
     return (
         <div 
             id="Brands"
-            className="flex flex-col gap-y-12 px-12 py-32 h-auto bg-linear-to-b from-black from-1% to-primary-blue-400"
+            className="flex flex-col gap-y-12 px-12 py-32 h-auto bg-primary-blue-300"
         >
-            <div className="flex flex-col">
+            <div className="flex flex-col ">
                 <h1 className="text-4xl font-bold">Our Brands</h1>
                 <div className="italic">We work with a constantly-growing list of vendors to offer products for end-to-end solutions that meet goals & budget alike. Distributed home or office audio, lighting control, surveillance systems, infrastructure prewire, networking, home theaters ... the list is just getting started.</div>    
             </div>   

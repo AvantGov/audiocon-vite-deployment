@@ -12,11 +12,11 @@ import toKebabCase from '../../utils/text/toKebabCase';
 export default function ServicesList() {
 
     return(
-        <div id="ServicesList" className='w-full h-full flex flex-col shadow-2xl shadow-black '>
+        <div id="ServicesList" className='p-8 pb-16 w-full h-full flex flex-col bg-linear-to-b from-primary-blue-200 from-1% to-primary-blue-300'>
             
             <div className='w-full py-8 flex flex-col items-center justify-center'>
             
-                <h3 className='text-6xl font-bold text-blue-300 text-center'>Our Services</h3>
+                <h3 className='text-6xl font-bold text-white text-center'>Our Services</h3>
                         
             </div>
             
@@ -24,16 +24,17 @@ export default function ServicesList() {
 
                 {categories.map((item, index) => {
 
-                    // todo: make a "make background" util function that i can just pull around to all the places that i am doing it
-
                     return (
                         <Link 
                             to={`services/${toKebabCase(item.name)}`}
                             key={item.key}
                             className='group'
                         >
-                            <div className='min-h-max bg-[url("/hero.jpg")] bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'>
-                                <div className='w-full h-full bg-black/50 group-hover:bg-black/90 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000'>
+                            <div 
+                                style={{backgroundImage: `url(${item.image})`}}
+                                className='min-h-max bg-white/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
+                            >
+                                <div className='w-full h-full bg-primary-black/0 group-hover:bg-black/30 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000 rounded-3xl'>
                                     <img 
                                         src={item.icon}
                                         className='w-8 h-8 group-hover:rotate-y-180 duration-1000'

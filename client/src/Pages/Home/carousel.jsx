@@ -7,7 +7,6 @@ import { projects } from '../../assets/data/projects';
 import CarouselCard from './carouselCard';
 
 
-// TODO: adds featured option to the projects class, then make this a filter for the first three that are featured 
 // TODO: make this just accept a set of projects to iterate through do i can use this in many places 
 // TODO: make the accept a color option for the background .. or just make a background all tgoether? 
 const slides = projects.slice(0,4);
@@ -80,7 +79,7 @@ export default function Carousel() {
     };
 
     return (
-        <div id='Carousel' className='x-full py-24 flex flex-col items-center bg-linear-to-t from-black from-1% to-primary-blue-400'>
+        <div id='Carousel' className='x-full py-24 flex flex-col items-center bg-primary-blue-200'>
             <div className='w-3/4 p-8 flex items-center justify-between'>
                 <h1 className='text-4xl font-bold'>Featured Projects</h1>
                 <Link 

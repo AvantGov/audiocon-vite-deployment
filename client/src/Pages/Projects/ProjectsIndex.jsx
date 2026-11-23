@@ -16,13 +16,13 @@ export default function ProjectsIndex () {
         return item.name;
     }).sort((a, b) => a.localeCompare(b)); // TODO: probably remove the sort when i have things finalized
 
-    function makeBackgroundStyle () {
-        return `bg-[url(${service.image})] bg-cover`
-    }
 
     return (
         <div id="ProjectsIndex">
-                <div className="h-100 bg-[url(/hero.jpg)] bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36">
+                <div 
+                    style={{backgroundImage: `url(/hero.jpg)`}}
+                    className="h-100 bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36"
+                >
                     <h1 className="text-5xl w-full text-center text-white backdrop-blur-md bg-white/5 p-8 rounded-xl ">Projects</h1>
                 </div>
 
@@ -51,7 +51,10 @@ export default function ProjectsIndex () {
                                                 to={toKebabCase(item.title)}
                                                 key={item.key}
                                             >
-                                                <div className={`bg-[url('/hero.jpg')] bg-cover group w-125 h-125 flex flex-col justify-between rounded-2xl hover:scale-105 duration-500 overflow-hidden`}>
+                                                <div 
+                                                    style={{backgroundImage: `url('${item.hero}')`}}
+                                                    className={`bg-cover group w-125 h-125 flex flex-col justify-between rounded-2xl hover:scale-105 duration-500 overflow-hidden`}
+                                                >
                                                     {/* empty div forces content down don't delete */}
                                                     <div></div>
                                                     <div className="backdrop-blur-xl w-full p-8 rounded-b-2xl group-hover:scale-105 duration-500">

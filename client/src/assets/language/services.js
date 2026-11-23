@@ -1,5 +1,5 @@
 export const services_language = {
-    restarauntsSportsBars: {
+    restaurantsSportsBars: {
         lead: "Immersive Displays That Fit & Fill Any Room",
         bullets: [
             "Immersive audio visual solutions that wow first time visitors, backed with detailed audio clarity that keeps locals coming back every game day. Audio Contractors is here to supply pinnacle sound quality, with budget and utility in mind.",

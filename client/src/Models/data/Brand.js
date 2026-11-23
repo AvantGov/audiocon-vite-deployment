@@ -23,7 +23,7 @@ export default class Brand {
     }
 } 
 
-// restaraunts-and-sports-bars
+// restaurants-and-sports-bars
 // conference-rooms 
 // houses-of-worship
 // night-clubs-and-event-centers

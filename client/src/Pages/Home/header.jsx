@@ -1,18 +1,11 @@
-// depends 
-
-// assets 
-
-// css 
-
-
 export default function Header() {
 
     return(
         <header 
             id="Header" 
-            className="h-200 bg-[url(/hero.jpg)] bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-between items-start p-4 font-bold text-3xl lg:p-36"
+            className="bg-[url(/hero.jpg)] bg-black/55 bg-center bg-cover bg-blend-overlay flex flex-col justify-between items-center gap-y-12 p-4 font-bold text-3xl lg:p-36"
         >
-            <div>
+            <div className="text-center w-2/3">
                 <h1>Since 1997, <span className="text-primary-blue-500">Audio Contractors LLC</span> has embraced modern technology to expand the possibilities of home & corporate projects.</h1>
                 <p 
                     className="italic mt-6 text-sm/6 lg:text-lg/8 text-white/80"

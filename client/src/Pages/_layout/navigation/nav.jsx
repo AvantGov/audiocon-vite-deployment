@@ -34,12 +34,12 @@ export default function Nav() {
 
     return (
         <nav 
-            className="sticky top-0 z-50 p-4 bg-black/50 shadow-2xl shadow-white/10 backdrop-blur-3xl"
+            className="sticky top-0 z-50 p-4 bg-white/40 shadow-2xl shadow-white/10 backdrop-blur-3xl"
         >
             {/* Top Bar */}
             <div className="p-2 lg:p-8">
                 
-                <div className="flex items-center justify-between h-16">
+                <div className="flex items-center justify-between h-4">
                     
                     <Link to='/'>
                         <img src={logo} className="h-12 w-56 md:w-75 lg:w-125 object-contain object-center hover:object-fill transition-all duration-300 ease-in-out hover:scale-105" />
@@ -51,7 +51,7 @@ export default function Nav() {
                             <Link 
                                 key={item.key} 
                                 to={item.url}
-                                className="font-bold text-xl transition-discrete transition duration-300 hover:text-primary-blue-400 hover:scale-105 hover:underline"
+                                className="font-bold text-xl transition-discrete transition duration-300 text-primary-blue-400 hover:text-primary-blue-700 hover:scale-105 hover:underline"
                             >{item.display}</Link>
                         ))}
                     </div>

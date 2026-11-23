@@ -24,15 +24,16 @@ export default function CategoryIndex() {
 
                 {categories.map((item, index) => {
 
-                    // todo: make a "make background" util function that i can just pull around to all the places that i am doing it
-
                     return (
                         <Link 
                             to={`${toKebabCase(item.name)}`}
                             key={item.key}
                             className='group'
                         >
-                            <div className='min-h-max bg-[url("/hero.jpg")] bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'>
+                            <div 
+                                style={{backgroundImage: `url(${item.image})`}}
+                                className='min-h-max bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
+                            >
                                 <div className='w-full h-full bg-black/50 group-hover:bg-black/90 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000'>
                                     <img 
                                         src={item.icon}
