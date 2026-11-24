@@ -34,7 +34,7 @@ export default function Nav() {
 
     return (
         <nav 
-            className="sticky top-0 z-50 p-4 bg-white/40 shadow-2xl shadow-white/10 backdrop-blur-3xl"
+            className="sticky top-0 z-50 p-4 bg-white/10 shadow-lg shadow-black/10 backdrop-blur-3xl"
         >
             {/* Top Bar */}
             <div className="p-2 lg:p-8">

@@ -7,11 +7,11 @@ import {Link} from 'react-router';
 export default function AboutUs() {
 
     return(
-        <div id='AboutUs' className=" text-white px-4 lg:px-8 py-24 bg-linear-to-b from-primary-blue-200 from-70% to-white">
-            <div className="mx-auto max-w-full p-8 rounded-2xl lg:px-8 bg-black/15 backdrop-blur-3xl shadow-2xl shadow-black/10">
-                <div className="mx-auto max-w-3xl lg:mx-0">
+        <div id='AboutUs' className=" text-white px-4 lg:px-8 py-24 bg-primary-blue-200">
+            <div className="mx-auto max-w-full p-8 rounded-2xl lg:px-8 bg-primary-blue-800/20 backdrop-blur-3xl shadow-2xl shadow-black/10">
+            <div className="mx-auto lg:mx-0">
                 <h2 className="text-4xl font-extrabold tracking-tight text-pretty text-white sm:text-5xl">About Us</h2>
-                <p className="mt-2 text-lg/8 /70 italic">I'm baby locavore etsy tattooed edison bulb godard green juice fam disrupt offal banh mi. Twee chillwave gluten-free jean shorts affogato pok pok.</p>
+                <p className="mt-2 text-lg/6 italic">Our approach to Residential, Commercial, & Pro AV consultation is personalized from start to finish. Our sales experts handle the design, installation, and on-going service; while our technicians physically install and support your system. Our team works tirelessly to make sure customers know their system starting day one, and beyond. We are commited to empowering customers to own their system through collaborative design and on-site orientation, in order to create a life-changing experience.</p>
             </div>
             <div className="mx-auto grid max-w-2xl grid-cols-1 gap-x-24 gap-y-16 border-t border-white pt-10 sm:mt-16 sm:pt-5 lg:mx-0 lg:max-w-none lg:grid-cols-3">
 

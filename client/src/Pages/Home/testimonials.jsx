@@ -33,7 +33,7 @@ export default function Testimonials() {
     return(
         <div 
             id="Testimonials"
-            className="flex flex-col gap-y-32 py-8 bg-linear-to-b from-white from-1% to-primary-blue-200"
+            className="flex flex-col gap-y-32 py-8 bg-primary-blue-200"
         >
             {testimonials.map((item, index) => {
                 
