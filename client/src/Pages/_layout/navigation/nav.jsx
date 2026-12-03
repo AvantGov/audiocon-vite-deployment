@@ -34,7 +34,7 @@ export default function Nav() {
 
     return (
         <nav 
-            className="sticky top-0 z-50 p-4 bg-white/10 shadow-lg shadow-black/10 backdrop-blur-3xl"
+            className="sticky top-0 z-50 p-4 bg-[rgba(15, 17, 21, 0.75)] shadow-lg shadow-black/10 backdrop-blur-xl backdrop-saturate-75 border-b border-white/20"
         >
             {/* Top Bar */}
             <div className="p-2 lg:p-8">
@@ -51,7 +51,7 @@ export default function Nav() {
                             <Link 
                                 key={item.key} 
                                 to={item.url}
-                                className="font-bold text-xl transition-discrete transition duration-300 text-primary-blue-400 hover:text-primary-blue-700 hover:scale-105 hover:underline"
+                                className="font-bold text-xl transition-discrete transition duration-300 text-white hover:text-primary-blue-700 hover:scale-105 hover:underline"
                             >{item.display}</Link>
                         ))}
                     </div>
@@ -61,7 +61,7 @@ export default function Nav() {
                         onClick={() => setIsOpen(true)}
                         aria-expanded={isOpen}
                         aria-label="Open navigation menu"
-                        className="md:hidden p-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 focus:outline-none"
+                        className="md:hidden p-2 rounded-md text-white hover:bg-primary-blue-600 duration-300 ease-in-out focus:outline-none"
                     >
                         <svg
                             className="h-6 w-6"
@@ -94,14 +94,14 @@ export default function Nav() {
                     <div
                         role="dialog"
                         aria-modal="true"
-                        className="fixed inset-0 z-50 w-screen h-dvh flex flex-col justify-between p-6 md:hidden"
+                        className="fixed inset-0 z-50 w-screen h-dvh flex flex-col justify-between p-6 md:hidden bg-blue-200"
                     >
                         {/* Modal Header with Close Button */}
                         
                         <button
                             onClick={() => setIsOpen(false)}
                             aria-label="Close navigation menu"
-                            className="p-4 max-w-min self-end rounded-md text-slate-300 hover:text-white hover:bg-primary-blue-800 duration-300 focus:outline-none"
+                            className="p-4 max-w-min self-end rounded-md text-primary-blue-600 hover:bg-primary-blue-600 hover:text-white duration-300 focus:outline-none ease-in-out"
                         >
                             <svg
                                 className="h-7 w-7"
@@ -123,7 +123,7 @@ export default function Nav() {
                             {navLinks.map((item) => (
                                 <li 
                                     key={item.key}
-                                    className="transition-discrete transition duration-200 hover:text-primary-blue-400 hover:scale-105 hover:underline"
+                                    className="transition-discrete transition duration-200 text-primary-blue-600 hover:scale-105 hover:underline"
                                 >
                                     <Link 
                                         key={item.key} 

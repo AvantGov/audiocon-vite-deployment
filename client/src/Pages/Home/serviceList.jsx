@@ -32,13 +32,13 @@ export default function ServicesList() {
                         >
                             <div 
                                 style={{backgroundImage: `url(${item.image})`}}
-                                className='min-h-max bg-white/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
+                                className='h-100 bg-white/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
                             >
-                                <div className='w-full h-full bg-primary-black/0 group-hover:bg-black/30 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000 rounded-3xl'>
-                                    <img 
+                                <div className='w-full h-full bg-primary-black/10 group-hover:bg-black/30 group-hover:backdrop-blur-lg backdrop-blur-xs flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000 rounded-3xl'>
+                                    {/* <img 
                                         src={item.icon}
                                         className='w-8 h-8 group-hover:rotate-y-180 duration-1000'
-                                    />
+                                    /> */}
                                     <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.name}</div>
                                     <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.description}</div>
                                 </div>

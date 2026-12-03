@@ -12,11 +12,11 @@ import toKebabCase from '../../utils/text/toKebabCase';
 export default function CategoryIndex() {
 
     return(
-        <div id="ServicesList" className='w-full h-full flex flex-col shadow-2xl shadow-black '>
+        <div id="CategoryIndex" className='w-full h-full p-8 flex flex-col shadow-2xl shadow-black'>
             
             <div className='w-full py-8 flex flex-col items-center justify-center'>
             
-                <h3 className='text-6xl font-bold text-blue-300 text-center'>Our Services</h3>
+                <h3 className='text-6xl font-bold text-white text-center'>Our Services</h3>
                         
             </div>
             
@@ -26,19 +26,19 @@ export default function CategoryIndex() {
 
                     return (
                         <Link 
-                            to={`${toKebabCase(item.name)}`}
+                            to={`services/${toKebabCase(item.name)}`}
                             key={item.key}
                             className='group'
                         >
                             <div 
                                 style={{backgroundImage: `url(${item.image})`}}
-                                className='min-h-max bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
+                                className='h-100 bg-white/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
                             >
-                                <div className='w-full h-full bg-black/50 group-hover:bg-black/90 flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000'>
-                                    <img 
+                                <div className='w-full h-full bg-primary-black/10 group-hover:bg-black/30 group-hover:backdrop-blur-lg backdrop-blur-xs flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000 rounded-3xl'>
+                                    {/* <img 
                                         src={item.icon}
                                         className='w-8 h-8 group-hover:rotate-y-180 duration-1000'
-                                    />
+                                    /> */}
                                     <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.name}</div>
                                     <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.description}</div>
                                 </div>

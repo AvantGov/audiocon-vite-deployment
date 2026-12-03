@@ -33,7 +33,7 @@ import './App.css'
 function App() { 
 
   return (
-      <div id="App" className="w-full h-full bg-primary-blue-100">
+      <div id="App" className="w-full h-full bg-primary-blue-200">
         {/* <Nav /> */}
         <Nav />
         <Routes>

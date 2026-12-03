@@ -1,89 +1,55 @@
 // depends 
 import {Link} from 'react-router';
+import Testimonial from '../../Models/data/Testimonial';
 
-// css 
+// data 
+import { about } from '../../assets/data/about';
 
 
 export default function AboutUs() {
 
     return(
-        <div id='AboutUs' className=" text-white px-4 lg:px-8 py-24 bg-primary-blue-200">
-            <div className="mx-auto max-w-full p-8 rounded-2xl lg:px-8 bg-primary-blue-800/20 backdrop-blur-3xl shadow-2xl shadow-black/10">
-            <div className="mx-auto lg:mx-0">
-                <h2 className="text-4xl font-extrabold tracking-tight text-pretty text-white sm:text-5xl">About Us</h2>
-                <p className="mt-2 text-lg/6 italic">Our approach to Residential, Commercial, & Pro AV consultation is personalized from start to finish. Our sales experts handle the design, installation, and on-going service; while our technicians physically install and support your system. Our team works tirelessly to make sure customers know their system starting day one, and beyond. We are commited to empowering customers to own their system through collaborative design and on-site orientation, in order to create a life-changing experience.</p>
-            </div>
-            <div className="mx-auto grid max-w-2xl grid-cols-1 gap-x-24 gap-y-16 border-t border-white pt-10 sm:mt-16 sm:pt-5 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+        <div 
+            id="AboutUs"
+            className="flex flex-col gap-y-32 py-8 bg-white/50"
+        >
+            {about.map((item, index) => {
+                
+                let orient = index%2 === 0
+                
+                {/* ! don't change the classes her for the fade, they have to be written this way */}
+                function makeGradient () {
+                    return orient 
+                        ? '[mask-image:linear-gradient(to_left,white_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,white_15%,white_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
+                        : '[mask-image:linear-gradient(to_right,white_90%,transparent_100%),linear-gradient(to_bottom,transparent_0%,white_15%,white_90%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-composite:source-in]'
+                }
 
-                <article className="flex max-w-xl flex-col items-start justify-between">
-                    <div className="flex items-center gap-x-4 text-xs">
-                </div>
-                    <div className="group relative grow">
-                    <h3 className="mt-3 text-lg/6 font-semibold">
-                        We've learned a lot over 20+ years
-                    </h3>
-                    <p className="mt-5 line-clamp-3 text-sm/6">Like all the greats, Audio Contractors was started in a garage in 1998 by sole owner and founder, John Deem.</p> 
-                    <p className="mt-5 line-clamp-3 text-sm/6">Today, Audio Contractors has grown to be the longest-standing, singularly owned AV company in southern Wisconsin.</p>
-                    <p className="mt-5 line-clamp-3 text-sm/6">We've spent these years forming lifelong customer relationships, one customer at a time.</p>
-                    <p className="mt-5 line-clamp-3 text-sm/6">While the list constantly grows, we have never lost site of what matters most: carefully matching products and services that suit each client's unique needs.</p>
-                    </div>
-                    <div className="relative mt-8 flex items-center gap-x-4 justify-self-end">
-                    <div className="text-sm/6">
-                        <p className="font-semibold">
-                        <Link to="/services" className='text-primary-blue-600 transition duration-150 hover:underline'>
-                            See Our Service Offerings &#x2192;
-                        </Link>
-                        </p>
-                    </div>
-                    </div>
-                </article>
+                return (
+                    <div 
+                        key={item.key} 
+                        id={item.key}
+                        className={`group flex ${orient ? 'flex-row-reverse' : ''} overflow-hidden`}
+                    >
+                        <div className="w-3/5 h-dvh overflow-hidden">
+                            <div
+                                style={{backgroundImage: `url(${item.image})`}}
+                                className={`w-full h-full bg-cover ${makeGradient()} group-hover:scale-110 duration-1000 ease-in-out`}
+                            ></div>
+                        </div>
+                        <div className="w-2/5 my-auto p-8 flex flex-col gap-y-8">
+                            <h1 className="w-full text-left text-4xl font-light bg-linear-to-r from-primary-blue-700 to-indigo-500 bg-clip-text text-transparent shadow-black text-shadow-sm">{item.title !== '' ? item.title : ''}</h1>
+                            
+                            {item.content.map((item, index) => { 
+                                return <div key={`about_content_${index}`} className="w-full text-left text-xl text-primary-blue-700/80 shadow-black text-shadow-sm">{item}</div>
+                            })}
 
-                <article className="flex max-w-xl flex-col items-start justify-between">
-                    <div className="flex items-center gap-x-4 text-xs">
-                </div>
-                    <div className="group relative grow">
-                    <h3 className="mt-3 text-lg/6 font-semibold  ">
-                        Experienced professionals you can trust
-                    </h3>
-                    <p className="mt-5 line-clamp-3 text-sm/6 /80">Learning and building on two decades of technology trends, our team has a combined 100+ years of experience and countless certifications.</p> 
-                    <p className="mt-5 line-clamp-3 text-sm/6 /80">After completing installation, we provide vendor-class calibration for audio and video displays to put your products at peak performance.</p>
-                    <p className="mt-5 line-clamp-3 text-sm/6 /80">You can expect hand-on guidance from on-site technicians to learn how to operate your new system.</p>
+                            <Link to={item.link.path} className='text-primary-blue-700/80 font-bold hover:scale-105 duration-200 text-right shadow-black text-shadow-sm'>
+                                {item.link.text} &#x2192;
+                            </Link>
+                        </div>
                     </div>
-                    <div className="relative mt-8 flex items-center gap-x-4 justify-self-end">
-                    <div className="text-sm/6">
-                        <p className="font-semibold ">
-                        <Link to="/team" className='text-primary-blue-600 transition duration-150 hover:underline'>
-                            Get to Know Our Team &#x2192;
-                        </Link>
-                        </p>
-                    </div>
-                    </div>
-                </article>
-
-                <article className="flex max-w-xl flex-col items-start justify-between">
-                    <div className="flex items-center gap-x-4 text-xs">
-                </div>
-                    <div className="group relative grow">
-                    <h3 className="mt-3 text-lg/6 font-semibold  ">
-                        Kind professionals at your service
-                    </h3>
-                    <p className="mt-5 line-clamp-3 text-sm/6 /80">Our goal is to match clients with AV systems and tools that prepare them for success; always at a fair price.</p> 
-                    <p className="mt-5 line-clamp-3 text-sm/6 /80">We understand that simplicity is best, and aim to deliver systems that meet each customer's unique needs.</p>
-                    <p className="mt-5 line-clamp-3 text-sm/6 /80">$100 or $100,000, our objective is to exceed service expectations at every part of the project all the same.</p>
-                    </div>
-                    <div className="relative mt-8 flex items-center gap-x-4 justify-self-end">
-                    <div className="text-sm/6">
-                        <p className="font-semibold ">
-                        <Link to="/contact/sales" className='text-primary-blue-600 transition duration-150 hover:underline'>
-                            Contact Our Sales Team &#x2192;
-                        </Link>
-                        </p>
-                    </div>
-                    </div>
-                </article>
-
-                </div>
-            </div>
+                )
+            })}
         </div>
     )
 }

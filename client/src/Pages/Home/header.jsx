@@ -3,7 +3,7 @@ export default function Header() {
     return(
         <header 
             id="Header" 
-            className="p-16 flex gap-8 items-center justify-between bg-primary-blue-200"
+            className="p-16 flex flex-col md:flex-row gap-8 items-center justify-between bg-linear-to-b from-primary-blue-200 to-100% to-white/50"
         >
 
             <img

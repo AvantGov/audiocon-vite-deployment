@@ -85,7 +85,7 @@ export default function Carousel() {
                 <h1 className='text-4xl font-bold'>Featured Projects</h1>
                 <Link 
                     to='/projects'
-                    className='hover:text-primary-blue-300 duration-200'
+                    className='hover:scale-105 duration-200'
                 >View all projects →</Link>
             </div>
 

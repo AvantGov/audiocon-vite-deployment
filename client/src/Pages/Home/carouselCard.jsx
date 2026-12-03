@@ -26,8 +26,8 @@ export default function CarouselCard (props) {
                 </div>
                 <Link 
                     to={`/projects/${toKebabCase(data.title)}`}
-                    className="text-right w-full hover:underline"
-                >View Project →</Link>
+                    className="self-end hover:underline"
+                >View Project</Link>
             </div>
         </div>
     )

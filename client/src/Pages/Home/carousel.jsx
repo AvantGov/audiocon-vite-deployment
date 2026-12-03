@@ -79,12 +79,12 @@ export default function Carousel() {
     };
 
     return (
-        <div id='Carousel' className='x-full py-24 flex flex-col items-center bg-primary-blue-200'>
+        <div id='Carousel' className='x-full py-24 flex flex-col items-center bg-linear-to-b from-white/50 to-primary-blue-200'>
             <div className='w-3/4 p-8 flex items-center justify-between'>
-                <h1 className='text-4xl font-bold'>Featured Projects</h1>
+                <h1 className='text-4xl font-bold bg-linear-to-r from-primary-blue-700 to-indigo-500 bg-clip-text text-transparent'>Featured Projects</h1>
                 <Link 
                     to='/projects'
-                    className='hover:text-primary-blue-300 duration-200'
+                    className='hover:scale-105 duration-200 ease-in-out hover:font-bold bg-linear-to-r from-primary-blue-700 to-indigo-500 bg-clip-text text-transparent'
                 >View all projects →</Link>
             </div>
 
