@@ -51,7 +51,7 @@ export default function Nav() {
                             <Link 
                                 key={item.key} 
                                 to={item.url}
-                                className="font-bold text-xl transition-discrete transition duration-300 text-white hover:text-primary-blue-700 hover:scale-105 hover:underline"
+                                className="font-bold text-xl transition-discrete transition duration-300 text-white hover:scale-105 hover:bg-linear-to-tr from-primary-blue-700 to-indigo-500 bg-clip-text hover:text-transparent text-shadow-black/50 text-shadow-xs"
                             >{item.display}</Link>
                         ))}
                     </div>
@@ -101,7 +101,7 @@ export default function Nav() {
                         <button
                             onClick={() => setIsOpen(false)}
                             aria-label="Close navigation menu"
-                            className="p-4 max-w-min self-end rounded-md text-primary-blue-600 hover:bg-primary-blue-600 hover:text-white duration-300 focus:outline-none ease-in-out"
+                            className="p-4 max-w-min self-end rounded-md text-black/80 hover:bg-black/80 hover:text-white duration-300 focus:outline-none ease-in-out"
                         >
                             <svg
                                 className="h-7 w-7"
@@ -123,13 +123,13 @@ export default function Nav() {
                             {navLinks.map((item) => (
                                 <li 
                                     key={item.key}
-                                    className="transition-discrete transition duration-200 text-primary-blue-600 hover:scale-105 hover:underline"
+                                    className="transition-discrete transition duration-200 hover:scale-105 hover:underline text-shadow-black/50 text-shadow-xs bg-linear-to-tr from-primary-blue-500 to-indigo-500 bg-clip-text text-transparent"
                                 >
                                     <Link 
                                         key={item.key} 
                                         to={item.url}
                                         onClick={() => setIsOpen(false)}
-                                        className="font-bold text-2xl"
+                                        className="font-bold text-2xl "
                                     >{item.display}</Link>
                                 </li>
                             ))}

@@ -20,7 +20,7 @@ export const about = [
     new About({
         key: 'about_002',
         title: 'Experienced professionals you can trust',
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/ebbaff40-8772-445f-bb32-b578043a2c00/public',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/df94a931-5dc1-4114-3587-7ea933f22c00/public',
         link: {
             text: "Get to Know Our Team",
             path: 'team',
@@ -35,7 +35,7 @@ export const about = [
     new About({
         key: 'about_003',
         title: 'Kind professionals at your service',
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/df94a931-5dc1-4114-3587-7ea933f22c00/public',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/ebbaff40-8772-445f-bb32-b578043a2c00/public',
         link: {
             text: "Contact Our Sales Team",
             path: 'contact/sales',
