@@ -24,37 +24,43 @@ export default function CategoryServicesIndex() {
         <div
             id="ServicesIndex"
             className=""
-        >
-
-            <div 
-                style={{backgroundImage: `url(/hero.jpg)`}}
-                className="h-100 bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36"
-            >
-                <p className="italic mt-6 text-sm/6 lg:text-lg/8 text-white/80">Our approach to Residential, Commercial, & Pro AV consultation is personalized from start to finish. Our sales experts handle the design, installation, and on-going service; while our technicians physically install and support your system. Our team works tirelessly to make sure customers know their system starting day one, and beyond. We are commited to empowering customers to own their system through collaborative design and on-site orientation, in order to create a life-changing experience.</p>
-                <p className="italic mt-6 text-sm/6 lg:text-lg/8 text-white/80">We work with a constantly-growing list of vendors to offer products for end-to-end solutions that meet goals & budget alike. Distributed home or office audio, lighting control, surveillance systems, infrastructure prewire, networking, home theaters ... the list is just getting started.</p>
-            </div>
-    
+        >    
             <div 
                 key={layout.key}
-                className="bg-white/10 shadow-2xl shadow-white/10"
+                className="bg-primary-blue-300 shadow-2xl shadow-white/10"
             >
                 
-                <div className="flex items-center justify-between px-12 py-24 text-5xl">
-                    <h1 className="font-bold">{kebabToTitleCase(useParams().category)} Services</h1>
+                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-white/10 shadow-white/10 shadow-lg">
+                    <h1 className="font-bold text-shadow-black/50 text-shadow-xs">{kebabToTitleCase(useParams().category)} Services</h1>
                 </div>
                 
                 <div className="">
-                    <div className="flex flex-col">
+                    <div className="flex flex-col space-y-16 py-12 px-8">
                         {layout.list.map((item) => {
                             return (
+                            
                                 <Link
                                     key={item.key}
                                     to={`${item.path}`} 
-                                    className="group/link flex item-center justify-between text-3xl p-12 hover:bg-white/10 duration-500"
-                                >
-                                    <span className="group-hover/link:underline">{item.title}</span>
-                                    <span className="opacity-0 group-hover/link:opacity-100 duration-500">&#10095;</span>
+                                    className="group py-6 flex items-center gap-4 transition-all duration-300 ease-in-out"
+                                >    
+                                    
+                                    <span className="h-8 w-1.5 rounded-full bg-white group-hover:bg-indigo-600 group-hover:h-10 shadow-[0_0_12px_var(--color-primary-blue-400)] transition-all duration-300" />
+                                    
+                                    
+                                    <h3 className="text-4xl font-bold tracking-tight text-white group-hover:translate-x-2 text-shadow-black/50 text-shadow-xs transition-all duration-300">
+                                        {item.title}
+                                    </h3>
+
+                                    
+                                    <div className="h-px flex-1 bg-gradient-to-r from-white/25 via-white/10 to-transparent group-hover:from-white/70 group-hover:via-white/20 ml-2 transition-all duration-300" />
+
+                                    
+                                    <span className="text-2xl opacity-0 -translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
+                                        &#10095;
+                                    </span>
                                 </Link>
+
                             )
                     })}
                     </div>
@@ -65,3 +71,13 @@ export default function CategoryServicesIndex() {
     )
 };
 
+
+
+                                // <Link
+                                //     key={item.key}
+                                //     to={`${item.path}`} 
+                                //     className="group/link flex item-center justify-between text-3xl p-12 text-shadow-black/50 text-shadow-xs"
+                                // >
+                                //     <span className="group-hover/link:underline">{item.title}</span>
+                                //     <span className="opacity-0 group-hover/link:opacity-100 duration-500">&#10095;</span>
+                                // </Link>

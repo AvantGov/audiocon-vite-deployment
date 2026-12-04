@@ -18,17 +18,11 @@ export default function ProjectsIndex () {
 
 
     return (
-        <div id="ProjectsIndex">
-                <div 
-                    style={{backgroundImage: `url(/hero.jpg)`}}
-                    className="h-100 bg-black/85 bg-center bg-cover bg-blend-overlay flex flex-col justify-center items-start px-4 font-bold text-3xl lg:px-36"
-                >
-                    <h1 className="text-5xl w-full text-center text-white backdrop-blur-md bg-white/5 p-8 rounded-xl ">Projects</h1>
-                </div>
+        <div id="ProjectsIndex" className="bg-primary-blue-300">
 
-                <div className="p-12 flex flex-col gap-4"> 
-                    <h3 className="font-bold text-3xl">Check Out Our Projects</h3>
-                    <div className="italic">this is where some of the content about the projects will go where we want the project stuff to be talked about in the product page wow how about that?</div>
+                <div className="p-12 flex flex-col gap-4 bg-white/20 shadow-2xl shadow-white/10"> 
+                    <h3 className="font-bold text-5xl text-shadow-black/50 text-shadow-xs">Projects</h3>
+                    <div className="italic text-shadow-black/50 text-shadow-xs">this is where some of the content about the projects will go where we want the project stuff to be talked about in the product page wow how about that?</div>
                 </div>
 
                 <div>
@@ -40,11 +34,24 @@ export default function ProjectsIndex () {
                         return (
                             <div 
                                 key={category}
-                                className="bg-white/10 shadow-2xl shadow-white/10"
+                                className=""
                             >
-                                <h3 className="p-12 text-3xl font-bold">{category}</h3>
+                                <div className="px-12 pt-12 pb-6 flex items-center gap-4">
+                                    
+                                    <span className="h-8 w-1.5 rounded-full bg-white shadow-[0_0_12px_var(--color-primary-blue-400)]" />
+                                    
+                                    <h3 className="text-4xl font-bold tracking-tight text-white text-shadow-black/50 text-shadow-xs">
+                                        {category}
+                                    </h3>
 
-                                <div className="p-12 flex flex-nowrap gap-x-12 overflow-x-scroll scrollbar-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
+                                    <span className="px-3 py-0.5 text-sm font-medium text-white/80 bg-white/10 border border-white/15 rounded-full backdrop-blur-md">
+                                        {list.length}
+                                    </span>
+
+                                    <div className="h-px flex-1 bg-gradient-to-r from-white/25 via-white/10 to-transparent ml-2" />
+                                </div>
+
+                                <div className="p-6 flex flex-nowrap gap-x-12 overflow-x-scroll scrollbar-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
                                     {list.map((item) => {
                                         return(
                                             <Link

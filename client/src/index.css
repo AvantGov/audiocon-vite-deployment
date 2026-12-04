@@ -72,6 +72,6 @@
      }
 
      .page-link {
-          @apply max-w-min text-nowrap opacity-80 hover:scale-105 hover:opacity-100 hover:text-primary-blue-300 duration-200
+          @apply max-w-min text-nowrap opacity-80 hover:scale-105 hover:opacity-100 hover:font-bold duration-200
      }
 }

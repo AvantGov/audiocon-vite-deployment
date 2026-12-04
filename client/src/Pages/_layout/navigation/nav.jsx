@@ -51,7 +51,7 @@ export default function Nav() {
                             <Link 
                                 key={item.key} 
                                 to={item.url}
-                                className="font-bold text-xl transition-discrete transition duration-300 text-white hover:scale-105 hover:bg-linear-to-tr from-primary-blue-700 to-indigo-500 bg-clip-text hover:text-transparent text-shadow-black/50 text-shadow-xs"
+                                className="font-bold text-xl transition-discrete transition duration-300 text-white hover:scale-110 text-shadow-black/50 text-shadow-xs"
                             >{item.display}</Link>
                         ))}
                     </div>

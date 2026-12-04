@@ -12,21 +12,21 @@ import toKebabCase from '../../utils/text/toKebabCase';
 export default function CategoryIndex() {
 
     return(
-        <div id="CategoryIndex" className='w-full h-full p-8 flex flex-col shadow-2xl shadow-black'>
+        <div id="CategoryIndex" className='w-full h-full flex flex-col bg-primary-blue-300'>
             
-            <div className='w-full py-8 flex flex-col items-center justify-center'>
+            <div className='w-full p-8 flex flex-col items-center justify-center bg-white/20 shadow-2xl shadow-white/10'>
             
-                <h3 className='text-6xl font-bold text-white text-center'>Our Services</h3>
+                <h3 className='text-6xl font-bold text-white text-center text-shadow-black/50 text-shadow-xs'>Our Services</h3>
                         
             </div>
             
-            <div className='w-full h-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12'>
+            <div className='w-full h-auto p-16 grid grid-cols-1 lg:grid-cols-2 gap-12'>
 
                 {categories.map((item, index) => {
 
                     return (
                         <Link 
-                            to={`services/${toKebabCase(item.name)}`}
+                            to={`${toKebabCase(item.name)}`}
                             key={item.key}
                             className='group'
                         >
@@ -39,8 +39,8 @@ export default function CategoryIndex() {
                                         src={item.icon}
                                         className='w-8 h-8 group-hover:rotate-y-180 duration-1000'
                                     /> */}
-                                    <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000'>{item.name}</div>
-                                    <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center'>{item.description}</div>
+                                    <div className='text-4xl font-bold group-hover:rotate-y-180 duration-1000 text-shadow-black/50 text-shadow-xs'>{item.name}</div>
+                                    <div className='opacity-0 group-hover:opacity-100 group-hover:rotate-y-180 duration-1000 text-center text-shadow-black/50 text-shadow-xs'>{item.description}</div>
                                 </div>
                             </div>
                         </Link>
