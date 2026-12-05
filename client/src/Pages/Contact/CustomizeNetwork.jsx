@@ -16,7 +16,7 @@ export default function CustomizeNetwork () {
                 className="w-full lg:w-3/4 grid grid-cols-2 gap-8"
             >
                 <div className="flex flex-col">
-                    <label htmlhtmlFor="Name" className="font-bold">Name / Business Name</label>
+                    <label htmlFor="Name" className="font-bold">Name / Business Name</label>
                     <input 
                         name="name" 
                         type="text"
@@ -24,7 +24,7 @@ export default function CustomizeNetwork () {
                     />
                 </div>
                 <div className="flex flex-col col-start-1">
-                    <label htmlhtmlFor="phone" className="font-bold">Phone</label>
+                    <label htmlFor="phone" className="font-bold">Phone</label>
                     <input 
                         name="phone" 
                         type="phone"
@@ -32,7 +32,7 @@ export default function CustomizeNetwork () {
                     />
                 </div>
                 <div className="flex flex-col">
-                    <label htmlhtmlFor="email" className="font-bold">Email</label>
+                    <label htmlFor="email" className="font-bold">Email</label>
                     <input 
                         name="email" 
                         type="email"
@@ -41,7 +41,7 @@ export default function CustomizeNetwork () {
                 </div>
 
                 <div className="flex flex-col">
-                    <label htmlhtmlFor="network_name" className="font-bold">Network Name</label>
+                    <label htmlFor="network_name" className="font-bold">Network Name</label>
                     <input 
                         name="network_name" 
                         type="text"
@@ -50,7 +50,7 @@ export default function CustomizeNetwork () {
                     <div className="mt-4 italic text-sm">Enter your desired network name and passcode that will be used to set up the network. Upon installation, the Name you select will be the name that appears on your devices when connecting to the in-home wifi.</div>
                 </div>
                 <div className="flex flex-col">
-                    <label htmlhtmlhtmlFor="password" className="font-bold">Password</label>
+                    <label htmlFor="password" className="font-bold">Password</label>
                     <input 
                         name="password" 
                         type="text"
@@ -69,7 +69,7 @@ export default function CustomizeNetwork () {
                         aria-controls="extra-info-container"
                         className="w-4 h-4 rounded"
                     />
-                    <label htmlhtmlFor="guest_network" className="select-none font-bold">I Would Like a Guest Network</label>
+                    <label htmlFor="guest_network" className="select-none font-bold">I Would Like a Guest Network</label>
                 </div>
 
                 {showContainer && (
@@ -80,7 +80,7 @@ export default function CustomizeNetwork () {
                         className="grid grid-cols-2 gap-8 col-span-2"
                     >
                         <div className="flex flex-col">
-                            <label htmlhtmlFor="guest_network_name" className="font-bold">Guest Network Name</label>
+                            <label htmlFor="guest_network_name" className="font-bold">Guest Network Name</label>
                             <input 
                                 name="guest_network_name" 
                                 type="text"
@@ -88,7 +88,7 @@ export default function CustomizeNetwork () {
                             />
                         </div>
                         <div className="flex flex-col">
-                            <label htmlhtmlhtmlFor="guest_password" className="font-bold">Guest Password</label>
+                            <label htmlFor="guest_password" className="font-bold">Guest Password</label>
                             <input 
                                 name="guest_password" 
                                 type="text"

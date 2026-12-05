@@ -31,11 +31,11 @@ export default function Team() {
 
     return (
         <div id="Team">
-            <div className="p-8 flex flex-col gap-4">
-                <h1 className="text-5xl font-bold">Our Team</h1>
-                <div className="font-light text-xl">Something that can be said about the team is the thing that the team says when they are a team and saying things for the teams sake to say things.</div>
+            <div className="p-8 flex flex-col gap-4 bg-white/20 shadow-white/10 shadow-lg">
+                <h1 className="text-5xl font-bold text-shadow-black/50 text-shadow-xs">Our Team</h1>
+                <div className="font-light text-xl text-shadow-black/40 text-shadow-xs">Behind every seamless system is our dedicated crew of project manager, programmers, and installers obsessed with getting the details right.</div>
             </div>
-            <div className="p-8">
+            <div className="pt-16 px-6">
                 <h3 className="font-bold text-5xl pb-8 text-center">Leadership</h3>
                 <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {management.map((item) => {

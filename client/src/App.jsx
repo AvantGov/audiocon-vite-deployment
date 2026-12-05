@@ -16,7 +16,7 @@ import ProjectShow from "./Pages/Projects/ProjectShow";
 import CategoryServicesIndex from "./Pages/Services/CategoryServicesIndex";
 import ServiceShow from "./Pages/Services/ServiceShow.jsx";
 import Team from "./Pages/Team/_Team";
-import TOBIndex from "./Pages/TOB/TOBIndex";
+// import TOBIndex from "./Pages/TOB/TOBIndex";
 // TODO: payments
 import NotFound from "./Pages/_layout/NotFound.jsx";
 
@@ -48,7 +48,7 @@ function App() {
           <Route path="/services/:category" element={<CategoryServicesIndex />} />
           <Route path="/services/:category/:service" element={<ServiceShow />} />
           <Route path="/team/*" element={<Team />} />
-          <Route path="/tob/*" element={<TOBIndex />} />
+          {/* <Route path="/tob/*" element={<TOBIndex />} /> */}
           <Route path="/projects" element={<ProjectsIndex />} />
           <Route path="/projects/:project_id" element={<ProjectShow />} />
 

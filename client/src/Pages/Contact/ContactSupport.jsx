@@ -16,7 +16,7 @@ export default function ContactSupport() {
             >
                 <div className="grid grid-cols-2 gap-4 col-span-4">
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlFor="Name" className="font-bold">Name</label>
+                        <label htmlFor="Name" className="font-bold">Name</label>
                         <input 
                             name="name" 
                             type="text"
@@ -32,7 +32,7 @@ export default function ContactSupport() {
                                 aria-controls="extra-info-container"
                                 className="w-4 h-4 rounded"
                             />
-                            <label htmlhtmlhtmlFor="commercial_customer" className="select-none font-bold">I Am Reaching Out on Behalf of a Business</label>
+                            <label htmlFor="commercial_customer" className="select-none font-bold">I Am Reaching Out on Behalf of a Business</label>
                         </div>
                     </div>
 
@@ -43,7 +43,7 @@ export default function ContactSupport() {
                             aria-labelledby="commercial_customer"
                             className="flex flex-col gap-y-2"
                         >
-                            <label htmlhtmlFor="business_name" className="font-bold">Business Name</label>
+                            <label htmlFor="business_name" className="font-bold">Business Name</label>
                             <input 
                                 name="business_name" 
                                 type="text"
@@ -55,7 +55,7 @@ export default function ContactSupport() {
 
                 <div className="grid grid-cols-2 gap-4 col-span-4">
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlFor="phone" className="font-bold">Phone</label>
+                        <label htmlFor="phone" className="font-bold">Phone</label>
                         <input 
                             name="phone" 
                             type="phone"
@@ -63,7 +63,7 @@ export default function ContactSupport() {
                         />
                     </div>
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlFor="email" className="font-bold">Email</label>
+                        <label htmlFor="email" className="font-bold">Email</label>
                         <input 
                             name="email" 
                             type="email"
@@ -71,7 +71,7 @@ export default function ContactSupport() {
                         />
                     </div>
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlFor="location" className="font-bold">Location <span className="font-light">- City, State</span></label>
+                        <label htmlFor="location" className="font-bold">Location <span className="font-light">- City, State</span></label>
                         <input 
                             name="location" 
                             type="text"
@@ -83,7 +83,7 @@ export default function ContactSupport() {
                 <div className="grid grid-cols-2 gap-4 col-span-4">
                     {/* TODO: there might be something wrong with the border here it's not applying at the right thickness  */}
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlFor="issue_type" className="font-bold">Issue Type</label>
+                        <label htmlFor="issue_type" className="font-bold">Issue Type</label>
                         <select name="issue_type" className="form-select appearance-none">
                             <option className="text-black" value="audio">Audio Not Working</option>
                             <option className="text-black" value="video">Video Not Working</option>
@@ -96,7 +96,7 @@ export default function ContactSupport() {
                     </div>
 
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlFor="purchase" className="font-bold">Did You Purchase This Equipment From Audio Contractors?</label>
+                        <label htmlFor="purchase" className="font-bold">Did You Purchase This Equipment From Audio Contractors?</label>
                         <select name="purchase" className="form-select appearance-none">
                             <option className="text-black" value="yes">Yes</option>
                             <option className="text-black" value="no">No</option>
@@ -104,7 +104,7 @@ export default function ContactSupport() {
                     </div>
 
                     <div className="flex flex-col gap-y-2">
-                        <label htmlhtmlhtmlFor="purchase_date" className="font-bold">Date Of Installation or Purchase <span className="font-light">- Month, Year</span></label>
+                        <label htmlFor="purchase_date" className="font-bold">Date Of Installation or Purchase <span className="font-light">- Month, Year</span></label>
                         <input
                             name="purchase_date"
                             type="month"
@@ -114,7 +114,7 @@ export default function ContactSupport() {
                 </div>
 
                 <div className="flex flex-col col-span-4">
-                    <label htmlhtmlFor="description" className="font-bold">Description</label>
+                    <label htmlFor="description" className="font-bold">Description</label>
                     <textarea 
                         name="description" 
                         className="form-textarea" 

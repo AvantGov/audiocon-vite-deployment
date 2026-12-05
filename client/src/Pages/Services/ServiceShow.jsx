@@ -14,8 +14,6 @@ import { services } from "../../assets/data/services";
 
 export default function ServiceShow() {
 
-    // todo: make the page redirect to 404 or home or something when there isn't a service found
-
     const service = services.find(item => item.path === useParams().service);
     const category = useParams().category;
 
@@ -25,12 +23,9 @@ export default function ServiceShow() {
     }
 
     return (
-        <div id="serviceShow">
-            <div 
-                style={{backgroundImage: `url(${service.image})`}}
-                className='bg-center bg-cover'
-            >
-                <h3 className="p-24 text-center font-bold text-5xl backdrop-blur-md bg-white/20">{service.title}</h3>
+        <div id="serviceShow" className="bg-primary-blue-300">
+            <div>
+                <h3 className="p-24 text-center font-bold text-5xl backdrop-blur-md bg-white/20 text-shadow-black/50 text-shadow-xs">{service.title}</h3>
             </div>
             <div className="flex flex-row-reverse bg-primary-blue-400">
                 <img
@@ -64,7 +59,7 @@ export default function ServiceShow() {
                 style={{backgroundImage: `url(${service.image})`}} 
                 className='bg-bottom bg-cover'
             >
-                <Leads props={{color: 'white'}}/>
+                <Leads props={{style: 'light-image'}}/>
             </div>
         </div>
     )

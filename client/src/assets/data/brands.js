@@ -264,7 +264,7 @@ export const brands = [
     key: 'BND26',
     icon: '',
     name: 'Da-Lite',
-    path: 'http://www.da-lite.com/',
+    path: 'https://www.projectorscreen.com/collections/da-lite?ItemID=%7BItemId%7D&a=mbpscbrand&adgroupid=1246847511697908&campaignid=710589965&creative=&device=c&keyword=www.projectorscreen.com&matchtype=b&network=s',
     featured: false,
     homepage: false,
     description: '',

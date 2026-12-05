@@ -10,7 +10,11 @@ export const employees = [
         img: '/employees/Jdeem.jpeg',
         year: '1998',
         dept: 'Management',
-        description: 'With more than two decades of experience in the custom integration industry, I have been designing and delivering residential and light commercial audio/video solutions since 2001. I began my career with American TV AV Design and joined Audio Contractors in 2014 following the company\'s closure. After serving as a Design Consultant for eight years, I became General Manager in June 2022. I am passionate about audio/video technology, leadership, and developing high-performing teams through coaching and mentorship. Outside of work, I am an avid cyclist and enjoy exploring bike trails across Wisconsin.',
+        description: [
+            'John Deem\'s passion for audio and video started early, selling equipment to friends while still in high school. After building a successful career at American TV in sales, management, and custom AV design, he founded Audio Contractors, LLC in 1998 from his home garage.', 
+            'Today, John is a respected industry expert known for designing exceptional audio, video, and home theater systems. His commitment to quality, expertise, and customer satisfaction has helped make Audio Contractors one of the most trusted custom integration companies in the region. John approaches every project with a simple goal: exceed the client\'s expectations.', 
+            'He and the Audio Contractors team live by a philosophy that has guided the company from day one: Treat customers right, and they\'ll become your best advertising.'
+        ],
         params: {},
     }),
     new Employee ({
@@ -21,7 +25,10 @@ export const employees = [
         img: '/employees/Bengwall.jpeg',
         year: '2015',
         dept: 'Management',
-        description: 'With more than two decades of experience in the custom integration industry, I have been designing and delivering residential and light commercial audio/video solutions since 2001. I began my career with American TV AV Design and joined Audio Contractors in 2014 following the company\'s closure. After serving as a Design Consultant for eight years, I became General Manager in June 2022. I am passionate about audio/video technology, leadership, and developing high-performing teams through coaching and mentorship. Outside of work, I am an avid cyclist and enjoy exploring bike trails across Wisconsin.',
+        description: [
+            'With more than two decades of experience in the custom integration industry, I have been designing and delivering residential and light commercial audio/video solutions since 2001. I began my career with American TV AV Design and joined Audio Contractors in 2014 following the company\'s closure. After serving as a Design Consultant for eight years, I became General Manager in June 2022. I am passionate about audio/video technology, leadership, and developing high-performing teams through coaching and mentorship.', 
+            'Outside of work, I am an avid cyclist and enjoy exploring bike trails across Wisconsin.',
+        ], 
         params: {},
     }),
     new Employee ({
@@ -32,7 +39,10 @@ export const employees = [
         img: '/employees/Khodgkins.jpg',
         year: '2014',
         dept: 'Management',
-        description: 'With more than two decades of experience in the custom integration industry, I have been designing and delivering residential and light commercial audio/video solutions since 2001. I began my career with American TV AV Design and joined Audio Contractors in 2014 following the company\'s closure. After serving as a Design Consultant for eight years, I became General Manager in June 2022. I am passionate about audio/video technology, leadership, and developing high-performing teams through coaching and mentorship. Outside of work, I am an avid cyclist and enjoy exploring bike trails across Wisconsin.',
+        description: [
+            'With more than two decades of experience in the custom integration industry, I have been designing and delivering residential and light commercial audio/video solutions since 2001. I began my career with American TV AV Design and joined Audio Contractors in 2014 following the company\'s closure. After serving as a Design Consultant for eight years, I became General Manager in June 2022. I am passionate about audio/video technology, leadership, and developing high-performing teams through coaching and mentorship.', 
+            'Outside of work, I am an avid cyclist and enjoy exploring bike trails across Wisconsin.',
+        ],
         params: {},
     }),
     new Employee ({

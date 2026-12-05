@@ -8,7 +8,7 @@ export default class Employee {
         img: '',
         year: new Date(),
         dept: '',
-        description: '',
+        description: [],
         params: {},
     }) {
         this.key = data.key;
