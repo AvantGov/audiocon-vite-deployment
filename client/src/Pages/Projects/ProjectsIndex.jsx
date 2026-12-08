@@ -48,7 +48,7 @@ export default function ProjectsIndex () {
                                         {list.length}
                                     </span>
 
-                                    <div className="h-px flex-1 bg-gradient-to-r from-white/25 via-white/10 to-transparent ml-2" />
+                                    <div className="h-px flex-1 bg-linear-to-r from-white/25 via-white/10 to-transparent ml-2" />
                                 </div>
 
                                 <div className="p-6 flex flex-nowrap gap-x-12 overflow-x-scroll scrollbar-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">

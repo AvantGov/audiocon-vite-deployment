@@ -1,6 +1,7 @@
 // depends 
 
-import Leads from "../_layout/leads";
+// utils 
+import contactSalesValidation from "../../utils/forms/contactSalesValidation"
 
 // css 
 
@@ -49,15 +50,14 @@ export default function ContactSales() {
                         />
                     </div>
                     <div className="flex flex-col gap-y-2">
-                        <label htmlFor="service" className="font-bold">Service Area</label>
-                        <select name="service" className="form-select appearance-none">
-                            <option className="text-black" value="audio">Audio Not Working</option>
-                            <option className="text-black" value="video">Video Not Working</option>
-                            <option className="text-black" value="internet">Internet Connection Not Working / Poor Performance</option>
-                            <option className="text-black" value="device_failure">Device Failure / Not Powering On</option>
-                            <option className="text-black" value="automation">Home or Office Automation Not Working</option>
-                            <option className="text-black" value="new_device">Purchased New Device, New Help Integrating</option>
-                            <option className="text-black" value="other">Other, Please Describe Issue Below</option>
+                        <label htmlFor="project_type" className="font-bold">Project Type</label>
+                        <select name="project_type" className="form-select appearance-none">
+                            <option className="text-black" value="construction">New Construction</option>
+                            <option className="text-black" value="retrofit">Retrofitting</option>
+                            <option className="text-black" value="remodel">Remodeling</option>
+                            <option className="text-black" value="system">System Upgrade</option>
+                            <option className="text-black" value="product">Product Purchase</option>
+                            <option className="text-black" value="other">Other</option>
                         </select>
                     </div>
                     <div className="flex flex-col col-span-2">

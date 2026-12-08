@@ -53,7 +53,7 @@ export default function CategoryServicesIndex() {
                                     </h3>
 
                                     
-                                    <div className="h-px flex-1 bg-gradient-to-r from-white/25 via-white/10 to-transparent group-hover:from-white/70 group-hover:via-white/20 ml-2 transition-all duration-300" />
+                                    <div className="h-px flex-1 bg-linear-to-r from-white/25 via-white/10 to-transparent group-hover:from-white/70 group-hover:via-white/20 ml-2 transition-all duration-300" />
 
                                     
                                     <span className="text-2xl opacity-0 -translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
