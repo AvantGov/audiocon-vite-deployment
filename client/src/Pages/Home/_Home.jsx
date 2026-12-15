@@ -20,9 +20,7 @@ export default function Home() {
             <Carousel />
             <ServicesList />
             <Brands />
-            <Leads props={{background: 'bg-primary-blue-300', color: 'white', text: 'primary-blue-300'}} /> 
-            {/* TODO: make a better deafult here, this one isn't working right */}
-            {/* can provide this a color props={{color: 'contrast-pink-600'}} */}
+            <Leads /> 
             <Affiliates />
         </div>
     )

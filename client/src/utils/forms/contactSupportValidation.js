@@ -1,14 +1,14 @@
-const subjects = [
-    'audio',
-    'video',
-    'internet',
-    'device_failure',
-    'automation',
-    'new_device',
-    'other',
-];
+// const subjects = [
+//     'audio',
+//     'video',
+//     'internet',
+//     'device_failure',
+//     'automation',
+//     'new_device',
+//     'other',
+// ];
 
-export default function contactSupportValidation(data) {
+export default function contactSupportValidation(values) {
 
     const errors = {};
 
@@ -38,7 +38,7 @@ export default function contactSupportValidation(data) {
 
     if (!values.project_type) {
         errors.project_type = 'Please select a project type.'
-    } else if (!project_types.includes(values.project_type)) {
+    } else if (!values.project_types.includes(values.project_type)) {
         errors.project_type = 'Please select a valid projects type.'
     }
 
