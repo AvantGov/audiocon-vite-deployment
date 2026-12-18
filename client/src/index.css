@@ -64,6 +64,13 @@
      .form-textarea {
           @apply p-4 h-32 border-2 rounded-lg  overflow-y-auto resize-none scrollbar-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden
      }
+     /* Applied alongside .form-text / .form-select / .form-textarea when a field fails validation */
+     .form-error {
+          @apply border-red-500 focus:outline-red-500
+     }
+     .form-error-text {
+          @apply text-red-500 text-sm mt-1
+     }
 
 
 

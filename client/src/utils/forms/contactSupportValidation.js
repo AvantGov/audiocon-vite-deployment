@@ -1,12 +1,14 @@
-// const subjects = [
-//     'audio',
-//     'video',
-//     'internet',
-//     'device_failure',
-//     'automation',
-//     'new_device',
-//     'other',
-// ];
+const issue_types = [
+    'audio',
+    'video',
+    'internet',
+    'device_failure',
+    'automation',
+    'new_device',
+    'other',
+];
+
+const purchase_options = ['yes', 'no'];
 
 export default function contactSupportValidation(values) {
 
@@ -14,9 +16,13 @@ export default function contactSupportValidation(values) {
 
     if (!values.name.trim()) {
         errors.name = 'Full name is required.';
-    
     } else if (values.name.trim().length < 2) {
         errors.name = 'Name must be at least 2 characters.';
+    }
+
+    // Business name is only required when the business checkbox is checked
+    if (values.commercial_customer && !values.business_name.trim()) {
+        errors.business_name = 'Business name is required.';
     }
 
     if (!values.email.trim()) {
@@ -30,20 +36,36 @@ export default function contactSupportValidation(values) {
         errors.phone = 'Please enter a valid phone number.';
     }
 
-    if (!values.message.trim()) {
-        errors.message = 'Project details are required.';
-    } else if (values.message.trim().length < 15) {
-        errors.message = 'Please provide at least 15 characters.';
+    if (!values.location.trim()) {
+        errors.location = 'Please enter your city and state.';
+    } else if (values.location.trim().length < 2) {
+        errors.location = 'Please enter a valid city and state.';
     }
 
-    if (!values.project_type) {
-        errors.project_type = 'Please select a project type.'
-    } else if (!values.project_types.includes(values.project_type)) {
-        errors.project_type = 'Please select a valid projects type.'
+    if (!values.issue_type) {
+        errors.issue_type = 'Please select an issue type.';
+    } else if (!issue_types.includes(values.issue_type)) {
+        errors.issue_type = 'Please select a valid issue type.';
+    }
+
+    if (!values.purchase) {
+        errors.purchase = 'Please let us know where you purchased the equipment.';
+    } else if (!purchase_options.includes(values.purchase)) {
+        errors.purchase = 'Please select yes or no.';
+    }
+
+    // Optional month field (YYYY-MM): only validate if user entered something
+    if (values.purchase_date) {
+        const currentMonth = new Date().toISOString().slice(0, 7);
+        if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(values.purchase_date)) {
+            errors.purchase_date = 'Please enter a valid month and year.';
+        } else if (values.purchase_date > currentMonth) {
+            errors.purchase_date = 'Date cannot be in the future.';
+        }
     }
 
     if (!values.description.trim()) {
-        errors.description = 'Please add a short description of your project needs.'
+        errors.description = 'Please describe the issue you are having.';
     } else if (/^(.)\1{9,}$/.test(values.description)) {
         errors.description = 'Please enter a valid description.';
     }

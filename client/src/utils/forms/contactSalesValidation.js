@@ -20,6 +20,11 @@ export default function contactSalesValidation(values) {
     
     }
 
+    // Business name is only required when the business checkbox is checked
+    if (values.commercial_customer && !values.business_name.trim()) {
+        errors.business_name = 'Business name is required.';
+    }
+
     if (!values.email.trim()) {
         errors.email = 'Email address is required.';
     } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) {
@@ -29,12 +34,6 @@ export default function contactSalesValidation(values) {
     // Optional phone field: only validate format if user entered something
     if (values.phone.trim() && !/^\+?[\d\s().-]{7,20}$/.test(values.phone)) {
         errors.phone = 'Please enter a valid phone number.';
-    }
-
-    if (!values.message.trim()) {
-        errors.message = 'Project details are required.';
-    } else if (values.message.trim().length < 15) {
-        errors.message = 'Please provide at least 15 characters.';
     }
 
     if (!values.project_type) {
