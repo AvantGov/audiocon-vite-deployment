@@ -12,7 +12,7 @@ import toKebabCase from '../../utils/text/toKebabCase';
 export default function ServicesList() {
 
     return(
-        <div id="ServicesList" className='p-8 pb-16 w-full h-full flex flex-col bg-linear-to-b from-primary-blue-200 from-1% to-primary-blue-300'>
+        <div id="ServicesList" className='p-8 pb-16 w-full h-full flex flex-col bg-linear-to-b from-primary-blue-800 from-1% to-primary-blue-900'>
             
             <div className='w-full py-8 flex flex-col items-center justify-center'>
             
@@ -22,7 +22,7 @@ export default function ServicesList() {
             
             <div className='w-full h-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-12'>
 
-                {categories.map((item, index) => {
+                {categories.map((item) => {
 
                     return (
                         <Link 

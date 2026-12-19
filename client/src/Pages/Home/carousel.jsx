@@ -1,5 +1,5 @@
 // depends 
-import React, { useRef, useState, useEffect } from 'react';
+import React, { useRef, useState } from 'react';
 import { Link } from 'react-router';
 
 // data
@@ -79,12 +79,15 @@ export default function Carousel() {
     };
 
     return (
-        <div id='Carousel' className='x-full py-24 flex flex-col items-center bg-linear-to-b from-white/50 to-primary-blue-200'>
+        <div 
+            id='Carousel' 
+            className='w-full py-24 flex flex-col items-center bg-black/90 inset-shadow-sm inset-shadow-primary-blue-500/50'
+        >
             <div className='w-3/4 p-8 flex items-center justify-between'>
-                <h1 className='text-4xl font-bold bg-linear-to-r from-primary-blue-700 to-indigo-500 bg-clip-text text-transparent'>Featured Projects</h1>
+                <h1 className='text-4xl font-bold text-indigo-500'>Featured Projects</h1>
                 <Link 
                     to='/projects'
-                    className='hover:scale-105 duration-200 ease-in-out hover:font-bold bg-linear-to-r from-primary-blue-700 to-indigo-500 bg-clip-text text-transparent'
+                    className='hover:scale-105 duration-200 ease-in-out hover:font-bold text-indigo-500'
                 >View all projects →</Link>
             </div>
 

@@ -1,11 +1,15 @@
 // styles 
-import { LEAD_DARK, LEAD_LIGHT, LEAD_IMAGE_DARK, LEAD_IMAGE_LIGHT } from "../../CSS/_layout/leadStyles";
+import { LEAD_DARK, LEAD_LIGHT, LEAD_IMAGE_DARK, LEAD_IMAGE_LIGHT, LEAD_DEFAULT } from "../../CSS/_layout/leadStyles";
 
 export default function Leads (props) {
                               
     let style;
 
     switch(props?.props?.style) {
+        case 'light':
+            style = LEAD_LIGHT;
+            break;
+
         case 'dark':
             style = LEAD_DARK;
             break;
@@ -19,7 +23,7 @@ export default function Leads (props) {
             break;
 
         default:
-            style = LEAD_LIGHT;
+            style = LEAD_DEFAULT;
             break;
     }
 

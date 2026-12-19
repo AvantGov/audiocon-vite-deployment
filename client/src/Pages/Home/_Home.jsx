@@ -5,7 +5,7 @@ import Header from "./header";
 import AboutUs from "./aboutUs";
 import ServicesList from "./serviceList";
 import Affiliates from "./affiliates";
-import Leads from "../_layout/leads";
+import Leads from "../_layout/leads"; 
 import Carousel from "./carousel";
 import Brands from "./brands";
 

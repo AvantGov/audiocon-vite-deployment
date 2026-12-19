@@ -13,7 +13,7 @@ export default function AboutUs() {
     return(
         <div 
             id="AboutUs"
-            className="flex flex-col gap-y-32 py-8 bg-white/50"
+            className="flex flex-col gap-y-32 pt-32 bg-linear-to-b from-primary-blue-800 from-10% to-80% to-primary-blue-900"
         >
             {about.map((item, index) => {
                 

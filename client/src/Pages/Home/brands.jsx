@@ -6,10 +6,12 @@ import { shuffleArray } from "../../utils/shuffleArray"
 
 export default function Brands () {
 
+    console.log(brands.filter((item) => item.homepage))
+
     return (
         <div 
             id="Brands"
-            className="flex flex-col gap-y-12 px-12 py-32 h-auto bg-primary-blue-300"
+            className="flex flex-col gap-y-12 px-12 py-32 h-auto bg-primary-blue-900"
         >
             <div className="flex flex-col ">
                 <h1 className="text-4xl font-bold">Our Brands</h1>
@@ -18,7 +20,7 @@ export default function Brands () {
             <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-x-24 gap-y-32 p-12">
                 {shuffleArray(brands.filter((item) => item.homepage))
                     .slice(0,10)
-                    .map((item, index) => {
+                    .map((item) => {
                      
                         return (
                             <div key={item.key}>

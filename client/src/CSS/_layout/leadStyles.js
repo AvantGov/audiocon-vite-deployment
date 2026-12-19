@@ -25,3 +25,10 @@ export const LEAD_IMAGE_DARK = Object.freeze({
     buttonText: 'text-indigo-300 text-shadow-primary-blue-600/50 text-shadow-xs hover:text-black',
     background: 'backdrop-saturate-50 backdrop-blur-2xl bg-black/20'
 });
+
+export const LEAD_DEFAULT = Object.freeze({
+    text: 'text-white',
+    button: 'bg-primary-blue-900 border-2 border-white duration-300 ease-in-out hover:cursor-pointer',
+    buttonText: 'text-white text-shadow-primary-blue-300/50 text-shadow-xs hover:scale-105',
+    background: 'bg-primary-blue-900'
+});
