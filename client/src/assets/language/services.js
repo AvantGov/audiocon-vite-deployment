@@ -75,7 +75,7 @@ export const services_language = {
             "We are proud to offer accessibility solutions that elevate the event experience for every member of your community. From integrated hearing loops and real-time captioning to high-contrast, easy-to-read layouts, we equip your space with proven tools that ensure everyone feels welcomed, included, and connected.",
         ],
     },
-    commericalAcousticalDesign: {
+    commercialAcousticalDesign: {
         lead: "Great Sound is Always Engineered.",
         bullets: [
             "We combine precision commercial acoustical design with seamless audiovisual integration to create spaces where every word is clear and every message lands. From eliminating distracting echoes in open offices and auditoriums to deploying measured profiles for each microphone, our team designs tailored environments that look sharp, sound effortless, and perform every day.",

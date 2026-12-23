@@ -147,12 +147,12 @@ export const services = [
     }),
     new Service({
         key: 'Srv_010',
-        title: 'Commerical Acoustical Design',
+        title: 'Commercial Acoustical Design',
         icon: '/restart.svg',
         image: serviceImageUrls.commercialAcousticalDesign.image,
         content: {
-            lead: language.commericalAcousticalDesign.lead,
-            bullets: language.commericalAcousticalDesign.bullets,
+            lead: language.commercialAcousticalDesign.lead,
+            bullets: language.commercialAcousticalDesign.bullets,
         },
         featured: false,
         category: 'Commercial',

@@ -1,7 +1,6 @@
 // data 
 import { projects } from "../../assets/data/projects";
 import { categories } from "../../assets/data/categories";
-import { services } from "../../assets/data/services";
 
 // depends 
 import { Link } from "react-router";

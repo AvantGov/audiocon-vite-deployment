@@ -6,6 +6,7 @@ export default class Category {
         image: '',
         icon: '',
         description: '',
+        path: '',
         tags: [],
         params: {},
     }) {
@@ -13,6 +14,7 @@ export default class Category {
         this.name = data.name;
         this.image = data.image;
         this.description = data.description;
+        this.path = data.path;
         this.icon = data.icon;
         this.tags = data.tags;
         this.params = data.params;

@@ -71,7 +71,7 @@ export const employees = [
         key: 'BreWri',
         firstName: 'Brett',
         lastName: 'Wright',
-        title: 'Commerical Project Manager',
+        title: 'Commercial Project Manager',
         img: '/employees/Bwright.jpeg',
         year: '2016',
         dept: 'System Support',

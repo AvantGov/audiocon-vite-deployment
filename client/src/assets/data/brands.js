@@ -78,7 +78,6 @@ export const brands = [
     path: 'https://www.anthemav.com/',
     featured: false,
     homepage: false,
-    homepage: true,
     description: '',
     tags: ['home-theater', 'whole-house-music'],
     params: {}
@@ -90,7 +89,6 @@ export const brands = [
     path: 'http://araknisnetworks.com/',
     featured: false,
     homepage: false,
-    homepage: true,
     description: '',
     tags: ['structure-wire-and-home-networking', 'home-theater', 'conference-rooms', ],
     params: {}
@@ -718,7 +716,6 @@ export const brands = [
     path: 'http://www.us.marantz.com/us/pages/home.aspx',
     featured: false,
     homepage: false,
-    homepage: true,
     description: '',
     tags: ['home-theater', 'media-rooms', 'local-audio-video-systems'],
     params: {}

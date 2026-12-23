@@ -4,7 +4,7 @@ import { useParams, Navigate } from "react-router"
 // data 
 import { projects } from "../../assets/data/projects";
 import { brands } from "../../assets/data/brands";
-import { services } from "../../assets/data/services";
+
 
 // comps 
 import Slideshow from "../_layout/slideshow/slideshow";
@@ -18,26 +18,27 @@ import { makeDateString } from "../../utils/text/makeDateString";
 
 export default function ProjectShow () {
 
+    // Hooks must run unconditionally at the top level of the component
+    const { project_id } = useParams();
+
     // find project from url params
-    let project = projects.find((item) => toKebabCase(item.title) === useParams().project_id);
+    const project = projects.find((item) => toKebabCase(item.title) === project_id);
 
     // Immediately redirect before rendering any content if not found
     if (!project) {
         return <Navigate to="/404" replace />;
     }
-    
-    // load brands for project
-    let projectBrands = [];
-    
-    project.brands.map((item) => {
-        projectBrands.push(brands.find((dataItem) => dataItem.key === item))
-    })
+
+    // load brands for project; unknown brand keys are skipped so they can't crash the render
+    const projectBrands = project.brands
+        .map((key) => brands.find((dataItem) => dataItem.key === key))
+        .filter(Boolean);
 
     return (
         <div id="ProjectShow" className="bg-primary-blue-300">
             
             <div>
-                <Slideshow />
+                <Slideshow images={project.slides} />
             </div>
 
             <div className="px-12 py-24 flex items-center justify-around bg-primary-blue-700/50 shadow-primary-blue-700 shadow-2xl/50">
@@ -77,6 +78,7 @@ export default function ProjectShow () {
                                 })}
                             </div>
 
+                            {/* TODO: update this to not have to rely on getting the .path of the constant, instead take the whole constant and use display + path, also idk why the slice */}
                             <div className="flex flex-col gap-y-1">
                                 <div className="border-b-2 font-bold">Services</div>
                                 {project.tags.slice(1).map((item) => {

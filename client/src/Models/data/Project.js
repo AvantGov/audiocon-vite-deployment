@@ -6,6 +6,7 @@ export default class Project {
         subtitle: '',
         location: '',
         hero: '', 
+        path: '',
         date: new Date(2026, 11, 1),
         featured: false,
         homepage: false,
@@ -22,6 +23,7 @@ export default class Project {
         this.subtitle = data.subtitle;
         this.location = data.location;
         this.hero = data.hero;
+        this.path = data.path;
         this.date = data.date;
         this.featured = data.featured;
         this.homepage = data.homepage;

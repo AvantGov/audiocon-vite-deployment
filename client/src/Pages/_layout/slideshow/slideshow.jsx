@@ -1,9 +1,6 @@
 // depends 
-import React, { useRef, useState, useEffect } from 'react';
+import React, { useRef, useState } from 'react';
 import { Link } from 'react-router';
-
-// data
-import { projects } from '../../../assets/data/projects';
 
 // comps 
 import Slide from './slide';
@@ -12,9 +9,10 @@ import Slide from './slide';
 // TODO: adds featured option to the projects class, then make this a filter for the first three that are featured 
 // TODO: make this just accept a set of projects to iterate through do i can use this in many places 
 // TODO: make the accept a color option for the background .. or just make a background all tgoether? 
-const slides = projects.slice(0,4);
 
-export default function Slideshow() {
+// `images` is an array of image urls, e.g. <Slideshow images={project.slides} />
+export default function Slideshow({ images = [] }) {
+    const slides = images;
     const trackRef = useRef(null);
     const [activeIndex, setActiveIndex] = useState(0);
 
@@ -82,7 +80,7 @@ export default function Slideshow() {
     };
 
     return (
-        <div id='Slideshow' className='x-full flex flex-col items-center bg-white/10 shadow-2xl shadow-white/10'>
+        <div id='Slideshow' className='w-full flex flex-col items-center bg-white/10 shadow-2xl shadow-white/10'>
 
             <div id='Carousel' className="relative w-full mx-auto overflow-hidden py-8 group">
         
@@ -92,12 +90,10 @@ export default function Slideshow() {
                 onScroll={handleScroll}
                 className="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden px-[7.5%]"
             >
-                {slides.map((slide, index) => {
-                    const isFocused = activeIndex === index;
-                    return (
-                        <Slide key={slide.key} props={{...slide, focus: isFocused}} />
-                    );
-                })}
+                {slides.map((src, index) => (
+                    // src + index, since the same url can appear more than once
+                    <Slide key={`${src}_${index}`} src={src} focus={activeIndex === index} />
+                ))}
             </div>
 
             {/* 2. Directional Arrow Controls */}
