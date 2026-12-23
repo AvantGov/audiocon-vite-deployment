@@ -8,7 +8,7 @@ export default function Leads (props) {
         <div id="Leads" className={`w-full px-8 py-32 gap-8 flex flex-col items-center ${background} text-black`}>
             <div className="w-3/4">
                 <div className="font-bold text-3xl">Get In Touch</div>
-                <div className="w-3/4 italic">This is something to say in the space where you say something that makes the customer want to reach out to the bsuiness to the message.</div>
+                <div className="w-3/4 italic">This is something to say in the space where you say something that makes the client want to reach out to the bsuiness to the message.</div>
             </div>
             <form
                 className="w-full lg:w-3/4 grid grid-cols-2 gap-4"

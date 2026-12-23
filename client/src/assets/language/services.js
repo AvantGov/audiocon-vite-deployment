@@ -3,7 +3,7 @@ export const services_language = {
         lead: "Immersive Displays That Fit & Fill Any Room",
         bullets: [
             "Immersive audio visual solutions that wow first time visitors, backed with detailed audio clarity that keeps locals coming back every game day. Audio Contractors is here to supply pinnacle sound quality, with budget and utility in mind.",
-            "With the power of multi-source video matrixing, easily display multiple sports channels across screens to ensure customers never miss a single play. We offer a wide selection of award-winning displays and high-definition video walls.",
+            "With the power of multi-source video matrixing, easily display multiple sports channels across screens to ensure clients never miss a single play. We offer a wide selection of award-winning displays and high-definition video walls.",
             "Our team has worked with an expansive portfolio of clients in the Southern Wisconsin area, and are always looking for our next success story. Drop us a line if upgrading to high performance AV would help your business grow.",
         ],
     },
@@ -27,10 +27,10 @@ export const services_language = {
     nightClubsAndEventCenters: {
         lead: "Keep the Party Loud, and the Night Never-ending.",
         bullets: [
-            "Audio Contractors makes it possible to wow customers with intense sound and immersive video that will turn any club into the hottest spot in town. Keep the dance floor packed with return clientele that push the party until last call.",
+            "Audio Contractors makes it possible to wow clients with intense sound and immersive video that will turn any club into the hottest spot in town. Keep the dance floor packed with return clientele that push the party until last call.",
             "No space limitation can keep our team from maximizing the impact of a venue. Tying in the power of automation allows our clients to control their entire system effectively with ease.",
             "Complete renovation or minor update, we work carefully with each of our clients to design systems that help businesses grow in meaningful ways. Starting small or diving in head-first, Audio Contractors is here to assist each step of the way.",
-            "Delivering top-notch experiences is a key to success, so why not give customers something to talk about?",
+            "Delivering top-notch experiences is a key to success, so why not give clients something to talk about?",
         ],
     },
     apartmentsAndMultipleDwellingUnits: {
@@ -45,9 +45,9 @@ export const services_language = {
     retailStores: {
         lead: "Own Your Store's Atmosphere With Ease.",
         bullets: [
-            "Often overlooked, an outstanding AV experience can create the perfect shopping moment. Set a strong rhythm for the day with enhanced store music that keeps employees bright, and customers upbeat while browsing the retail space.",
+            "Often overlooked, an outstanding AV experience can create the perfect shopping moment. Set a strong rhythm for the day with enhanced store music that keeps employees bright, and clients upbeat while browsing the retail space.",
             "Owning the atmosphere has never been easier. Craft a warm embrace of sound for spa goers, or spin the latest underground releases across a record store. Research has shown that music has the ability to retain shoppers and increase sales.",
-            "Keep customers and employees in sync with digital signage and PA systems that amplify your messaging. Proven to improve productivity and awareness, these products are yet another specialty in our team's repertoire.",
+            "Keep clients and employees in sync with digital signage and PA systems that amplify your messaging. Proven to improve productivity and awareness, these products are yet another specialty in our team's repertoire.",
         ],
     },
     commercialGradeAudioAndAcousticReinforcement: {

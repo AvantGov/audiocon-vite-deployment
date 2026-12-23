@@ -16,8 +16,8 @@ export default function Team() {
             list: employees.filter((item) => item.dept === 'System Support'),
         },
         {
-            title: 'Customer Support',
-            list: employees.filter((item) => item.dept === 'Customer Support'),
+            title: 'Client Support',
+            list: employees.filter((item) => item.dept === 'Client Support'),
         },
         {
             title: 'Technicians',

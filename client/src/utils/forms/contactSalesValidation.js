@@ -1,9 +1,9 @@
 const project_types = [
-    'construction',
+    'new-construction',
     'retrofit',
     'remodel',
-    'system',
-    'product',
+    'system-upgrade',
+    'product-purchase',
     'other',
 ];
 
@@ -21,7 +21,7 @@ export default function contactSalesValidation(values) {
     }
 
     // Business name is only required when the business checkbox is checked
-    if (values.commercial_customer && !values.business_name.trim()) {
+    if (values.commercial_client && !values.business_name.trim()) {
         errors.business_name = 'Business name is required.';
     }
 
@@ -34,6 +34,10 @@ export default function contactSalesValidation(values) {
     // Optional phone field: only validate format if user entered something
     if (values.phone.trim() && !/^\+?[\d\s().-]{7,20}$/.test(values.phone)) {
         errors.phone = 'Please enter a valid phone number.';
+    }
+
+    if (!values.location.trim()) {
+        errors.location = 'Location is required.';
     }
 
     if (!values.project_type) {

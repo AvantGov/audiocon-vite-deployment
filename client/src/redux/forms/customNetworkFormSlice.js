@@ -1,13 +1,13 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
-import customerNetworkValidation from '../../utils/forms/customerNetworkValidation';
-import handleSubmission from '../../utils/forms/handleSubmission';
+import clientNetworkValidation from '../../utils/forms/clientNetworkValidation';
+import handleNetworkCustomizationSubmission from '../../utils/forms/handlers/handleNetworkCustomizationSubmission';
 
 export const sendCustomNetwork = createAsyncThunk(
     'customNetwork/send',
     async (_, { getState, rejectWithValue }) => {
         const { values } = getState().customNetwork;
         try {
-            return await handleSubmission({ formData: values });
+            return await handleNetworkCustomizationSubmission({ formData: values });
         } catch (err) {
             return rejectWithValue(err.response?.data ?? err.message);
         }
@@ -17,7 +17,7 @@ export const sendCustomNetwork = createAsyncThunk(
         condition: (_, { getState }) => {
             const { values, status } = getState().customNetwork;
             return status !== 'loading'
-                && Object.keys(customerNetworkValidation(values)).length === 0;
+                && Object.keys(clientNetworkValidation(values)).length === 0;
         },
     }
 );
@@ -58,13 +58,13 @@ const customNetworkFormSlice = createSlice({
                 delete state.touched.guest_network_name;
                 delete state.touched.guest_password;
             }
-            state.errors = customerNetworkValidation(state.values);
+            state.errors = clientNetworkValidation(state.values);
         },
 
         blurField: (state, action) => {
             const fieldName = action.payload;
             state.touched[fieldName] = true;
-            state.errors = customerNetworkValidation(state.values);
+            state.errors = clientNetworkValidation(state.values);
         },
 
         submitForm: (state) => {
@@ -74,7 +74,7 @@ const customNetworkFormSlice = createSlice({
             });
 
             // isSubmitted is set by sendCustomNetwork once the request succeeds
-            state.errors = customerNetworkValidation(state.values);
+            state.errors = clientNetworkValidation(state.values);
         },
 
         resetForm: () => initialState,

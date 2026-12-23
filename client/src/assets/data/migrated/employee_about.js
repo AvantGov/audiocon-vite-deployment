@@ -93,7 +93,7 @@ export const employee_about = [
         key: "CurEle",
         firstName: "Curtis",
         lastName: "Elethorp",
-        title: "Customer Support Specialist",
+        title: "Client Support Specialist",
         img: "/employees/Celethorp.jpg",
         year: "2019",
         dept: "Admin"

@@ -26,7 +26,7 @@
      --color-contrast-pink-900: #302328;
 
 	/* system feedback */
-	--color-alert: ##f53333;
+	--color-alert: #f53333;
 	--color-success: #66b366;
 
 }
@@ -52,14 +52,65 @@
           }
      }
 
+     /* drifting clouds on the confirmation screen; duration is set per cloud with [animation-duration:...] */
+     --animate-cloud-drift: cloud-drift 8s linear infinite;
+
+     @keyframes cloud-drift {
+          0% {
+               opacity: 0.1;
+               transform: translateX(300px);
+          }
+          10% {
+               opacity: 0.7;
+          }
+          90%, 100% {
+               opacity: 0;
+          }
+          100% {
+               transform: translateX(-1000px);
+          }
+     }
+
+     /* paper plane on the confirmation screen: container bobs up/down, plane tilts */
+     --animate-plane-scope: plane-scope 2s linear infinite alternate;
+     --animate-plane-soar: plane-soar 4s ease infinite;
+
+     @keyframes plane-scope {
+          0% {
+               transform: translateY(0px);
+          }
+          100% {
+               transform: translateY(140px);
+          }
+     }
+
+     @keyframes plane-soar {
+          0%, 100% {
+               transform: rotate(0deg);
+          }
+          40%, 50% {
+               transform: rotate(15deg);
+          }
+          60%, 70% {
+               transform: rotate(-10deg);
+          }
+     }
+
 }
 
 @layer components {
      .form-text {
-          @apply p-4 border-2 rounded-lg h-10
+          @apply px-4 border-2 rounded-lg h-10
      }
+     /* Custom chevron replaces the native arrow removed by appearance-none; pr-10 keeps text clear of it */
      .form-select {
-          @apply p-4 border-2 rounded-lg h-10
+          @apply pl-4 pr-10 border-2 rounded-lg h-10 appearance-none bg-transparent text-inherit cursor-pointer
+               bg-no-repeat bg-[position:right_0.75rem_center] bg-[length:1rem_1rem]
+               bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%20fill='%239ca3af'%3E%3Cpath%20d='M5.23%207.21a.75.75%200%20011.06.02L10%2011.06l3.71-3.83a.75.75%200%20111.08%201.04l-4.25%204.39a.75.75%200%2001-1.08%200L5.21%208.27a.75.75%200%2001.02-1.06z'/%3E%3C/svg%3E")]
+     }
+     /* Native option lists render on a light background, so keep option text dark */
+     .form-select option {
+          @apply text-black
      }
      .form-textarea {
           @apply p-4 h-32 border-2 rounded-lg  overflow-y-auto resize-none scrollbar-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden

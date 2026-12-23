@@ -5,9 +5,9 @@ export default function ContactIndex() {
 
     return(
         <div id="ContatIndex">    
-            <div className="bg-primary-blue-300 shadow-2xl shadow-white/10">
+            <div className="bg-primary-blue-900 shadow-2xl shadow-white/10">
 
-                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-white/10">
+                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-primary-blue-600/10">
                     <h1 className="font-bold text-shadow-black/50 text-shadow-xs">Contact Us</h1>
                 </div>
                 
@@ -18,7 +18,7 @@ export default function ContactIndex() {
                             className="group py-6 flex items-center gap-4 transition-all duration-300 ease-in-out"
                         >    
                             
-                            <span className="h-8 w-1.5 rounded-full bg-white group-hover:bg-indigo-600 group-hover:h-10 shadow-[0_0_12px_var(--color-primary-blue-400)] transition-all duration-300" />
+                            <span className="h-8 w-1.5 rounded-full bg-white group-hover:bg-indigo-600 group-hover:h-10 shadow-[0_0_12px_var(--color-indigo-600)] transition-all duration-300" />
                             
                             
                             <h3 className="text-4xl font-bold tracking-tight text-white group-hover:translate-x-2 text-shadow-black/50 text-shadow-xs transition-all duration-300">
@@ -26,7 +26,7 @@ export default function ContactIndex() {
                             </h3>
 
                             
-                            <div className="h-px flex-1 bg-gradient-to-r from-white/25 via-white/10 to-transparent group-hover:from-white/70 group-hover:via-white/20 ml-2 transition-all duration-300" />
+                            <div className="h-px flex-1 bg-linear-to-r from-white/25 via-white/10 to-transparent group-hover:from-white/70 group-hover:via-white/20 ml-2 transition-all duration-300" />
 
                             
                             <span className="text-2xl opacity-0 -translate-x-3 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
@@ -64,7 +64,7 @@ export default function ContactIndex() {
                             
                             
                             <h3 className="text-4xl font-bold tracking-tight text-white group-hover:translate-x-2 text-shadow-black/50 text-shadow-xs transition-all duration-300">
-                                New Customer Network Customization
+                                Customize Your Network
                             </h3>
 
                             

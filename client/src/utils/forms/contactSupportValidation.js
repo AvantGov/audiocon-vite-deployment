@@ -1,12 +1,23 @@
+import {
+    SUPPORT_TYPE_OTHER,
+    SUPPORT_TYPE_AUDIO,
+    SUPPORT_TYPE_AUTOMATION,
+    SUPPORT_TYPE_DEVICE_FAILURE,
+    SUPPORT_TYPE_INTERNET,
+    SUPPORT_TYPE_VIDEO,
+    SUPPORT_TYPE_NEW_DEVICE,
+} from '../../constants/supportIssueTypes';
+
+// Built from the shared constants so validation always matches the form's options
 const issue_types = [
-    'audio',
-    'video',
-    'internet',
-    'device_failure',
-    'automation',
-    'new_device',
-    'other',
-];
+    SUPPORT_TYPE_AUDIO,
+    SUPPORT_TYPE_VIDEO,
+    SUPPORT_TYPE_INTERNET,
+    SUPPORT_TYPE_DEVICE_FAILURE,
+    SUPPORT_TYPE_AUTOMATION,
+    SUPPORT_TYPE_NEW_DEVICE,
+    SUPPORT_TYPE_OTHER,
+].map((type) => type.value);
 
 const purchase_options = ['yes', 'no'];
 
@@ -21,7 +32,7 @@ export default function contactSupportValidation(values) {
     }
 
     // Business name is only required when the business checkbox is checked
-    if (values.commercial_customer && !values.business_name.trim()) {
+    if (values.commercial_client && !values.business_name.trim()) {
         errors.business_name = 'Business name is required.';
     }
 

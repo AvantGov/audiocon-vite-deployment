@@ -4,7 +4,7 @@
 import axios from 'axios';
 
 const templates = {
-    customer: {
+    client: {
         lead: {
             commercial: '',
             residential: '',
@@ -37,7 +37,7 @@ export default async function handleSubmission(data) {
     console.log(inputs);
 
     let internalTemplate = '';
-    let customerTemplate = '';
+    let clientTemplate = '';
 
     // TODO: need to make this handle all the form submissions since it's being called in all of them 
     // OR!!! i need to create different handlers and call them in the respective thunks .. which i may do tbh 
@@ -45,12 +45,12 @@ export default async function handleSubmission(data) {
     switch (inputs.lead_type) {
         case 'residential':
             internalTemplate = templates.internal.lead.residential;
-            customerTemplate = templates.customer.lead.residential;
+            clientTemplate = templates.client.lead.residential;
         break;
 
         case 'commercial':
             internalTemplate = templates.internal.lead.commercial;
-            customerTemplate = templates.customer.lead.commercial;
+            clientTemplate = templates.client.lead.commercial;
         break; 
         // TODO: fail gracefully here with default 
     };

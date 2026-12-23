@@ -16,7 +16,7 @@ function validatePassword(value) {
     return null;
 }
 
-export default function customerNetworkValidation(values) {
+export default function clientNetworkValidation(values) {
 
     const errors = {};
 

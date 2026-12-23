@@ -1,13 +1,13 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import contactSupportValidation from '../../utils/forms/contactSupportValidation';
-import handleSubmission from '../../utils/forms/handleSubmission';
+import handleContactSupportSubmission from '../../utils/forms/handlers/handleContactSupportSubmission';
 
 export const sendContactSupport = createAsyncThunk(
     'contactSupport/send',
     async (_, { getState, rejectWithValue }) => {
         const { values } = getState().contactSupport;
         try {
-            return await handleSubmission({ formData: values });
+            return await handleContactSupportSubmission({ formData: values });
         } catch (err) {
             return rejectWithValue(err.response?.data ?? err.message);
         }
@@ -26,8 +26,8 @@ export const sendContactSupport = createAsyncThunk(
 const initialState = {
     values: {
         name: '',
-        commercial_customer: false,
-        lead_type: 'residential', // hidden field, kept in sync with commercial_customer
+        commercial_client: false,
+        lead_type: 'residential', // hidden field, kept in sync with commercial_client
         business_name: '',
         phone: '',
         email: '',
@@ -54,7 +54,7 @@ const contactSupportFormSlice = createSlice({
             const { name, value } = action.payload;
             state.values[name] = value;
 
-            if (name === 'commercial_customer') {
+            if (name === 'commercial_client') {
                 // Hidden field: mirrors the business checkbox
                 state.values.lead_type = value ? 'commercial' : 'residential';
 
