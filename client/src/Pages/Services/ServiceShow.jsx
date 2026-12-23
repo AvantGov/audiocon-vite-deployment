@@ -23,11 +23,11 @@ export default function ServiceShow() {
     }
 
     return (
-        <div id="serviceShow" className="bg-primary-blue-300">
+        <div id="serviceShow" className="bg-primary-blue-800">
             <div>
-                <h3 className="p-24 text-center font-bold text-5xl backdrop-blur-md bg-white/20 text-shadow-black/50 text-shadow-xs">{service.title}</h3>
+                <h3 className="p-24 text-center font-bold text-5xl backdrop-blur-md bg-black/50 text-shadow-black/50 text-shadow-xs">{service.title}</h3>
             </div>
-            <div className="flex flex-row-reverse bg-primary-blue-400">
+            <div className="flex flex-row-reverse bg-primary-blue-800">
                 <img
                     src={service.image}
                     className="w-1/3 object-cover"

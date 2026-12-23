@@ -80,7 +80,7 @@ export default function Slideshow({ images = [] }) {
     };
 
     return (
-        <div id='Slideshow' className='w-full flex flex-col items-center bg-white/10 shadow-2xl shadow-white/10'>
+        <div id='Slideshow' className='w-full flex flex-col items-center bg-primary-blue-900'>
 
             <div id='Carousel' className="relative w-full mx-auto overflow-hidden py-8 group">
         

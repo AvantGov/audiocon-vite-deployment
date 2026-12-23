@@ -17,14 +17,13 @@ export default function ProjectsIndex () {
 
 
     return (
-        <div id="ProjectsIndex" className="bg-primary-blue-300">
+        <div id="ProjectsIndex" className="bg-primary-blue-900">
 
-                <div className="p-12 flex flex-col gap-4 bg-white/20 shadow-2xl shadow-white/10"> 
-                    <h3 className="font-bold text-5xl text-shadow-black/50 text-shadow-xs">Projects</h3>
-                    <div className="italic text-shadow-black/50 text-shadow-xs">this is where some of the content about the projects will go where we want the project stuff to be talked about in the product page wow how about that?</div>
+                <div className="p-12 flex flex-col gap-4 bg-black/20 shadow-sm shadow-black/10"> 
+                    <h3 className="font-bold text-5xl text-shadow-black/50 text-shadow-xs text-center">Projects</h3>
                 </div>
 
-                <div>
+                <div className="pb-16">
                     {categoryList.map((category) => {
                         let list = projects.filter((project) => {
                             return new Set(project.tags).has(toKebabCase(category))
@@ -35,7 +34,7 @@ export default function ProjectsIndex () {
                                 key={category}
                                 className=""
                             >
-                                <div className="px-12 pt-12 pb-6 flex items-center gap-4">
+                                <div className="px-6 pt-12 pb-6 flex items-center gap-4">
                                     
                                     <span className="h-8 w-1.5 rounded-full bg-white shadow-[0_0_12px_var(--color-primary-blue-400)]" />
                                     

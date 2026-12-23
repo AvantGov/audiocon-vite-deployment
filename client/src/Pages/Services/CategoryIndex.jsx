@@ -12,17 +12,17 @@ import toKebabCase from '../../utils/text/toKebabCase';
 export default function CategoryIndex() {
 
     return(
-        <div id="CategoryIndex" className='w-full h-full flex flex-col bg-primary-blue-300'>
+        <div id="CategoryIndex" className='w-full h-full flex flex-col bg-primary-blue-800'>
             
-            <div className='w-full p-8 flex flex-col items-center justify-center bg-white/20 shadow-2xl shadow-white/10'>
+            <div className='w-full p-8 flex flex-col items-center justify-center bg-black/50 shadow-md shadow-black/10'>
             
-                <h3 className='text-6xl font-bold text-white text-center text-shadow-black/50 text-shadow-xs'>Our Services</h3>
+                <h3 className='text-6xl font-bold text-white text-center text-shadow-black/50 text-shadow-xs'>Services</h3>
                         
             </div>
             
             <div className='w-full h-auto p-16 grid grid-cols-1 lg:grid-cols-2 gap-12'>
 
-                {categories.map((item, index) => {
+                {categories.map((item) => {
 
                     return (
                         <Link 
@@ -32,7 +32,7 @@ export default function CategoryIndex() {
                         >
                             <div 
                                 style={{backgroundImage: `url(${item.image})`}}
-                                className='h-100 bg-white/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
+                                className='h-100 bg-black/50 bg-center bg-cover group-hover:rotate-y-180 duration-1000 rounded-2xl transform-3d'
                             >
                                 <div className='w-full h-full bg-primary-black/10 group-hover:bg-black/30 group-hover:backdrop-blur-lg backdrop-blur-xs flex flex-col gap-12 px-24 pt-28 pb-24 items-center justify-center duration-1000 rounded-3xl'>
                                     {/* <img 

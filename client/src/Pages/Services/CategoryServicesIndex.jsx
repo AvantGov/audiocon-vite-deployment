@@ -5,7 +5,6 @@ import { Link, Navigate, useParams } from "react-router";
 import { services } from "../../assets/data/services" ;
 
 // utils 
-import toKebabCase from "../../utils/text/toKebabCase";
 import kebabToTitleCase from "../../utils/text/kebabToTitleCase";
 
 
@@ -27,10 +26,10 @@ export default function CategoryServicesIndex() {
         >    
             <div 
                 key={layout.key}
-                className="bg-primary-blue-300 shadow-2xl shadow-white/10"
+                className="bg-primary-blue-800"
             >
                 
-                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-white/10 shadow-white/10 shadow-lg">
+                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-black/50 shadow-black/10 shadow-md">
                     <h1 className="font-bold text-shadow-black/50 text-shadow-xs">{kebabToTitleCase(useParams().category)} Services</h1>
                 </div>
                 

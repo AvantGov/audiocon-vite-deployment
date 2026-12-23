@@ -41,7 +41,7 @@ export default function ProjectShow () {
                 <Slideshow images={project.slides} />
             </div>
 
-            <div className="px-12 py-24 flex items-center justify-around bg-primary-blue-700/50 shadow-primary-blue-700 shadow-2xl/50">
+            <div className="px-12 py-24 flex items-center justify-around bg-primary-blue-900/90">
 
                 <div className="flex flex-col gap-8">
 
