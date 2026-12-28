@@ -19,14 +19,13 @@ export default function Brands() {
     return (
         <div 
             id='Brands'
-            className="flex flex-col gap-y-8 bg-primary-blue-300"    
+            className="flex flex-col gap-y-8 bg-primary-blue-900"    
         >
-            <div className="flex flex-col gap-y-4 p-12 bg-white/10">
+            <div className="flex flex-col gap-y-4 p-12 bg-black/50">
                 <h1 className="text-5xl font-bold text-center">Our Brands</h1>
-                {/* <div className="text-xl italic">Something to say about the brands when the brands page is being viewed so cusotmers can learn about the brands that we brand</div> */}
             </div>
             
-            <div className="p-4 p-12">
+            <div className="p-12">
                 <FeaturedBrandContainer props={shuffleArray(featured)} />
             </div>
 
@@ -46,7 +45,7 @@ export default function Brands() {
                                                 href={item.path}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="page-link text-shadow-black/50 text-shadow-xs"
+                                                className="page-link"
                                             >{item.name}</a>
                                         )
                                     })}

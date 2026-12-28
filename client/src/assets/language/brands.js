@@ -88,5 +88,8 @@ export const brands_language = {
     },
     wattbox: {
         lead: 'Every accessory you need to install a complete power solution.'
+    },
+    allenAndHeath: {
+        lead: "For the most prestigious live gigs and theatre shows, to bars, arts centres, gym and retail centres."
     }
 }

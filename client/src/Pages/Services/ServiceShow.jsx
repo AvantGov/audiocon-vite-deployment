@@ -1,65 +1,75 @@
-// depends 
-import { Navigate } from "react-router";
+// depends
+import { Link, Navigate, useParams } from "react-router";
 
-// comps 
+// comps
 import Leads from "../_layout/leads";
 import Carousel from "../Home/carousel";
 
-// depends 
-import { Link, useParams } from "react-router";
-
-// data 
+// data
 import { services } from "../../assets/data/services";
+import { projects } from "../../assets/data/projects";
 
 
 export default function ServiceShow() {
-
-    const service = services.find(item => item.path === useParams().service);
-    const category = useParams().category;
+    const { service: servicePath, category } = useParams();
+    const service = services.find(item => item.path === servicePath);
 
     // Immediately redirect before rendering any service content
     if (!service) {
         return <Navigate to="/404" replace />;
     }
 
+    const relatedProjects = projects.filter(project =>
+        project.tags?.some(tag => tag?.path === service.path)
+    );
+
     return (
         <div id="serviceShow" className="bg-primary-blue-800">
-            <div>
-                <h3 className="p-24 text-center font-bold text-5xl backdrop-blur-md bg-black/50 text-shadow-black/50 text-shadow-xs">{service.title}</h3>
-            </div>
-            <div className="flex flex-row-reverse bg-primary-blue-800">
-                <img
-                    src={service.image}
-                    className="w-1/3 object-cover"
-                />
-                <div className="p-16">
-                    <div className="font-bold text-3xl italic">{service.content.lead}</div>
-                    <ul className="p-12 list-disc">
-                        {service.content.bullets.map((item, index) => {
-                            return (
-                                <li 
-                                    key={`bullet_${index}`}
-                                    className="p-4 text-xl italic"
-                                >{item}</li>
-                            )
-                        })}
-                    </ul>
+
+            {/* hero */}
+            <div
+                style={{ backgroundImage: `url(${service.image})` }}
+                className="bg-center bg-cover"
+            >
+                <div className="px-6 py-16 md:px-16 md:py-32 backdrop-blur-sm bg-black/50">
+                    <nav className="mb-8 text-lg">
+                        <Link to="/services" className="hover:underline">Services</Link>
+                        <span className="px-2">/</span>
+                        <Link to={`/services/${category}`} className="hover:underline capitalize">
+                            {category.replaceAll('-', ' ')}
+                        </Link>
+                    </nav>
+                    <h1 className="font-bold text-4xl md:text-6xl text-shadow-black/50 text-shadow-xs">{service.title}</h1>
+                    <p className="mt-6 max-w-3xl text-xl md:text-2xl italic">{service.content.lead}</p>
                 </div>
             </div>
-            <div>
-                <Carousel />
+
+            <div className="py-16 px-16 flex flex-col gap-6 bg-primary-blue-800">
+                
+                    {service.content.bullets.map((item, index) => (
+                        <div
+                            key={`bullet_${index}`}
+                            className="w-3/4 text-xl"
+                        >
+                            <span>{item}</span>
+                        </div>
+                    ))}
+
             </div>
-            <div className="p-16 text-center hover:bg-primary-blue-700 duration-300 ease-in-out">
-                <Link 
-                    to={`/services/${category}`}
-                    className="text-3xl font-bold"
-                >&#x2039; Return to Services</Link>
-            </div>
+
+            
+            {relatedProjects.length > 0 && (
+                <div>
+                    <Carousel slides={relatedProjects} />
+                </div>
+            )}
+
+            {/* leads */}
             <div
-                style={{backgroundImage: `url(${service.image})`}} 
-                className='bg-bottom bg-cover'
+                style={{ backgroundImage: `url(${service.image})` }}
+                className="bg-bottom bg-cover"
             >
-                <Leads props={{style: 'light-image'}}/>
+                <Leads />
             </div>
         </div>
     )

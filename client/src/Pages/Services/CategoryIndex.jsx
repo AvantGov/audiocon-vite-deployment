@@ -12,7 +12,7 @@ import toKebabCase from '../../utils/text/toKebabCase';
 export default function CategoryIndex() {
 
     return(
-        <div id="CategoryIndex" className='w-full h-full flex flex-col bg-primary-blue-800'>
+        <div id="CategoryIndex" className='w-full h-full flex flex-col bg-primary-blue-900'>
             
             <div className='w-full p-8 flex flex-col items-center justify-center bg-black/50 shadow-md shadow-black/10'>
             

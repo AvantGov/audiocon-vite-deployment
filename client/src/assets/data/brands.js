@@ -167,8 +167,8 @@ export const brands = [
     icon: "/icons/brands/av-pro-edge.svg",
     name: "AV Proedge",
     path: "https://avproedge.com/",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: "",
     tags: [
       SERVICE_CONFERENCE_ROOMS,
@@ -341,7 +341,7 @@ export const brands = [
     icon: "/icons/brands/danley.svg",
     name: "Danley Sound Labs",
     path: "https://www.danleysoundlabs.com/",
-    featured: false,
+    featured: true,
     homepage: true,
     description: brands_language.danleySoundLabs,
     tags: [
@@ -412,7 +412,7 @@ export const brands = [
     icon: "/icons/brands/epson.svg",
     name: "Epson Projectors",
     path: "https://epson.com/projectors-and-displays",
-    featured: false,
+    featured: true,
     homepage: true,
     description: brands_language.epsonProjectors,
     tags: [
@@ -439,8 +439,8 @@ export const brands = [
     icon: "/icons/brands/integra.svg",
     name: "Integra",
     path: "https://integrahometheater.com/",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: brands_language.integra,
     tags: [SERVICE_HOME_THEATER_SERVICES, SERVICE_MEDIA_ROOMS],
     params: {},
@@ -465,8 +465,8 @@ export const brands = [
     icon: "/icons/brands/jbl-home-audio.svg",
     name: "JBL Home Audio",
     path: "https://www.jbl.com/home-audio/",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: brands_language.jblHomeAudio,
     tags: [
       SERVICE_HOME_THEATER_SERVICES,
@@ -481,8 +481,8 @@ export const brands = [
     icon: "/icons/brands/jbl-pro.svg",
     name: "JBL Pro",
     path: "http://www.jblpro.com/www/home",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: brands_language.jblPro,
     tags: [
       SERVICE_RESTAURANTS_AND_SPORTS_BARS,
@@ -559,7 +559,7 @@ export const brands = [
     name: "Kaleidescape",
     path: "https://www.kaleidescape.com/systems/movie-players-servers/",
     featured: true,
-    homepage: true,
+    homepage: false,
     description: brands_language.kaleidscape,
     tags: [
       SERVICE_HOME_THEATER_SERVICES, 
@@ -572,8 +572,8 @@ export const brands = [
     icon: "/icons/brands/kef.svg",
     name: "Kef",
     path: "https://us.kef.com/",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: brands_language.kef,
     tags: [
       SERVICE_HOME_THEATER_SERVICES,
@@ -599,7 +599,7 @@ export const brands = [
     name: "Klipsch",
     path: "http://www.klipsch.com/",
     featured: true,
-    homepage: true,
+    homepage: false,
     description: brands_language.klipsch,
     tags: [
       SERVICE_HOME_THEATER_SERVICES,
@@ -829,7 +829,7 @@ export const brands = [
     name: "Lutron",
     path: "https://www.lutron.com/en-US/Products/Pages/WholeHomeSystems/Homeworks/Overview.aspx",
     featured: true,
-    homepage: true,
+    homepage: false,
     description: brands_language.lutron,
     tags: [
       "smart-lighting",
@@ -1089,8 +1089,8 @@ export const brands = [
     icon: "/icons/brands/paradigm.svg",
     name: "Paradigm",
     path: "https://www.paradigm.com/en/#",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: brands_language.paradigm,
     tags: [
       SERVICE_LOCAL_AUDIO_AND_VIDEO_SYSTEMS,
@@ -1116,8 +1116,8 @@ export const brands = [
     icon: "/icons/brands/rel.svg",
     name: "REL",
     path: "https://rel.net/",
-    featured: false,
-    homepage: true,
+    featured: true,
+    homepage: false,
     description: brands_language.rel,
     tags: [
       SERVICE_HOME_THEATER_SERVICES,
@@ -1231,7 +1231,7 @@ export const brands = [
     icon: "/icons/brands/shure.svg",
     name: "Shure",
     path: "http://www.shure.com/americas",
-    featured: false,
+    featured: true,
     homepage: true,
     description: brands_language.shure,
     tags: [
@@ -1247,7 +1247,7 @@ export const brands = [
     name: "Sonos",
     path: "http://www.sonos.com/en-us/home",
     featured: true,
-    homepage: true,
+    homepage: false,
     description: brands_language.sonos,
     tags: [
       SERVICE_WHOLE_HOUSE_MUSIC, 
@@ -1339,7 +1339,7 @@ export const brands = [
     icon: "/icons/brands/stewart-filmscreens.svg",
     name: "Stewart Filmscreens",
     path: "http://www.stewartfilmscreen.com/",
-    featured: false,
+    featured: true,
     homepage: true,
     description: brands_language.stewartFilmscreens,
     tags: [
@@ -1414,7 +1414,7 @@ export const brands = [
     icon: "/icons/brands/universalcontrolremote.svg",
     name: "Universal Control (URC Remote)",
     path: "http://www.universalremote.com/",
-    featured: false,
+    featured: true,
     homepage: true,
     description: brands_language.universalControlUrcRemote,
     tags: [
@@ -1438,7 +1438,7 @@ export const brands = [
   }),
   new Brand({
     key: "BND128",
-    icon: "/restart.svg",
+    icon: "",
     name: "Wattbox",
     path: "https://www.snapav.com/shop/en/snapav/surge-conditioning",
     featured: false,
@@ -1498,13 +1498,12 @@ export const brands = [
   }),
   new Brand({
     key: "BND135",
-    icon: "",
+    icon: "/icons/brands/allenandheath.svg",
     name: "Allen & Heath",
     path: "https://www.allen-heath.com/",
-    featured: false,
-    homepage: false,
-    description:
-      "For the most prestigious live gigs and theatre shows, to bars, arts centres, gym and retail centres.",
+    featured: true, 
+    homepage: true,
+    description: brands_language.allenAndHeath,
     tags: [
       SERVICE_HOUSES_OF_WORSHIP,
       SERVICE_NIGHT_CLUBS_AND_EVENT_CENTERS,

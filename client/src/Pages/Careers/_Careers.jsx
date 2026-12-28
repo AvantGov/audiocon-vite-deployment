@@ -1,3 +1,5 @@
+import LazyImage from "../_layout/image/LazyImage";
+
 export default function Careers() {
 
     return (
@@ -8,9 +10,10 @@ export default function Careers() {
                     <div>Available benefits include Health Insurance, Sign On Bonus, Retirement Planning, Paid Holiday + PTO, Cell Phone Reimbursement, and more.</div>
                     <div>Variety of paid training and vendor certifications opportunities available on the job.</div>
                 </div>
-            <img
+            <LazyImage
                 src="/hero.jpg"
-                className="w-3/4 mx-auto"
+                alt="Audio Contractors project"
+                className="w-3/4 mx-auto aspect-[1242/699]"
             />
         </div>
     )

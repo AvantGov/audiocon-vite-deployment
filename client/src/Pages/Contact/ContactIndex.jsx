@@ -7,7 +7,7 @@ export default function ContactIndex() {
         <div id="ContatIndex">    
             <div className="bg-primary-blue-900 shadow-2xl shadow-white/10">
 
-                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-primary-blue-600/10">
+                <div className="flex items-center justify-between px-8 py-24 text-5xl bg-black/50">
                     <h1 className="font-bold text-shadow-black/50 text-shadow-xs">Contact Us</h1>
                 </div>
                 

@@ -16,7 +16,7 @@ export default function ProjectsIndex () {
     return (
         <div id="ProjectsIndex" className="bg-primary-blue-900">
 
-                <div className="p-12 flex flex-col gap-4 bg-black/20 shadow-sm shadow-black/10"> 
+                <div className="p-12 flex flex-col gap-4 bg-black/50 shadow-sm shadow-black/10"> 
                     <h3 className="font-bold text-5xl text-shadow-black/50 text-shadow-xs text-center">Projects</h3>
                 </div>
 

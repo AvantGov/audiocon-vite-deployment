@@ -1,3 +1,5 @@
+import LazyImage from "../_layout/image/LazyImage";
+
 export default function Header() {
 
     return(
@@ -6,9 +8,12 @@ export default function Header() {
             className="p-16 flex flex-col md:flex-row gap-8 items-center justify-between bg-linear-to-b from-primary-blue-900 to-primary-blue-800"
         >
 
-            <img
+            {/* aspect matches hero.jpg (1242x699) */}
+            <LazyImage
                 src="/hero.jpg"
-                className="rounded-3xl max-w-2/3 shadow-black shadow-md"
+                alt="Audio Contractors project"
+                className="rounded-3xl w-full md:w-2/3 shrink-0 aspect-[1242/699] shadow-black shadow-md"
+                eager
             />
 
             <div className="">

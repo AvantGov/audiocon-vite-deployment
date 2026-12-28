@@ -7,11 +7,10 @@ import { projects } from '../../assets/data/projects';
 import CarouselCard from './carouselCard';
 
 
-// TODO: make this just accept a set of projects to iterate through do i can use this in many places 
 // TODO: make the accept a color option for the background .. or just make a background all tgoether? 
-const slides = projects.slice(0,4);
+const defaultSlides = projects.slice(0,4);
 
-export default function Carousel() {
+export default function Carousel({ slides = defaultSlides }) {
     const trackRef = useRef(null);
     const [activeIndex, setActiveIndex] = useState(0);
 
@@ -97,14 +96,17 @@ export default function Carousel() {
             <div
                 ref={trackRef}
                 onScroll={handleScroll}
-                className="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden px-[7.5%]"
+                className="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             >
+                {/* edge spacers: 7.5% minus the gap so the first/last 85%-wide card can center */}
+                <div aria-hidden className="shrink-0 w-[calc(7.5%-1rem)]" />
                 {slides.map((slide, index) => {
                     const isFocused = activeIndex === index;
                     return (
                         <CarouselCard key={slide.key} props={{...slide, focus: isFocused}} />
                     );
                 })}
+                <div aria-hidden className="shrink-0 w-[calc(7.5%-1rem)]" />
             </div>
 
             {/* 2. Directional Arrow Controls */}
