@@ -1,6 +1,6 @@
 export const serviceImageUrls = {
     restaurantsAndSportsBars: {
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/8aaba3de-9481-4241-21ae-788747f29900/public',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/31095c33-88a5-4517-6a34-900bffb2ec00/public',
         params: {},
     },
     conferenceRooms: {
@@ -8,11 +8,11 @@ export const serviceImageUrls = {
         params: {},
     },
     housesOfWorship: {
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/f213ac26-78a1-4455-d739-b37f8578ac00/public',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/b028a533-16b9-4b73-3e66-52ec9b2c1a00/public',
         params: {},
     },
     nightClubsAndEventCenters: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/8358ded2-f4c2-4972-b54f-170471fe0c00/public',
         params: {},
     },
     apartmentsAndMultipleDwellingUnits: {
@@ -20,27 +20,27 @@ export const serviceImageUrls = {
         params: {},
     },
     retailStores: {
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/125a1b7e-6dae-438a-1db0-985cd2857200/public',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/5cecaeb4-2bcc-46fd-3edd-881388804c00/public',
         params: {},
     },
     commercialGradeAudioAndAcousticReinforcement: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/0782363e-70cb-450e-4ff3-ee3cf1e86e00/public',
         params: {},
     },
     soundMaskingAndSpeechPrivacy: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/15b86c13-e4e2-4d01-f613-71b263c1c200/public',
         params: {},
     },
     seniorLivingCenters: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/c283425b-b88f-4754-b2a9-9a713053a500/public',
         params: {},
     },
     commercialAcousticalDesign: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/62bb7fc6-8d41-4a3c-3bf2-3f7e1c5baf00/public',
         params: {},
     },
     wholeHomeIntegratedSystems: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/4bb2ecaf-7780-464e-09e1-1c27b3e41400/public',
         params: {},
     },
     automationControl: {
@@ -48,7 +48,7 @@ export const serviceImageUrls = {
         params: {},
     },
     smartLighting: {
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/6f619208-e80d-4c42-eb8e-fc9a0e059c00/public',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/619ed3f7-3c79-478b-ca6e-1f82a564ea00/public',
         params: {},
     },
     structureWireAndHomeNetworking: {
@@ -60,7 +60,7 @@ export const serviceImageUrls = {
         params: {},
     },
     wholeHouseMusic: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/2f526b13-9565-48ef-2d26-baf182908900/public',
         params: {},
     },
     mediaRooms: {
@@ -76,7 +76,7 @@ export const serviceImageUrls = {
         params: {},
     },
     roomAcousticDesign: {
-        image: '/hero.jpg',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/611bf4c0-4bda-4a17-40fc-aa121855d000/public',
         params: {},
     },
 };

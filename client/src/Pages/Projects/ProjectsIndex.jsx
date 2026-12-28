@@ -11,10 +11,7 @@ import { makeDateString } from "../../utils/text/makeDateString";
 
 export default function ProjectsIndex () {
 
-    const categoryList = categories.map((item) => {
-        return item.name;
-    }).sort((a, b) => a.localeCompare(b)); // TODO: probably remove the sort when i have things finalized
-
+    const categoryList = [...categories].sort((a, b) => a.name.localeCompare(b.name)); // TODO: probably remove the sort when i have things finalized
 
     return (
         <div id="ProjectsIndex" className="bg-primary-blue-900">
@@ -25,13 +22,14 @@ export default function ProjectsIndex () {
 
                 <div className="pb-16">
                     {categoryList.map((category) => {
+                        
                         let list = projects.filter((project) => {
-                            return new Set(project.tags).has(toKebabCase(category))
+                            return project.tags.some((tag) => tag.path === category.path)
                         });
 
                         return (
                             <div 
-                                key={category}
+                                key={category.key}
                                 className=""
                             >
                                 <div className="px-6 pt-12 pb-6 flex items-center gap-4">
@@ -39,7 +37,7 @@ export default function ProjectsIndex () {
                                     <span className="h-8 w-1.5 rounded-full bg-white shadow-[0_0_12px_var(--color-primary-blue-400)]" />
                                     
                                     <h3 className="text-4xl font-bold tracking-tight text-white text-shadow-black/50 text-shadow-xs">
-                                        {category}
+                                        {category.name}
                                     </h3>
 
                                     <span className="px-3 py-0.5 text-sm font-medium text-white/80 bg-white/10 border border-white/15 rounded-full backdrop-blur-md">
@@ -65,7 +63,7 @@ export default function ProjectsIndex () {
                                                     <div className="backdrop-blur-xl w-full p-8 rounded-b-2xl group-hover:scale-105 duration-500">
                                                         <h4 className="text-2xl font-bold">{item.title}</h4>
                                                         <div className="">{makeDateString.month(item.date)} | {item.location}</div>
-                                                        <div className="font-light text-right group-hover:text-primary-blue-400 duration-500">View This Project &#x2192;</div>
+                                                        <div className="font-light text-right group-hover:font-bold duration-500">View This Project &#x2192;</div>
                                                     </div>
                                                 </div>
                                             </Link>

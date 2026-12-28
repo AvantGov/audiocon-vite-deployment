@@ -118,7 +118,7 @@ export const SERVICE_LOCAL_AUDIO_AND_VIDEO_SYSTEMS = Object.freeze({
 });
 
 export const SERVICE_HOME_THEATER_SERVICES = Object.freeze({
-    display: "Home Theaters",
+    display: "Home Theater Services",
     path: "home-theater-services",
     category: CATEGORY_HOME_THEATER,
 });

@@ -18,7 +18,7 @@ export const CATEGORY_HOME_TECHNOLOGY = Object.freeze({
 
 export const CATEGORY_HOME_THEATER = Object.freeze({
     display: "Home Theater",
-    path: "home-theater-services",
+    path: "home-theater",
 });
 
 // All categories, in the same order as assets/data/categories.js

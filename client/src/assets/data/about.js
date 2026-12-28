@@ -3,8 +3,8 @@ import About from "../../Models/data/About";
 export const about = [
     new About({
         key: 'about_001',
-        title: "We\'ve learned a lot over 20+ years",
-        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/cb775809-d19a-431a-1d40-e993acdf9500/public',
+        title: 'We\'ve learned a lot over 20+ years',
+        image: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/5844b569-99f1-4c5b-8f92-f93099406600/public',
         link: {
             text: "See Our Service Options",
             path: 'services',

@@ -5,11 +5,6 @@ import { Link } from 'react-router';
 // comps 
 import Slide from './slide';
 
-
-// TODO: adds featured option to the projects class, then make this a filter for the first three that are featured 
-// TODO: make this just accept a set of projects to iterate through do i can use this in many places 
-// TODO: make the accept a color option for the background .. or just make a background all tgoether? 
-
 // `images` is an array of image urls, e.g. <Slideshow images={project.slides} />
 export default function Slideshow({ images = [] }) {
     const slides = images;
@@ -88,11 +83,11 @@ export default function Slideshow({ images = [] }) {
             <div
                 ref={trackRef}
                 onScroll={handleScroll}
-                className="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden px-[7.5%]"
+                className="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 scrollbar-none [&::-webkit-scrollbar]:hidden px-[7.5%]"
             >
                 {slides.map((src, index) => (
                     // src + index, since the same url can appear more than once
-                    <Slide key={`${src}_${index}`} src={src} focus={activeIndex === index} />
+                    <Slide key={`${src}_${index}`} src={src.url} focus={activeIndex === index} />
                 ))}
             </div>
 

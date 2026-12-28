@@ -1,5 +1,5 @@
 // depends 
-import { useParams, Navigate } from "react-router"
+import { useParams, Navigate, Link } from "react-router"
 
 // data 
 import { projects } from "../../assets/data/projects";
@@ -12,7 +12,6 @@ import Leads from "../_layout/leads";
 
 // util 
 import toKebabCase from "../../utils/text/toKebabCase";
-import kebabToTitleCase from "../../utils/text/kebabToTitleCase";
 import { makeDateString } from "../../utils/text/makeDateString";
 
 
@@ -78,12 +77,14 @@ export default function ProjectShow () {
                                 })}
                             </div>
 
-                            {/* TODO: update this to not have to rely on getting the .path of the constant, instead take the whole constant and use display + path, also idk why the slice */}
                             <div className="flex flex-col gap-y-1">
                                 <div className="border-b-2 font-bold">Services</div>
                                 {project.tags.slice(1).map((item) => {
+                                    
+                                    console.log(item)
                                     return (
-                                        <div key={`${item}_service_listing`}>{kebabToTitleCase(item)}</div>
+                                        // TODO: style this sometime to be like a link
+                                        <Link key={`${item.path}_service_link`} to={`/services/${item.category.path}/${item.path}`}>{item.display}</Link>
                                     )
                                 })}
                             </div>
