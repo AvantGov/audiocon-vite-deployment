@@ -1,18 +1,20 @@
 // depends 
 import React, { useRef, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useParams } from 'react-router';
 
 // data
 import { projects } from '../../assets/data/projects';
 import CarouselCard from './carouselCard';
+import kebabToTitleCase from '../../utils/text/kebabToTitleCase';
 
 
-// TODO: make the accept a color option for the background .. or just make a background all tgoether? 
-const defaultSlides = projects.slice(0,4);
+const defaultSlides = projects.filter((project) => project.homepage);
 
 export default function Carousel({ slides = defaultSlides }) {
     const trackRef = useRef(null);
     const [activeIndex, setActiveIndex] = useState(0);
+    const { service } = useParams();
+    const sectionTitle = service ? kebabToTitleCase(service) : 'Featured';
 
     // Track scrolling metrics to see which card is dynamically centered
     const handleScroll = () => {
@@ -83,7 +85,7 @@ export default function Carousel({ slides = defaultSlides }) {
             className='w-full py-24 flex flex-col items-center bg-black/90 inset-shadow-sm inset-shadow-primary-blue-500/50'
         >
             <div className='w-3/4 p-8 flex items-center justify-between'>
-                <h1 className='text-4xl font-bold text-indigo-500'>Featured Projects</h1>
+                <h1 className='text-4xl font-bold text-indigo-500'>{sectionTitle} Projects</h1>
                 <Link 
                     to='/projects'
                     className='hover:scale-105 duration-200 ease-in-out hover:font-bold text-indigo-500'
@@ -98,15 +100,15 @@ export default function Carousel({ slides = defaultSlides }) {
                 onScroll={handleScroll}
                 className="flex overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             >
-                {/* edge spacers: 7.5% minus the gap so the first/last 85%-wide card can center */}
-                <div aria-hidden className="shrink-0 w-[calc(7.5%-1rem)]" />
+                {/* edge spacers: 17.5% minus the gap so the first/last 65%-wide card can center */}
+                <div aria-hidden className="shrink-0 w-[calc(17.5%-1rem)]" />
                 {slides.map((slide, index) => {
                     const isFocused = activeIndex === index;
                     return (
                         <CarouselCard key={slide.key} props={{...slide, focus: isFocused}} />
                     );
                 })}
-                <div aria-hidden className="shrink-0 w-[calc(7.5%-1rem)]" />
+                <div aria-hidden className="shrink-0 w-[calc(17.5%-1rem)]" />
             </div>
 
             {/* 2. Directional Arrow Controls */}

@@ -16,7 +16,7 @@ export default function CarouselCard (props) {
             id={`carouselCard_${data.key}`}
             key={data.key}
             style={{ backgroundImage: `url(${data.hero})`}}
-            className={`group carousel-slide shrink-0 w-[85%] aspect-video flex flex-col items-start justify-between snap-center border-white/70 text-white text-3xl font-bold rounded-2xl transition-all duration-500 ease-out select-none transform bg-cover ${data.focus ? 'scale-100 opacity-100 blur-none shadow-xl' : 'scale-95 opacity-60 blur-[3px] pointer-events-none'}`}
+            className={`group carousel-slide shrink-0 w-[65%] aspect-video flex flex-col items-start justify-between snap-center border-white/70 text-white text-3xl font-bold rounded-2xl transition-all duration-500 ease-out select-none transform bg-cover ${data.focus ? 'scale-100 opacity-100 blur-none shadow-xl' : 'scale-95 opacity-60 blur-[3px] pointer-events-none'}`}
         >
             <div></div>
             <div className="w-full h-1/3 p-8 flex flex-col justify-around items-start backdrop-blur-xl text-white/80 rounded-b-xl">

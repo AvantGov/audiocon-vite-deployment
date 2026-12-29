@@ -39,7 +39,7 @@ function App() {
         <Routes>
           <Route index element={<Home />} />
           <Route path="/brands/*" element={<Brands />} />
-          <Route path="/careers/*" element={<Careers />} />
+          <Route path="/careers" element={<Careers />} />
           <Route path="/contact/*" element={<ContactIndex />} />
           <Route path="/contact/sales" element={<ContactSales />} />
           <Route path="/contact/support" element={<ContactSupport />} />

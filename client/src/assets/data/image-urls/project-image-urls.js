@@ -77,11 +77,11 @@ export const projectImageUrls = {
     ],
     PRJ003: [ // Great Lakes Conference Center
         {
-            url: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/ead17b4e-9ea6-4ff5-fbb3-ea049eea5700/public',
+            url: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/df604689-4930-4584-cde3-579f5d098300/public',
             params: {},
         },
         {
-            url: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/df604689-4930-4584-cde3-579f5d098300/public',
+            url: 'https://imagedelivery.net/rpS5WjBdELVvj2iH8_wiuw/ead17b4e-9ea6-4ff5-fbb3-ea049eea5700/public',
             params: {},
         },
         {

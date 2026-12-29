@@ -47,7 +47,7 @@ export const projects = [
         hero: projectImageUrls.PRJ001[0].url,
         path: toKebabCase('Theory Madison Student Housing'),
         date: new Date(2026, 7, 4),
-        featured: true,
+        featured: false,
         homepage: true,
         summary: 'Designing and installing an audio/video experience that matches the level of luxury Theory demands.',
         content: [
@@ -75,8 +75,8 @@ export const projects = [
         hero: projectImageUrls.PRJ002[0].url,
         path: toKebabCase('Town Hall Presentation System'),
         date: new Date(2025, 3, 7),
-        featured: true,
-        homepage: true,
+        featured: false,
+        homepage: false,
         summary: 'Audio Contractors Commercial Design & Installation',
         content: [
             'The AV needs for local government have evolved significantly over the last 5 years. Modern meetings can include large groups of people both in person and online, so the AV systems can be pretty complex.  A local municipality decided it was time to bring in an expert because their system was hard to use and lacked the quality needed to provide a suitable experience for attendees.',
@@ -108,8 +108,8 @@ export const projects = [
         hero: projectImageUrls.PRJ003[0].url,
         path: toKebabCase('Green Lake Conference Center'),
         date: new Date(2018, 4, 5),
-        featured: true,
-        homepage: true,
+        featured: false,
+        homepage: false,
         summary: 'Audio Contractors Commercial Design & Install',
         content: [
             'For decades, Green Lake Conference Center has provided an inspiring setting for conferences, retreats, education, and fellowship. However, its aging audio and video systems were no longer meeting the expectations of the facility or its guests.',
@@ -140,7 +140,7 @@ export const projects = [
         hero: projectImageUrls.PRJ004[0].url,
         path: toKebabCase('House of Worship Project'),
         date: new Date(2025, 7, 22),
-        featured: true,
+        featured: false,
         homepage: true,
         summary: 'Audio Contractors Commercial Design & Installation',
         content: [
@@ -171,7 +171,7 @@ export const projects = [
         hero: projectImageUrls.PRJ005[0].url,
         path: toKebabCase('Theater Room Acoustic Enhancments'),
         date: new Date(2026, 1, 22),
-        featured: true,
+        featured: false,
         homepage: true,
         summary: 'Audio Contractors Residential Design & Installation',
         content: [
@@ -207,8 +207,8 @@ export const projects = [
         hero: projectImageUrls.PRJ006[0].url,
         path: toKebabCase('Barndominium Project'),
         date: new Date(2023, 8, 23),
-        featured: true,
-        homepage: true,
+        featured: false,
+        homepage: false,
         summary: '',
         content: [
             'I bet your are wondering what a barndominium is.  A barndominium is a modern barn home, also known as a Barndo.  A long time client of ours bought some land and decided to build the ultimate Man Cave.  Of course he reached out to Jeremy Tiffany to design and manage the project from start to finish.  While still not complete with furniture and decorations, this amazing space is filled with the ultimate in AV and automation.',
@@ -245,7 +245,7 @@ export const projects = [
         hero: projectImageUrls.PRJ007[0].url,
         path: toKebabCase('BK Man Cave'),
         date: new Date(2022, 10, 22),
-        featured: true,
+        featured: false,
         homepage: true,
         summary: 'Audio Contractors Residential Design & Installation', // before: Audio Contractors Man Cave Design and Installation
         content: [
@@ -284,7 +284,7 @@ export const projects = [
 //     hero: '',
 //     path: '',
 //     date: new Date(2024, 2, 15),
-//     featured: true,
+//     featured: false,
 //     homepage: true,
 //     summary: '',
 //     content: ['string'],
