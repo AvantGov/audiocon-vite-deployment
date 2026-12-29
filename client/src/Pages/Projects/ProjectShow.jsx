@@ -40,55 +40,62 @@ export default function ProjectShow () {
                 <Slideshow images={project.slides} />
             </div>
 
-            <div className="px-12 py-24 flex items-center justify-around bg-primary-blue-900/90">
+            <div className="px-16 py-24 flex flex-col bg-primary-blue-900/90">
 
                 <div className="flex flex-col gap-8">
 
+                    {/* <Link to="/projects" className="hover:underline">Return to Projects</Link> */}
+
                     <h4 className="text-5xl font-bold">{project.title}</h4>
 
-                    <div className="pl-2 border-l-5 border-white w-3/4">
+                    <div className="pl-2 border-l-3 border-white w-3/4">
                         <div className="font-light text-xl">{project.subtitle}</div>
                         <div className="font-light text-xl">{project.location} | {makeDateString.month((project.date))}</div>
                     </div>
 
                     <div className="font-light leading-relaxed flex flex-col lg:flex-row justify-between items-start">
                         
-                        <div className="max-w-1/2 flex flex-col gap-y-4">
+                        <div className="max-w-3/4 flex flex-col gap-y-4">
                             <div className="font-bold text-lg">{project.summary}</div>
                             {project.content.map((item, index) => {
                                 return <div key={`bullet_${index}`}>{item}</div>
                             })}
                         </div>
 
-                        <div className="flex items-start justify-around gap-12 w-full max-w-1/2">
-                            <div className="flex flex-col gap-y-1">
-                                <div className="border-b-2 font-bold">Brands</div>
+                    </div>
 
-                                {projectBrands.map((item) => {
-                                    return (
-                                        <a
-                                            key={`${item.key}_brand_listing`}
-                                            href={item.path}
-                                            target="_blank"
-                                            rel="noopener referrer"
-                                            className="page-link"
-                                        >{item.name}</a>
-                                    )
-                                })}
-                            </div>
+                    <div className="flex flex-col gap-12 max-w-1/2">
+                        
+                        <div className="flex flex-col gap-y-1">
+                            <div className="border-b font-bold max-w-min">Brands</div>
 
-                            <div className="flex flex-col gap-y-1">
-                                <div className="border-b-2 font-bold">Services</div>
-                                {project.tags.slice(1).map((item) => {
-                                    
-                                    console.log(item)
-                                    return (
-                                        // TODO: style this sometime to be like a link
-                                        <Link key={`${item.path}_service_link`} to={`/services/${item.category.path}/${item.path}`}>{item.display}</Link>
-                                    )
-                                })}
-                            </div>
+                            {projectBrands.map((item) => {
+                                return (
+                                    <a
+                                        key={`${item.key}_brand_listing`}
+                                        href={item.path}
+                                        target="_blank"
+                                        rel="noopener referrer"
+                                        className="page-link"
+                                    >{item.name}</a>
+                                )
+                            })}
+                        </div>
 
+                        <div className="flex flex-col gap-y-1">
+                            <div className="border-b font-bold max-w-min">Services</div>
+                            {project.tags.slice(1).map((item) => {
+                                
+                                console.log(item)
+                                return (
+                                    // TODO: style this sometime to be like a link
+                                    <Link 
+                                        key={`${item.path}_service_link`} 
+                                        to={`/services/${item.category.path}/${item.path}`}
+                                        className="page-link"
+                                    >{item.display}</Link>
+                                )
+                            })}
                         </div>
 
                     </div>

@@ -30,14 +30,14 @@ export default function Team() {
     ];
 
     return (
-        <div id="Team">
-            <div className="p-8 flex flex-col gap-4 bg-white/20 shadow-white/10 shadow-lg">
+        <div id="Team" className="bg-primary-blue-900">
+            <div className="p-8 flex flex-col gap-4 bg-black/50 shadow-black/10 shadow-lg">
                 <h1 className="text-5xl font-bold text-shadow-black/50 text-shadow-xs">Our Team</h1>
                 <div className="font-light text-xl text-shadow-black/40 text-shadow-xs">Behind every seamless system is our dedicated crew of project manager, programmers, and installers obsessed with getting the details right.</div>
             </div>
             <div className="pt-16 px-6">
                 <h3 className="font-bold text-5xl pb-8 text-center">Leadership</h3>
-                <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="w-full grid grid-cols-1 lg:grid-cols-3 gap-8">
                     {management.map((item) => {
                         return (
                             <LeadershipCard props={item} key={item.key}/>
@@ -50,7 +50,7 @@ export default function Team() {
                     return (
                         <div key={item.title} className="my-12 lg:my-2 lg:p-16">
                             <h3 className="font-bold text-5xl pb-8 text-center">{item.title}</h3>
-                            <div className="w-full grid grid-cols-2 lg:grid-cols-4 gap-8">
+                            <div className={`w-full grid ${item.title === 'Sales' ? 'grid-cols-2' : 'grid-cols-3'} gap-8`}>
                                 {item.list.map((item) => {
                                     return (
                                         <EmployeeCard props={item} key={item.key}/>

@@ -4,17 +4,17 @@ export default function LeadershipCard (props) {
     const item = props.props;
 
     return (
-        <div className="group col-span-2 lg:col-span-1 h-full flex flex-col shadow-white/20 shadow-xl rounded-xl">
+        <div className="col-span-2 lg:col-span-1 h-full flex flex-col shadow-black/20 shadow-xl rounded-xl">
             
             <LazyImage
                 src={`img/${item.img}`}
                 alt={`${item.firstName} ${item.lastName}`}
                 className="w-full h-100 shrink-0 rounded-t-xl"
-                imgClassName="object-center group-hover:scale-110 transition-[opacity,transform]"
+                imgClassName="object-center transition-[opacity,transform] duration-300"
             />
 
             
-            <div className="w-full flex-1 p-8 flex flex-col gap-y-2 bg-primary-blue-100 backdrop-blur-xl text-gray-800/80 transition-colors duration-500 rounded-b-xl">
+            <div className="w-full flex-1 p-8 flex flex-col gap-y-2 bg-indigo-800 backdrop-blur-xl text-white transition-colors duration-500 rounded-b-xl">
                 
                 <div className="text-3xl font-bold">{item.firstName} {item.lastName}</div>
                 
