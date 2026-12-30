@@ -168,18 +168,18 @@ export const projects = [
         title: 'Theater Room Acoustic Enhancments',
         subtitle: 'Performance Begins with the Room',
         location: 'Waunakee, WI',
-        hero: projectImageUrls.PRJ005[0].url,
+        hero: projectImageUrls.PRJ008[0].url,
         path: toKebabCase('Theater Room Acoustic Enhancments'),
         date: new Date(2026, 1, 22),
         featured: false,
-        homepage: true,
+        homepage: false,
         summary: 'Audio Contractors Residential Design & Installation',
         content: [
             'No matter how much you invest in a theater system, sound quality is ultimately shaped by how the room behaves. Audio waves interact with walls, floors, and ceilings—creating first reflections, bass nodes, slap echo, and even drywall resonation.',
             'hese phenomena can result in sloppy bass, muddy dialogue, and ear-fatiguing ringing. As stunning as the system looked—and sounded—our client wanted more. So we partnered with Artnovion to model the room acoustics with precision.',
             'After capturing every crucial detail—speaker placement, lighting layout, and room dimensions—we’re now ready for the next phase: installation.',
         ],
-        slides: projectImageUrls.PRJ005,
+        slides: projectImageUrls.PRJ008,
         tags: [
             CATEGORY_HOME_THEATER,
             SERVICE_HOME_THEATER_SERVICES,
@@ -219,7 +219,6 @@ export const projects = [
         slides: projectImageUrls.PRJ006,
         tags: [
             CATEGORY_RESIDENTIAL,
-            SERVICE_HOME_THEATER_SERVICES,
             SERVICE_LOCAL_AUDIO_AND_VIDEO_SYSTEMS,
             SERVICE_MEDIA_ROOMS,
             SERVICE_WHOLE_HOME_COMMUNICATION,
@@ -272,6 +271,43 @@ export const projects = [
         ],
         params: {},
     }),
+    new Project({
+        key: 'PRJ_008',
+        title: 'Wagner\'s Vineyard',
+        subtitle: 'The Ultimate Lower-Level Entertainment Experience',
+        location: 'Bristol, WI',
+        hero: projectImageUrls.PRJ005[0].url,
+        path: toKebabCase('Wagners Vineyard'),
+        date: new Date(2025, 1, 23),
+        featured: false,
+        homepage: true,
+        summary: 'Where cutting-edge technology meets extraordinary entertainment.',
+        content: [
+            'This custom-designed lower level features a reference-quality home theater with Sony 4K projection, a Panamorph CinemaScope lens, madVR video processing, premium Revel in-wall speakers, and a Kaleidescape movie server. Immersive RGB accent lighting and a stunning starlight ceiling complete the cinematic atmosphere.',
+            'Just steps away, a dedicated game room featuring classic arcade favorites, shuffleboard, billiards, and more delivers endless entertainment for family and friends.',
+        ],
+        slides: projectImageUrls.PRJ005,
+        tags: [
+            CATEGORY_RESIDENTIAL,
+            SERVICE_HOME_THEATER_SERVICES,
+            SERVICE_LOCAL_AUDIO_AND_VIDEO_SYSTEMS,
+            SERVICE_SMART_LIGHTING,
+            SERVICE_AUTOMATION_CONTROL,
+            SERVICE_WHOLE_HOME_INTEGRATED_SYSTEMS,
+        ],
+        brands: [
+            'BND99',
+            'BND112',
+            'BND71',
+            'BND47',
+            'BND42',
+            'BND138',
+            'BND117',
+            'BND8',
+            'BND24',
+        ],
+        params: {},
+    })
 ];
 
 
