@@ -1539,6 +1539,31 @@ export const brands = [
     ],
     params: {},
   }),
+  new Brand({
+    key: "BND138",
+    icon: "",
+    name: "Panamorph",
+    path: "https://www.panamorph.com/",
+    featured: false,
+    homepage: false,
+    description: "",
+    tags: [
+      SERVICE_HOME_THEATER_SERVICES,
+    ],
+    params: {},
+  }),
 ];
 
     
+// ? blank brand template 
+// new Brand({
+//   key: "BNDXXX",
+//   icon: "",
+//   name: "",
+//   path: "",
+//   featured: false,
+//   homepage: false,
+//   description: "",
+//   tags: [],
+//   params: {},
+// }),
