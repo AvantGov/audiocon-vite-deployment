@@ -69,14 +69,3 @@ export default function CategoryServicesIndex() {
         </div>
     )
 };
-
-
-
-                                // <Link
-                                //     key={item.key}
-                                //     to={`${item.path}`} 
-                                //     className="group/link flex item-center justify-between text-3xl p-12 text-shadow-black/50 text-shadow-xs"
-                                // >
-                                //     <span className="group-hover/link:underline">{item.title}</span>
-                                //     <span className="opacity-0 group-hover/link:opacity-100 duration-500">&#10095;</span>
-                                // </Link>
