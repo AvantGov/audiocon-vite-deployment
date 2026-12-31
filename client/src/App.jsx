@@ -24,6 +24,7 @@ import NotFound from "./Pages/_layout/NotFound.jsx";
 // layout 
 import Nav from "./Pages/_layout/navigation/nav.jsx";
 import Footer from "./Pages/_layout/footer/footer.jsx";
+import ContactFloater from "./Pages/_layout/ContactFloater.jsx";
 
 // css
 import './App.css'
@@ -55,6 +56,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />
+        <ContactFloater />
       </div>
   )
 }
